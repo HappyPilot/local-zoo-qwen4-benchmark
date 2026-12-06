@@ -85,4 +85,10 @@ This is a **local synthetic regression benchmark**, not an independent standard 
 
 **Next:** a blinded harder benchmark and controlled comparison of stock vs recurrent-depth Qwen4 with matched runtime and computation budgets.
 
-Public access is intentional. The repository does not redistribute third-party model weights; their upstream licenses remain applicable. No additional code/data license has been selected here.
+## License
+
+The original benchmark code, synthetic test fixtures, documentation, figures, and compilation of benchmark results are licensed under the [Apache License 2.0](LICENSE), to the extent that the repository contributors hold the relevant rights. See [NOTICE](NOTICE).
+
+Third-party model names, registry metadata, model-generated responses and any other third-party material remain subject to their applicable rights and upstream terms. This license does not grant rights in third-party model weights or trademarks. Model weights are not distributed in this repository.
+
+When reusing the benchmark, please cite this repository and identify the exact benchmark revision and model versions. The results are an experimental snapshot, not a warranty of performance.
