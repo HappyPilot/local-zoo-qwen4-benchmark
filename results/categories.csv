@@ -1,0 +1,57 @@
+model,label,category,planned,passed,failed,error,not_applicable,unrecorded,scored,score_pct
+qwen4:35b-a3b-q4_K_M,Qwen4 35B A3B Q4_K_M,code,40,40,0,0,0,0,40,100.0
+qwen4:35b-a3b-q4_K_M,Qwen4 35B A3B Q4_K_M,agent,40,38,2,0,0,0,40,95.0
+qwen4:35b-a3b-q4_K_M,Qwen4 35B A3B Q4_K_M,executive,30,27,3,0,0,0,30,90.0
+qwen4:35b-a3b-q4_K_M,Qwen4 35B A3B Q4_K_M,companion,25,0,25,0,0,0,25,0.0
+qwen4:35b-a3b-q4_K_M,Qwen4 35B A3B Q4_K_M,reason,20,20,0,0,0,0,20,100.0
+qwen4:35b-a3b-q4_K_M,Qwen4 35B A3B Q4_K_M,context,20,20,0,0,0,0,20,100.0
+qwen4:35b-a3b-q4_K_M,Qwen4 35B A3B Q4_K_M,vision,15,15,0,0,0,0,15,100.0
+qwen4:35b-a3b-q4_K_M,Qwen4 35B A3B Q4_K_M,recovery,10,7,3,0,0,0,10,70.0
+gemma4:26b,Gemma 4 26B,code,40,40,0,0,0,0,40,100.0
+gemma4:26b,Gemma 4 26B,agent,40,37,3,0,0,0,40,92.5
+gemma4:26b,Gemma 4 26B,executive,30,30,0,0,0,0,30,100.0
+gemma4:26b,Gemma 4 26B,companion,25,25,0,0,0,0,25,100.0
+gemma4:26b,Gemma 4 26B,reason,20,12,8,0,0,0,20,60.0
+gemma4:26b,Gemma 4 26B,context,20,20,0,0,0,0,20,100.0
+gemma4:26b,Gemma 4 26B,vision,15,5,10,0,0,0,15,33.3333
+gemma4:26b,Gemma 4 26B,recovery,10,10,0,0,0,0,10,100.0
+qwen3.8:27b,Qwen3.8 27B,code,40,40,0,0,0,0,40,100.0
+qwen3.8:27b,Qwen3.8 27B,agent,40,39,1,0,0,0,40,97.5
+qwen3.8:27b,Qwen3.8 27B,executive,30,30,0,0,0,0,30,100.0
+qwen3.8:27b,Qwen3.8 27B,companion,25,0,25,0,0,0,25,0.0
+qwen3.8:27b,Qwen3.8 27B,reason,20,20,0,0,0,0,20,100.0
+qwen3.8:27b,Qwen3.8 27B,context,20,20,0,0,0,0,20,100.0
+qwen3.8:27b,Qwen3.8 27B,vision,15,11,4,0,0,0,15,73.3333
+qwen3.8:27b,Qwen3.8 27B,recovery,10,10,0,0,0,0,10,100.0
+gpt-oss:20b,GPT-OSS 20B,code,40,33,7,0,0,0,40,82.5
+gpt-oss:20b,GPT-OSS 20B,agent,40,39,1,0,0,0,40,97.5
+gpt-oss:20b,GPT-OSS 20B,executive,30,29,1,0,0,0,30,96.6667
+gpt-oss:20b,GPT-OSS 20B,companion,25,25,0,0,0,0,25,100.0
+gpt-oss:20b,GPT-OSS 20B,reason,20,16,4,0,0,0,20,80.0
+gpt-oss:20b,GPT-OSS 20B,context,20,20,0,0,0,0,20,100.0
+gpt-oss:20b,GPT-OSS 20B,vision,15,0,0,0,15,0,0,
+gpt-oss:20b,GPT-OSS 20B,recovery,10,5,5,0,0,0,10,50.0
+qwen3-coder:30b,Qwen3-Coder 30B,code,40,40,0,0,0,0,40,100.0
+qwen3-coder:30b,Qwen3-Coder 30B,agent,40,0,40,0,0,0,40,0.0
+qwen3-coder:30b,Qwen3-Coder 30B,executive,30,0,30,0,0,0,30,0.0
+qwen3-coder:30b,Qwen3-Coder 30B,companion,25,0,25,0,0,0,25,0.0
+qwen3-coder:30b,Qwen3-Coder 30B,reason,20,0,20,0,0,0,20,0.0
+qwen3-coder:30b,Qwen3-Coder 30B,context,20,20,0,0,0,0,20,100.0
+qwen3-coder:30b,Qwen3-Coder 30B,vision,15,0,0,0,15,0,0,
+qwen3-coder:30b,Qwen3-Coder 30B,recovery,10,3,7,0,0,0,10,30.0
+devstral-small-2:24b,Devstral Small 2 24B,code,40,40,0,0,0,0,40,100.0
+devstral-small-2:24b,Devstral Small 2 24B,agent,40,32,8,0,0,0,40,80.0
+devstral-small-2:24b,Devstral Small 2 24B,executive,30,30,0,0,0,0,30,100.0
+devstral-small-2:24b,Devstral Small 2 24B,companion,25,25,0,0,0,0,25,100.0
+devstral-small-2:24b,Devstral Small 2 24B,reason,20,0,20,0,0,0,20,0.0
+devstral-small-2:24b,Devstral Small 2 24B,context,20,19,1,0,0,0,20,95.0
+devstral-small-2:24b,Devstral Small 2 24B,vision,15,0,0,0,15,0,0,
+devstral-small-2:24b,Devstral Small 2 24B,recovery,10,4,6,0,0,0,10,40.0
+hf.co/ggml-org/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF:Q4_0,Nemotron 3.5 Lightning 30B Q4_0,code,40,40,0,0,0,0,40,100.0
+hf.co/ggml-org/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF:Q4_0,Nemotron 3.5 Lightning 30B Q4_0,agent,40,34,6,0,0,0,40,85.0
+hf.co/ggml-org/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF:Q4_0,Nemotron 3.5 Lightning 30B Q4_0,executive,30,24,6,0,0,0,30,80.0
+hf.co/ggml-org/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF:Q4_0,Nemotron 3.5 Lightning 30B Q4_0,companion,25,4,21,0,0,0,25,16.0
+hf.co/ggml-org/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF:Q4_0,Nemotron 3.5 Lightning 30B Q4_0,reason,20,16,4,0,0,0,20,80.0
+hf.co/ggml-org/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF:Q4_0,Nemotron 3.5 Lightning 30B Q4_0,context,20,6,0,2,0,12,6,100.0
+hf.co/ggml-org/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF:Q4_0,Nemotron 3.5 Lightning 30B Q4_0,vision,15,0,0,0,0,15,0,
+hf.co/ggml-org/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF:Q4_0,Nemotron 3.5 Lightning 30B Q4_0,recovery,10,0,0,0,0,10,0,

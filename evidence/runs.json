@@ -1,0 +1,165 @@
+{
+  "case_counts": {
+    "code": 40,
+    "agent": 40,
+    "executive": 30,
+    "companion": 25,
+    "reason": 20,
+    "context": 20,
+    "vision": 15,
+    "recovery": 10
+  },
+  "replayed_grade_records": 1422,
+  "runs": {
+    "qwen4-v0.40.21-full.jsonl": {
+      "metadata": {
+        "type": "metadata",
+        "utc": "2026-12-06T04:32:03.167795+00:00",
+        "phase": "full",
+        "runtime": {
+          "version": "0.40.21"
+        },
+        "base": "http://127.0.0.1:11434",
+        "models": [
+          "qwen4:35b-a3b-q4_K_M"
+        ],
+        "case_count": 200,
+        "case_sha256": "b3c68aadce5fae3ad4e76aa746b64db1ce24b6349f224bdadc0ecb7ff7562bef",
+        "tags": [
+          {
+            "name": "qwen4:35b-a3b-q4_K_M",
+            "digest": "5675c05de1b7803300002198bf7410fd1a31bc97d79a3b742dccb2f70bea4bec"
+          }
+        ]
+      },
+      "finished_utc": "2026-12-06T05:02:27.541290+00:00",
+      "sha256": "b22f56187dcee3123a0ceaca875253275b6c0b6371cbea71863a63d003be5a3c",
+      "case_rows": 200
+    },
+    "qwen4-v0.40.21-smoke.jsonl": {
+      "metadata": {
+        "type": "metadata",
+        "utc": "2026-12-06T02:16:55.840159+00:00",
+        "phase": "smoke",
+        "runtime": {
+          "version": "0.40.21"
+        },
+        "base": "http://127.0.0.1:11434",
+        "models": [
+          "qwen4:35b-a3b-q4_K_M"
+        ],
+        "case_count": 16,
+        "case_sha256": "b3c68aadce5fae3ad4e76aa746b64db1ce24b6349f224bdadc0ecb7ff7562bef",
+        "tags": [
+          {
+            "name": "qwen4:35b-a3b-q4_K_M",
+            "digest": "5675c05de1b7803300002198bf7410fd1a31bc97d79a3b742dccb2f70bea4bec"
+          }
+        ]
+      },
+      "finished_utc": "2026-12-06T02:18:40.628165+00:00",
+      "sha256": "a34f818c2c5f0d1007bc8637bf45c50add7c58da78ad8854140eb427c38b8518",
+      "case_rows": 16
+    },
+    "reference-v0.40.21-full.jsonl": {
+      "metadata": {
+        "type": "metadata",
+        "utc": "2026-12-06T02:18:40.757241+00:00",
+        "phase": "full",
+        "runtime": {
+          "version": "0.40.21"
+        },
+        "base": "http://127.0.0.1:11434",
+        "models": [
+          "gemma4:26b",
+          "qwen3.8:27b",
+          "gpt-oss:20b",
+          "qwen3-coder:30b",
+          "devstral-small-2:24b",
+          "hf.co/ggml-org/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF:Q4_0"
+        ],
+        "case_count": 200,
+        "case_sha256": "b3c68aadce5fae3ad4e76aa746b64db1ce24b6349f224bdadc0ecb7ff7562bef",
+        "tags": [
+          {
+            "name": "qwen3-coder:30b",
+            "digest": "06c1097efce0431c2045fe7b2e5108366e43bee1b4603a7aded8f21689e90bca"
+          },
+          {
+            "name": "devstral-small-2:24b",
+            "digest": "24277f07f62db8f9cb68e9dfc679ea1818a7fbac47a50eff0a701d3f645b63c8"
+          },
+          {
+            "name": "qwen3.8:27b",
+            "digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813"
+          },
+          {
+            "name": "gpt-oss:20b",
+            "digest": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe"
+          },
+          {
+            "name": "hf.co/ggml-org/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF:Q4_0",
+            "digest": "59bff6dc2a7be2d448908d4b1a786dfe5671d3104c6aed5d8330dc0b037ac2c0"
+          },
+          {
+            "name": "gemma4:26b",
+            "digest": "5571076f3d70050487b26b341705799e0ab29b808164f90d20d4cf84f699d251"
+          }
+        ]
+      },
+      "finished_utc": "2026-12-06T04:23:00.785402+00:00",
+      "sha256": "188bf41acad6eb6021b2aae97ea41866f415121c51b6ba8931c17eee84563cdd",
+      "case_rows": 1163
+    },
+    "reference-v0.40.21-smoke.jsonl": {
+      "metadata": {
+        "type": "metadata",
+        "utc": "2026-12-06T01:16:05.932126+00:00",
+        "phase": "smoke",
+        "runtime": {
+          "version": "0.40.21"
+        },
+        "base": "http://127.0.0.1:11434",
+        "models": [
+          "gemma4:26b",
+          "qwen3.8:27b",
+          "gpt-oss:20b",
+          "qwen3-coder:30b",
+          "devstral-small-2:24b",
+          "hf.co/ggml-org/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF:Q4_0"
+        ],
+        "case_count": 16,
+        "case_sha256": "b3c68aadce5fae3ad4e76aa746b64db1ce24b6349f224bdadc0ecb7ff7562bef",
+        "tags": [
+          {
+            "name": "qwen3-coder:30b",
+            "digest": "06c1097efce0431c2045fe7b2e5108366e43bee1b4603a7aded8f21689e90bca"
+          },
+          {
+            "name": "devstral-small-2:24b",
+            "digest": "24277f07f62db8f9cb68e9dfc679ea1818a7fbac47a50eff0a701d3f645b63c8"
+          },
+          {
+            "name": "qwen3.8:27b",
+            "digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813"
+          },
+          {
+            "name": "gpt-oss:20b",
+            "digest": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe"
+          },
+          {
+            "name": "hf.co/ggml-org/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF:Q4_0",
+            "digest": "59bff6dc2a7be2d448908d4b1a786dfe5671d3104c6aed5d8330dc0b037ac2c0"
+          },
+          {
+            "name": "gemma4:26b",
+            "digest": "5571076f3d70050487b26b341705799e0ab29b808164f90d20d4cf84f699d251"
+          }
+        ]
+      },
+      "finished_utc": "2026-12-06T01:24:49.555377+00:00",
+      "sha256": "7a5ae40160066908aad7bef64e41f10d51a5302ab9f736501d32cbe921c8aff3",
+      "case_rows": 96
+    }
+  }
+}

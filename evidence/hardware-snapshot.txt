@@ -1,0 +1,9 @@
+device publication snapshot (not historical per-case telemetry)
+2026-12-06T10:39:05Z
+name, memory.total [MiB], driver_version
+NVIDIA GeForce RTX 5090 Laptop GPU, 24463 MiB, 595.99.02
+MemTotal:       63871632 kB
+SwapTotal:       2097148 kB
+Linux 7.0.0-44-generic x86_64 GNU/Linux
+Python 3.14.4
+{"version":"0.40.21"}

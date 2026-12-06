@@ -1,0 +1,12 @@
+Verification of the frozen public benchmark snapshot
+2026-12-06T10:47:07Z
+REPLAY_PASS 1422 scored/error records; all four run files reconciled
+DERIVED_TABLES_PASS
+SELF_TEST_PASS Counter({'code': 40, 'agent': 40, 'executive': 30, 'companion': 25, 'reason': 20, 'context': 20, 'vision': 15, 'recovery': 10})
+NEMOTRON_RECONCILIATION_PASS {'PASS': 124, 'FAIL': 37, 'ERROR': 2} recorded 163 unrecorded 37
+GEMMA_GENERATION_CAP_DIAGNOSTIC reason 8 7
+GEMMA_GENERATION_CAP_DIAGNOSTIC vision 10 9
+All checks verify saved evidence consistency; no independent inference rerun is claimed.
+Pages:           6
+Page size:       595.44 x 841.68 pts (A4)
+File size:       135108 bytes

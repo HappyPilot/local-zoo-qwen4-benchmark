@@ -1,0 +1,9 @@
+{
+  "sha256": "2590105c1e3ff8b0af8a47323af2ad954b1d4d547ff93b56ec765f9967d397cd",
+  "upstream_sha256": "2590105c1e3ff8b0af8a47323af2ad954b1d4d547ff93b56ec765f9967d397cd",
+  "local_manifest_sha256": "5675c05de1b7803300002198bf7410fd1a31bc97d79a3b742dccb2f70bea4bec",
+  "blob_count": 6,
+  "total_blob_bytes": 36981026341,
+  "status": "PASS",
+  "note": "The original local filesystem path is omitted. All six blobs were checked during import. The public repository contains the manifest and receipts, not the model weights."
+}

@@ -1,0 +1,8 @@
+model,label,planned,recorded,passed,failed,error,not_applicable,unrecorded,scored,score_pct,text_pass,text_scored,text_pct,exact_format,invalid_tool_calls,code_false_success,median_decode_tok_s,wall_s,passes_per_hour,generated_tokens,max_case_prompt_tokens,peak_vram_mib,peak_gpu_temp_c,peak_gpu_power_w,min_available_ram_mib,memory_expected_substring_and_reads,memory_invalid_tool_cases
+qwen4:35b-a3b-q4_K_M,Qwen4 35B A3B Q4_K_M,200,200,167,33,0,0,0,200,83.5,152,185,82.1622,89,212,0,86.462,1822.993,329.7873,105246,24083,23599.0,77.0,193.71,14747,25,9
+gemma4:26b,Gemma 4 26B,200,200,179,21,0,0,0,200,89.5,174,185,94.0541,113,42,0,93.997,1790.629,359.8735,137558,24073,23595.0,73.0,196.25,14920,25,0
+qwen3.8:27b,Qwen3.8 27B,200,200,170,30,0,0,0,200,85.0,159,185,85.9459,61,239,0,63.7765,2037.215,300.4101,72592,24071,22285.0,78.0,142.02,13740,25,0
+gpt-oss:20b,GPT-OSS 20B,200,200,167,18,0,15,0,185,90.2703,167,185,90.2703,139,88,1,81.141,1170.377,513.6806,63308,18127,21945.0,73.0,198.71,23095,25,0
+qwen3-coder:30b,Qwen3-Coder 30B,200,200,63,122,0,15,0,185,34.0541,63,185,34.0541,24,387,0,143.097,582.806,389.1518,35173,24069,22953.0,75.0,163.71,23713,0,25
+devstral-small-2:24b,Devstral Small 2 24B,200,200,150,35,0,15,0,185,81.0811,150,185,81.0811,120,1,0,27.964,801.087,674.0841,7376,25069,22043.0,75.0,148.06,24098,25,0
+hf.co/ggml-org/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF:Q4_0,Nemotron 3.5 Lightning 30B Q4_0,200,163,124,37,2,0,37,161,77.0186,124,161,77.0186,60,36,0,109.711,1065.503,418.9571,88879,25072,21981.0,74.0,150.53,16845,21,1
