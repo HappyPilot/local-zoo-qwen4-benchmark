@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regenerate English report tables and figures from the verified summary."""
+"""Regenerate the historical December 5-6 English report tables and figures."""
 from pathlib import Path
 import json
 import matplotlib
@@ -37,7 +37,7 @@ def update(path,section,content):
     s=path.read_text();start=f"<!-- GENERATED_{section}_START -->";end=f"<!-- GENERATED_{section}_END -->"
     i=s.index(start)+len(start);j=s.index(end,i)
     path.write_text(s[:i]+"\n"+content+"\n"+s[j:])
-for p in [ROOT/"README.md",ROOT/"REPORT.md"]:update(p,"TABLE",overall)
+update(ROOT/"REPORT.md","TABLE",overall)
 update(ROOT/"REPORT.md","CATEGORY",category)
 update(ROOT/"REPORT.md","PERFORMANCE",perf)
 plt.rcParams.update({"font.family":"DejaVu Sans","font.size":10,"axes.spines.top":False,"axes.spines.right":False,"axes.spines.left":False,"axes.titleweight":"bold"})

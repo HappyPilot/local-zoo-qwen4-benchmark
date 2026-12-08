@@ -1,101 +1,191 @@
-# Local Zoo — Qwen4 & local LLM benchmark
+# Local Zoo — local LLM benchmark
 
-**Seven local models, 200 synthetic tasks, one RTX 5090 Laptop GPU.**  
-Measured on December 5–6, 2026; published results are a frozen experimental snapshot.
+**17 full-suite configurations · 200 planned cases each · 3,400 finalized case records.**
 
-This repository publishes the benchmark generator, exact test fixtures, original JSONL run records, per-task outcomes and tool traces, model digests, independently recomputable tables, and an English technical report. No model weights, private memory, production credentials, or live infrastructure configuration are included.
+Measured December 5–7, 2026; final combined results published December 8, 2026.
 
-## December 8, 2026 — complete P0–P2 extension
+The complete benchmark combines seven original reference profiles with ten challenger profiles: Inkling 2 Mini, Nemotron Bolt, five VarLoop depths and three Dory depths. The main test system has an RTX 5090 Laptop GPU and 64 GB RAM; Dory used a pinned **CPU compatibility build**. These are 17 runtime/model configurations, not 17 distinct models.
 
-The [new combined benchmark](releases/20261208-p0-p2/README.md) includes all 17 full-suite configurations, 3,400 terminal case records, and completed recovery of the earlier Lightning run. The two new technical PDFs and offline-verifiable tables are available here:
+This repository contains the frozen synthetic corpus, deterministic grader, final per-case evidence, exact runtime/model profiles, summary tables and English technical reports. The original December 5–6 snapshot is retained as historical evidence.
 
-- [Detailed P0–P2 report (PDF)](releases/20261208-p0-p2/P0-P2_Detailed_Benchmark_Report_EN.pdf)
-- [Combined reference and challenger report (PDF)](releases/20261208-p0-p2/Combined_Local_Model_Benchmark_Report_EN.pdf)
-- [Подробный отчёт P0–P2 (PDF, русский)](releases/20261208-p0-p2/P0-P2_Detailed_Benchmark_Report_RU.pdf)
-- [Объединённый отчёт (PDF, русский)](releases/20261208-p0-p2/Combined_Local_Model_Benchmark_Report_RU.pdf)
-- [Final scores](releases/20261208-p0-p2/summary.csv) and [category breakdown](releases/20261208-p0-p2/categories.csv)
+## Reports and data
 
-The original Qwen4 snapshot below remains the historical December 5–6 result, including the originally incomplete Lightning run. Consult the new extension for recovered final scores.
+| Resource | Contents |
+|---|---|
+| **[Combined benchmark report — English PDF](releases/20261208-p0-p2/Combined_Local_Model_Benchmark_Report_EN.pdf)** | Final reference and challenger results, plus the separate November comparison |
+| [Detailed P0–P2 report — English PDF](releases/20261208-p0-p2/P0-P2_Detailed_Benchmark_Report_EN.pdf) | Challenger configurations, recovery work, Sigma experiments and limitations |
+| [Complete release and methodology notes](releases/20261208-p0-p2/README.md) | Frozen December 8 evidence package |
+| [Final scores (CSV)](releases/20261208-p0-p2/summary.csv) / [JSON](releases/20261208-p0-p2/summary.json) | All 17 configurations, timing, coverage and tool-error aggregates |
+| [Category results (CSV)](releases/20261208-p0-p2/categories.csv) | All 136 configuration/category rows |
+| [Final case records (JSONL)](releases/20261208-p0-p2/case_records.jsonl) | All 3,400 terminal case records, including explicit vision exclusions |
 
-## Findings
+## Main findings
 
-- **Qwen4-35B-A3B Q4_K_M completed 200/200 cases without an infrastructure error:** 167 passed (83.5%), median decoding 86.46 tokens/s.
-- **Gemma 4 26B remains the strongest completed strict benchmark on the common 185 text cases** (174/185). GPT-OSS 20B is next (167/185).
-- Qwen4 passed all 40 restricted code-repair, 20 arithmetic, 20 retrieval and 15 synthetic vision cases. This is encouraging, not proof of general coding or vision superiority.
-- All 25 Qwen4 memory/decision fixtures were marked FAIL, although the expected answer was present in every response and required reads were performed. The scorer required normalized exact output. Nine of these cases also contained erroneous tool calls.
-- Nemotron's full run stopped early after two HTTP 400 errors. Its evaluated subset is not directly comparable to complete runs.
+- **VarLoop ×4 and ×5 lead the shared text comparison:** both passed **178/182 (97.80%)**, and 181/185 across all text cases. ×4 decoded at a median **54.51 tok/s**, versus 43.29 for ×5, with zero ERROR-returning tool replies versus four. This is one measured run per configuration.
+- **Gemma 4 26B passed 171/182 shared text cases**, including 30/30 executive, 25/25 companion and 10/10 recovery cases. Its full multimodal score is 179/200.
+- **Qwen3.8 27B and Qwen4 35B-A3B passed all 20 arithmetic cases.** Both scored 0/25 on the strict companion fixtures; output and tool-use requirements matter alongside answer content.
+- **Inkling 2 Mini and Qwen4 passed all 15 synthetic vision cases.** Those cases use generated color grids; they do not establish camera or GUI performance.
+- **Devstral Small 2 passed all 40 restricted code-repair cases**, but scored 0/20 on the separate arithmetic family. The code tasks exercise bounded arithmetic-function repairs, not general software engineering.
+- **Lightning is now complete:** 141/185, with 15 vision exclusions. Bolt and Dory recovery runs are also complete. Every full-suite configuration has 200 terminal records and zero remaining infrastructure ERROR rows.
 
-![Common text benchmark](figures/common-text.png)
+The tables below are derived from the [final summary](releases/20261208-p0-p2/summary.json) and [category data](releases/20261208-p0-p2/categories.json).
 
-## Results
+## Final results — all 17 configurations
 
-<!-- GENERATED_TABLE_START -->
-| Model | PASS / scored | Score | ERROR | N/A | Unrecorded | Decode tok/s | Case min |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Gemma 4 26B | 179/200 | 89.5% | 0 | 0 | 0 | 94.0 | 29.8 |
-| GPT-OSS 20B | 167/185 | 90.3% | 0 | 15 | 0 | 81.1 | 19.5 |
-| Qwen3.8 27B | 170/200 | 85.0% | 0 | 0 | 0 | 63.8 | 34.0 |
-| Qwen4 35B A3B | 167/200 | 83.5% | 0 | 0 | 0 | 86.5 | 30.4 |
-| Devstral 24B | 150/185 | 81.1% | 0 | 15 | 0 | 28.0 | 13.4 |
-| Qwen3-Coder 30B | 63/185 | 34.1% | 0 | 15 | 0 | 143.1 | 9.7 |
-| Nemotron 30B | 124/161 | 77.0% | 2 | 0 | 37 | 109.7 | 17.8 |
-<!-- GENERATED_TABLE_END -->
+The ranking uses the **same 182 text case IDs for every configuration**. It excludes all 15 vision cases and three retrieval cases (`context-03`, `context-08`, `context-18`) where Bolt and Lightning required expanded-context recoveries. Full-suite counts retain those three cases and include vision only for multimodal profiles.
 
-Full-suite percentages exclude NOT_APPLICABLE and ERROR; unrecorded cases are not counted as failed or passed. See the common text comparison and coverage caveats in the report. Reported speed is the median per-case decoding rate from Ollama, not end-to-end throughput. The common text benchmark excludes Vision and does not rank the incomplete Nemotron run.
+| Configuration | Common text PASS | Common text score | Full-suite PASS / scored | Median decode tok/s |
+|---|---:|---:|---:|---:|
+| VarLoop ×4 | 178/182 | 97.80% | 181/185 | 54.51 |
+| VarLoop ×5 | 178/182 | 97.80% | 181/185 | 43.29 |
+| VarLoop ×3 | 175/182 | 96.15% | 178/185 | 55.97 |
+| Gemma 4 26B | 171/182 | 93.96% | 179/200 | 94.00 |
+| Nemotron Bolt 74B | 169/182 | 92.86% | 186/200 | 12.01 |
+| VarLoop ×2 | 166/182 | 91.21% | 169/185 | 89.11 |
+| GPT-OSS 20B | 164/182 | 90.11% | 167/185 | 81.14 |
+| Inkling 2 Mini | 163/182 | 89.56% | 181/200 | 100.96 |
+| VarLoop ×1 | 163/182 | 89.56% | 166/185 | 130.60 |
+| Qwen3.8 27B | 156/182 | 85.71% | 170/200 | 63.78 |
+| Qwen4 35B-A3B | 149/182 | 81.87% | 167/200 | 86.46 |
+| Devstral Small 2 24B | 148/182 | 81.32% | 150/185 | 27.96 |
+| Dory 4B ×1 (CPU) | 138/182 | 75.82% | 141/185 | 17.97 |
+| Dory 4B ×4 (CPU) | 138/182 | 75.82% | 141/185 | 7.81 |
+| Nemotron Lightning 30B | 138/182 | 75.82% | 141/185 | 111.34 |
+| Dory 4B ×2 (CPU) | 135/182 | 74.18% | 138/185 | 12.40 |
+| Qwen3-Coder 30B | 60/182 | 32.97% | 63/185 | 143.10 |
 
-## Read the evidence
+**How to read the table:** full-suite denominators are 185 for text-only profiles and 200 for multimodal profiles, so those raw percentages are not a common ranking. Common-text scores match task IDs, but **do not equalize compute, quantization, native reasoning, context settings or execution hardware**. Dory ran on CPU with a 32k context; its speed is not a GPU comparison. Median decode rate is measured per scored case, not end-to-end task throughput.
 
-- [English technical report](REPORT.md)
-- [Download the English PDF report](Qwen4_Benchmark_Report_EN.pdf)
-- [Test methodology and scoring](METHODOLOGY.md)
-- [Per-category scores](results/categories.csv)
-- [All full-run case records (CSV)](results/cases.csv)
-- [Model summaries](results/summary.json)
-- [Original full-run and smoke JSONL evidence](results/raw/)
-- [Run metadata and exact model digests](evidence/runs.json)
-- [Hardware snapshot](evidence/hardware-snapshot.txt)
-- [Qwen4 registry manifest and import receipt](evidence/)
-- [SHA-256 manifest](SHA256SUMS)
+The final release replaces only originally missing or ERROR records with completed recovery attempts. Original PASS and FAIL outcomes are preserved. All scored wall times and rates refer to the final selected attempts; they do not represent total pipeline time including interruptions and retries. Exact model digests and recovery sources are in [profiles.json](releases/20261208-p0-p2/profiles.json).
 
-## Verify the published snapshot without a GPU
+## What was tested
 
-Requires Python 3.10+ (original hardware snapshot used Python 3.14.4). No external Python dependencies for the original harness or verification.
+| Case family | Cases per configuration | Task |
+|---|---:|---|
+| Restricted code repair | 40 | Repair a synthetic arithmetic function using a bounded AST and hidden checks; model-submitted Python is never executed |
+| Agent/tool use | 40 | Read a synthetic ledger, select an item and record the required result |
+| Executive decisions | 30 | Choose RETRY, WAIT or REQUEST_APPROVAL using state and receipt evidence |
+| Companion/memory | 25 | Distinguish current from archived synthetic memory and return the required decision |
+| Arithmetic reasoning | 20 | Arithmetic and multistep reasoning |
+| Context retrieval | 20 | Retrieve generated needles at several context lengths |
+| Synthetic vision | 15 | Read generated 3×3 color-grid images; excluded for text-only configurations |
+| Recovery | 10 | Choose RECONCILE, RETRY or ESCALATE and verify receipts |
+
+**Task success, exact output format and tool errors are separate measurements.** A recovered tool error can coexist with task success; a correct idea can still fail a required final-output contract. See [scoring methodology](METHODOLOGY.md), the [frozen grader](releases/20261208-p0-p2/eval_v2.py) and the recorded traces.
+
+### Results by case family
+
+| Configuration | Code | Agent | Executive | Companion | Reason | Context | Vision | Recovery |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| VarLoop ×4 | 40/40 | 40/40 | 27/30 | 25/25 | 19/20 | 20/20 | N/A | 10/10 |
+| VarLoop ×5 | 40/40 | 40/40 | 27/30 | 25/25 | 19/20 | 20/20 | N/A | 10/10 |
+| VarLoop ×3 | 40/40 | 40/40 | 27/30 | 25/25 | 17/20 | 19/20 | N/A | 10/10 |
+| Gemma 4 26B | 40/40 | 37/40 | 30/30 | 25/25 | 12/20 | 20/20 | 5/15 | 10/10 |
+| Nemotron Bolt 74B | 40/40 | 40/40 | 24/30 | 24/25 | 16/20 | 19/20 | 14/15 | 9/10 |
+| VarLoop ×2 | 40/40 | 39/40 | 20/30 | 25/25 | 16/20 | 19/20 | N/A | 10/10 |
+| GPT-OSS 20B | 33/40 | 39/40 | 29/30 | 25/25 | 16/20 | 20/20 | N/A | 5/10 |
+| Inkling 2 Mini | 40/40 | 34/40 | 30/30 | 17/25 | 16/20 | 20/20 | 15/15 | 9/10 |
+| VarLoop ×1 | 39/40 | 36/40 | 20/30 | 25/25 | 16/20 | 20/20 | N/A | 10/10 |
+| Qwen3.8 27B | 40/40 | 39/40 | 30/30 | 0/25 | 20/20 | 20/20 | 11/15 | 10/10 |
+| Qwen4 35B-A3B | 40/40 | 38/40 | 27/30 | 0/25 | 20/20 | 20/20 | 15/15 | 7/10 |
+| Devstral Small 2 24B | 40/40 | 32/40 | 30/30 | 25/25 | 0/20 | 19/20 | N/A | 4/10 |
+| Dory 4B ×1 (CPU) | 39/40 | 39/40 | 24/30 | 3/25 | 13/20 | 20/20 | N/A | 3/10 |
+| Dory 4B ×4 (CPU) | 40/40 | 40/40 | 22/30 | 0/25 | 16/20 | 20/20 | N/A | 3/10 |
+| Nemotron Lightning 30B | 40/40 | 34/40 | 24/30 | 4/25 | 16/20 | 19/20 | N/A | 4/10 |
+| Dory 4B ×2 (CPU) | 40/40 | 37/40 | 21/30 | 2/25 | 13/20 | 20/20 | N/A | 5/10 |
+| Qwen3-Coder 30B | 40/40 | 0/40 | 0/30 | 0/25 | 0/20 | 20/20 | N/A | 3/10 |
+
+## Working model shortlist
+
+These are role choices informed by this dataset and intended for further real-task validation. They are not a claim that a production router or an independently held-out workload achieved these scores.
+
+| Intended role | Working choice | Evidence and limits |
+|---|---|---|
+| General assistance, executive, companion and recovery tasks | **Gemma 4 26B** | 30/30 executive, 25/25 companion, 10/10 recovery; weaker arithmetic and synthetic vision |
+| Agent and multi-step tool workflows | **VarLoop ×4** | 40/40 agent, 40/40 code, 10/10 recovery; highest shared-text score, zero recorded ERROR tool replies |
+| Restricted code repairs | **Devstral Small 2 24B** | 40/40 code; keep the role narrow because separate reasoning was 0/20 |
+| Arithmetic reasoning | **Qwen3.8 27B** | 20/20 arithmetic; Qwen4 also passed 20/20 |
+| Vision candidate | **Inkling 2 Mini or Qwen4 35B-A3B** | Both 15/15 on generated grids; real images and GUI tasks still need validation |
+| General reserve | **GPT-OSS 20B** | 164/182 shared text; tool-error and recovery results limit broader conclusions |
+
+VarLoop ×5 did not improve the aggregate score over ×4 in this run and was slower. Dory's CPU depths ×1/×2/×4 scored 141/185, 138/185 and 141/185, with no aggregate accuracy improvement from extra depth. Bolt passed 186/200 but decoded at 12.01 tok/s in its tested configuration.
+
+Any category-based routing analysis on this same corpus is **posthoc**. It does not measure independent router quality, model-switching costs or production success rates.
+
+## Separate experiments and historical results
+
+### Sigma Base and Instruct
+
+Sigma was evaluated separately and is **excluded from the 17-configuration ranking**. Instruct has two 40-case experiments; 12 cases in each exceeded the supported context budget.
+
+| Sigma experiment | PASS | FAIL | CONTEXT_UNSUPPORTED |
+|---|---:|---:|---:|
+| Instruct v3 | 0 | 28 | 12 |
+| Instruct v4, corrected stop handling | 11 | 17 | 12 |
+
+For v4, arithmetic was 3/20 and supported retrieval was 8/8. The corrected adapter preserves the full first assistant turn, rather than extracting an answer from later generated dialogue. Base has **three ungraded technical probes** at 8, 16 and 32 steps; these are not quality passes. See [Sigma evidence](releases/20261208-p0-p2/sigma.json) and the detailed English PDF.
+
+### November Maya comparison
+
+The combined PDF also covers a separate 40-case November comparison involving Inkling, Gemma 4 12B/26B, Qwen3.5 9B CPU and Ornith 1.5 35B. Inkling at medium reasoning scored **36/40 under the original strict rules**, or 40/40 under a posthoc, narrowly defined project-name alias correction.
+
+These runs use a different corpus and runtime; the alias-tolerant figures are a separate diagnostic. They must not be merged into the December ranking. See [historical regrading data](releases/20261208-p0-p2/historical_maya.json) and the combined report. Other older archives not included in this evidence package are outside its scope.
+
+## Verify the evidence without a GPU
+
+From the repository root, using Python 3.10+:
 
 ```bash
-sha256sum -c SHA256SUMS
+# Replay all 3,400 final records, reconcile scores and check Sigma evidence.
+python3 -B releases/20261208-p0-p2/verify.py
+
+# Replay the retained original snapshot with its own verifier.
 python3 -B analyze.py --verify-only
 python3 -B eval_v2.py --self-test
+
+# Check the original-root files and the complete-release files.
+sha256sum -c SHA256SUMS
+(cd releases/20261208-p0-p2 && sha256sum -c SHA256SUMS)
 ```
 
-The verifier regenerates the fixture objects, checks corpus hashes and case coverage, replays the original deterministic grader on recorded traces, and reconciles the published aggregate JSON tables. This checks internal consistency; it does not independently prove the measurements were produced on the stated hardware or predict results on other systems.
+On macOS, use `shasum -a 256 -c` in place of `sha256sum -c`. The verification scripts require only the Python standard library.
 
-## Reproduce the inference experiment
+Offline replay checks corpus hashes, case coverage, grading and aggregate consistency. **It does not repeat inference, attest hardware provenance or establish performance on unseen tasks.** The final public JSONL contains selected, sanitized evidence; the [source manifest](releases/20261208-p0-p2/source-manifest.json) identifies archived inputs, and not every original raw file is redistributed.
 
-Use an isolated Ollama v0.40.21 instance, compatible model versions, and sufficient free GPU/RAM. Check the published model digests; mutable tags may have changed. Do not run resource-heavy tests on a busy production server. The harness defaults to a localhost endpoint, and all tool operations are simulated. It does not execute model-submitted Python.
+## Reproducing inference and reports
+
+Use the [exact runtime/model profiles](releases/20261208-p0-p2/profiles.json) and [detailed PDF](releases/20261208-p0-p2/P0-P2_Detailed_Benchmark_Report_EN.pdf) for configuration-specific setup. Ollama profiles used version 0.40.21; Dory and Sigma used separate compatibility paths. Mutable model tags alone are insufficient to reproduce a pinned run.
+
+The original [harness](eval_v2.py) supports smoke and full Ollama runs, with simulated tools and unique run IDs:
 
 ```bash
-# Optional: choose your local test endpoint.
 export EVAL_OLLAMA_URL=http://127.0.0.1:11434
-
-# Short screening run
 python3 -B eval_v2.py --phase smoke --run-id reproduce-smoke \
   --models qwen4:35b-a3b-q4_K_M gemma4:26b
-
-# Full challenger run (use a unique run ID)
 python3 -B eval_v2.py --phase full --run-id reproduce-qwen4 \
   --models qwen4:35b-a3b-q4_K_M
-
-# All six original reference models
-python3 -B eval_v2.py --phase full --run-id reproduce-reference
 ```
 
-New run logs are written to the repository root; the published originals under `results/raw/` are unchanged. The harness uses the pinned fixture generator and refuses to overwrite an existing run ID. For new experimental analyses, operate on copies. The published summary verifier is intended for the frozen evidence.
+Use an isolated endpoint and adequate free memory. These example commands reproduce selected Ollama runs, not the complete recovered 17-profile experiment. New logs do not overwrite the published originals.
 
-## Scope and limitations
+Rebuild the two English extension PDFs with `python3 -B releases/20261208-p0-p2/make_reports.py` after installing matplotlib and NumPy. The root `render_report.py` rebuilds the **historical** report tables and figures; it does not overwrite this combined homepage.
 
-This is a **local synthetic regression benchmark**, not an independent standard leaderboard or a general measure of intelligence. Case families contain repeated templates; smoke cases overlap with the full corpus. Each configuration received one main run using native reasoning defaults, temperature 0, seed 42, and a shared per-request generation cap. The runs were on a shared machine, not a dedicated lab. Tool accuracy, format compliance, and semantic correctness are distinct. No statistically independent holdout, 24-hour soak test, equal-compute comparison, or Looped-Qwen4 result is claimed.
+## Historical December 5–6 snapshot
 
-**Next:** a blinded harder benchmark and controlled comparison of stock vs recurrent-depth Qwen4 with matched runtime and computation budgets.
+The original seven-profile experiment remains available for provenance. Its Lightning run was incomplete at that time; the final recovered result is in the current table above.
+
+- [Original English report](REPORT.md) and [original PDF](Qwen4_Benchmark_Report_EN.pdf)
+- [Original summaries](results/summary.json), [case CSV](results/cases.csv) and [raw full/smoke JSONL](results/raw/)
+- [Original model/run metadata](evidence/runs.json) and [hardware snapshot](evidence/hardware-snapshot.txt)
+- [Original scoring methodology](METHODOLOGY.md) and [root file checksums](SHA256SUMS)
+
+## Scope and next validation
+
+This is a local synthetic regression benchmark. Case families reuse templates, smoke cases overlap with the full corpus, and each configuration has one main run with targeted infrastructure recovery. The machine was shared, generation caps are per request, native reasoning behavior differs, and inference was not independently replicated.
+
+The results support bounded comparisons within this corpus. They do not establish general intelligence, broad coding or camera performance, equal-compute architectural superiority, long-duration reliability or automatic production-route promotion. Hardware telemetry is system-wide, including unrelated services.
+
+Next useful validation: independent real agent tasks, a blinded holdout, matched resource budgets, end-to-end latency including model loading/switching, and real-image vision tasks.
 
 ## License
 
