@@ -1,0 +1,60 @@
+{
+  "method": "Tolerate only unambiguous prefix Project <name> for context project field when task count matches. All other scoring unchanged; original source run JSON preserved.",
+  "scores": {
+    "inkling-none": {
+      "n": 40,
+      "strict": 22,
+      "semantic_with_project_prefix": 26,
+      "alias_cases": [
+        "context01",
+        "context02",
+        "context05",
+        "context06"
+      ]
+    },
+    "inkling-medium": {
+      "n": 40,
+      "strict": 36,
+      "semantic_with_project_prefix": 40,
+      "alias_cases": [
+        "context00",
+        "context01",
+        "context02",
+        "context06"
+      ]
+    },
+    "gemma12": {
+      "n": 40,
+      "strict": 28,
+      "semantic_with_project_prefix": 30,
+      "alias_cases": [
+        "context02",
+        "context06"
+      ]
+    },
+    "gemma26": {
+      "n": 40,
+      "strict": 26,
+      "semantic_with_project_prefix": 29,
+      "alias_cases": [
+        "context00",
+        "context02",
+        "context06"
+      ]
+    },
+    "ornith35": {
+      "n": 40,
+      "strict": 25,
+      "semantic_with_project_prefix": 25,
+      "alias_cases": []
+    },
+    "qwen9": {
+      "n": 40,
+      "strict": 26,
+      "semantic_with_project_prefix": 27,
+      "alias_cases": [
+        "context02"
+      ]
+    }
+  }
+}

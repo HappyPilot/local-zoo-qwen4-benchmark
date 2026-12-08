@@ -5,6 +5,16 @@ Measured on December 5–6, 2026; published results are a frozen experimental sn
 
 This repository publishes the benchmark generator, exact test fixtures, original JSONL run records, per-task outcomes and tool traces, model digests, independently recomputable tables, and an English technical report. No model weights, private memory, production credentials, or live infrastructure configuration are included.
 
+## December 8, 2026 — complete P0–P2 extension
+
+The [new combined benchmark](releases/20261208-p0-p2/README.md) includes all 17 full-suite configurations, 3,400 terminal case records, and completed recovery of the earlier Lightning run. The two new technical PDFs and offline-verifiable tables are available here:
+
+- [Detailed P0–P2 report (PDF)](releases/20261208-p0-p2/P0-P2_Detailed_Benchmark_Report_EN.pdf)
+- [Combined reference and challenger report (PDF)](releases/20261208-p0-p2/Combined_Local_Model_Benchmark_Report_EN.pdf)
+- [Final scores](releases/20261208-p0-p2/summary.csv) and [category breakdown](releases/20261208-p0-p2/categories.csv)
+
+The original Qwen4 snapshot below remains the historical December 5–6 result, including the originally incomplete Lightning run. Consult the new extension for recovered final scores.
+
 ## Findings
 
 - **Qwen4-35B-A3B Q4_K_M completed 200/200 cases without an infrastructure error:** 167 passed (83.5%), median decoding 86.46 tokens/s.

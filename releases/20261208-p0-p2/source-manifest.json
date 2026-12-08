@@ -1,0 +1,470 @@
+{
+  "baseline/qwen4-v0.40.21-full.jsonl": {
+    "sha256": "b22f56187dcee3123a0ceaca875253275b6c0b6371cbea71863a63d003be5a3c",
+    "bytes": 390463
+  },
+  "baseline/qwen4-v0.40.21-smoke.jsonl": {
+    "sha256": "a34f818c2c5f0d1007bc8637bf45c50add7c58da78ad8854140eb427c38b8518",
+    "bytes": 27943
+  },
+  "baseline/reference-v0.40.21-full.jsonl": {
+    "sha256": "188bf41acad6eb6021b2aae97ea41866f415121c51b6ba8931c17eee84563cdd",
+    "bytes": 1970867
+  },
+  "baseline/reference-v0.40.21-smoke.jsonl": {
+    "sha256": "7a5ae40160066908aad7bef64e41f10d51a5302ab9f736501d32cbe921c8aff3",
+    "bytes": 147403
+  },
+  "inkling-2-mini-full.jsonl": {
+    "sha256": "ce51f0accd1f4c1eceb1b22fda69e57b1b783977f340735202a3fd6ecad3e5e1",
+    "bytes": 365524
+  },
+  "localzoo-eval-bolt-nodraft-ngl24-full.jsonl": {
+    "sha256": "60123250428afc6566304a8c3d9d0fdb2f4a11674deee0230d656fb1fb3192ce",
+    "bytes": 262770
+  },
+  "localzoo-eval-dory-pinned-cpu-loop-1-full.jsonl": {
+    "sha256": "f33a66436c75e339167281b3caaaba0fe4f1dfdb608a0ff618b74573f5a6dd17",
+    "bytes": 289787
+  },
+  "localzoo-eval-dory-pinned-cpu-loop-2-full.jsonl": {
+    "sha256": "dff271e77f87945030dfd67e0d4570774f22abbecc43d7074da7570cbcdfdf65",
+    "bytes": 191556
+  },
+  "localzoo-eval-dory-pinned-cpu-loop-4-full.jsonl": {
+    "sha256": "c72289187a33483eec012a03d855556d7179ecc8a6d90a969425e2a4a616720f",
+    "bytes": 253695
+  },
+  "localzoo-eval-varloop-loop-1-text-full.jsonl": {
+    "sha256": "f42a724c520f55501fd21fbb42c48cd7a8e6c789e40774007d6522a59b4fcd29",
+    "bytes": 304146
+  },
+  "localzoo-eval-varloop-loop-2-text-full.jsonl": {
+    "sha256": "9ec2c5df88b5290e82b6a04f2faccd147392b74b4e9f5d43cd528ef3e0fe9114",
+    "bytes": 295705
+  },
+  "localzoo-eval-varloop-loop-3-text-full.jsonl": {
+    "sha256": "d92e2c7fffdc8a672f966ce0af9844a69f5f7fe448ba4c78f61adcdf79205c29",
+    "bytes": 295677
+  },
+  "localzoo-eval-varloop-loop-4-text-full.jsonl": {
+    "sha256": "d0eabcdb7fc70225b63ae5b6b945d75c9c1fd7f2868fd8f23b38bbc78f3f1468",
+    "bytes": 292276
+  },
+  "localzoo-eval-varloop-loop-5-text-full.jsonl": {
+    "sha256": "196ef3be359de197f1541c5769f6c449371a25793f40bb52045da777eac6d57c",
+    "bytes": 294648
+  },
+  "inkling-2-mini-smoke.jsonl": {
+    "sha256": "e148f10c5e4ce0b009a764859fbe1694a25413bae9d7e8311b8e9e665a8bc315",
+    "bytes": 26278
+  },
+  "localzoo-eval-bolt-nodraft-ngl24-smoke.jsonl": {
+    "sha256": "7403343d82177e8474b7d21911f6014c1207bc78389f3bc510ffd8bd9b866e15",
+    "bytes": 24150
+  },
+  "localzoo-eval-dory-loop-1-text-smoke.jsonl": {
+    "sha256": "5716ebf0e622108c9cf02d9ea619ff183ce980c090f11cb1bd8539fb7a138392",
+    "bytes": 2066
+  },
+  "localzoo-eval-dory-loop-2-text-smoke.jsonl": {
+    "sha256": "9812002ab62dfd23540d3be8eb9b1ba8a5bd3f5c41bce18590a8d0681924b92e",
+    "bytes": 2067
+  },
+  "localzoo-eval-dory-loop-4-text-smoke.jsonl": {
+    "sha256": "479223f1c1808320517c5f5297613a8ed8bfb908d479eba29715229322f495f3",
+    "bytes": 2068
+  },
+  "localzoo-eval-dory-pinned-cpu-loop-1-smoke.jsonl": {
+    "sha256": "8e2f36af462b54073d637721f9c174e3f10eceb31e88fdb4df353060f637b6f2",
+    "bytes": 21481
+  },
+  "localzoo-eval-dory-pinned-cpu-loop-2-smoke.jsonl": {
+    "sha256": "e27b0c1b37ef1ec97fdbf5e988c4b196e0a911fe63183319f3fbe3c0ff66f564",
+    "bytes": 21107
+  },
+  "localzoo-eval-dory-pinned-cpu-loop-4-smoke.jsonl": {
+    "sha256": "5c6686125648836caaca088dcf57b5e94a90494bf869f5d4f68a87b6bb89cfb9",
+    "bytes": 20037
+  },
+  "localzoo-eval-varloop-loop-1-text-smoke.jsonl": {
+    "sha256": "805d7f0db3dab821e1e112bde65e79a5a6b45235f0baaada0227d5cf3fd7bff0",
+    "bytes": 22401
+  },
+  "localzoo-eval-varloop-loop-2-text-smoke.jsonl": {
+    "sha256": "a56cae63a072b341b29ff614273fcf5f0fc0450c5db09dd85cbc96e6db95147b",
+    "bytes": 22158
+  },
+  "localzoo-eval-varloop-loop-3-text-smoke.jsonl": {
+    "sha256": "7531a0b495dd31f2f4e91c3bd952d61603d580ce494a857e0e692c8d674e8065",
+    "bytes": 22127
+  },
+  "localzoo-eval-varloop-loop-4-text-smoke.jsonl": {
+    "sha256": "a700c2c9ce29d6689bdf0621e7b02bddb7e1a8652170d30cc3c5a9617f0e22f8",
+    "bytes": 22711
+  },
+  "localzoo-eval-varloop-loop-5-text-smoke.jsonl": {
+    "sha256": "9411a38a63c0946799db8f745d7884bb9d6c4aedc248b819eaa0d7e2aaab2d02",
+    "bytes": 22209
+  },
+  "nemotron-3.5-bolt-smoke.jsonl": {
+    "sha256": "338663bf26e0383cd39821121d3431ade72aab23894e32322c08cf1dd52036d5",
+    "bytes": 2016
+  },
+  "repair-results/resume-v3-bolt.jsonl": {
+    "sha256": "2745107e7b706767ab87fa347d505524a6c3edca9579ea6145fe813e7661e2bc",
+    "bytes": 54818
+  },
+  "repair-results/resume-v3-dory2.jsonl": {
+    "sha256": "e3bd28f6374a7230c5b7767193bc86b050fd22accd1120b518bf98fbef41671a",
+    "bytes": 114862
+  },
+  "repair-results/resume-v3-dory4.jsonl": {
+    "sha256": "866dc9fec9a325237e647ba4c7ee8aa0013b38b4f3b15d62f0f82965fe4d928b",
+    "bytes": 39502
+  },
+  "repair-results/resume-v3-lightning.jsonl": {
+    "sha256": "d5963754d5723bb0fea123e09722590af7e87165726cf18e3e1beaab984fb0f6",
+    "bytes": 2369
+  },
+  "repair-results/resume-v5-lightning.jsonl": {
+    "sha256": "0ca63e655b7f3cb96e6798799b64294c239de4ab688091aef7c2ea6f6cc79152",
+    "bytes": 48224
+  },
+  "repair-results/sigma-instruct-summary.json": {
+    "sha256": "6a9ae2ae7ca985671f068f732b59ed9de1c38dad317a82749db4dff74d22c1a5",
+    "bytes": 30573
+  },
+  "repair-results/sigma-instruct-v4-summary.json": {
+    "sha256": "eba1c6b9ff65f7ad2f37d68e8ec57cf9b265add59cd1044d8bef86bdd57bcde1",
+    "bytes": 42663
+  },
+  "repair-results/sigma-base-window-0-0-v3-20261207T091040.jsonl": {
+    "sha256": "8880c17d1522160e117e05ae32e094fab9a096c5a9c0045931db55e3ce498814",
+    "bytes": 1546
+  },
+  "repair-results/sigma-instruct-window-32-33-v3-20261207T104033.jsonl": {
+    "sha256": "fbacecb6d77bb8081947662850006bef49f6a685c972ee9e659db5327fddc3a9",
+    "bytes": 468
+  },
+  "repair-results/sigma-instruct-window-4-5-v3-20261207T092106.jsonl": {
+    "sha256": "cb25b3bf6511227c46cace9888d60cda3db578d06a0e86d30b1915f1bc850010",
+    "bytes": 1146
+  },
+  "repair-results/sigma-instruct-window-2-3-v3-20261207T091459.jsonl": {
+    "sha256": "f65e361ccfeed2d64b1872c2698bed8b95b4a8561f187780ef0d94533c4d698c",
+    "bytes": 1196
+  },
+  "repair-results/sigma-instruct-window-22-23-v3-20261207T101027.jsonl": {
+    "sha256": "9d0c0519900906b6a36728da613e390de9a5c6b8b7f5511d17a7565f03824162",
+    "bytes": 468
+  },
+  "repair-results/sigma-instruct-window-27-28-v3-20261207T102511.jsonl": {
+    "sha256": "4df92e845dfecb9b19084b16c85fb5ec488e8081d8bc18d5029b2f188ca09a88",
+    "bytes": 468
+  },
+  "repair-results/sigma-instruct-window-30-31-v3-20261207T103152.jsonl": {
+    "sha256": "90126fe890e57f6aa1280a6805f1bd013452236533da1c341bd2bf74573abcbe",
+    "bytes": 1426
+  },
+  "repair-results/sigma-instruct-window-17-18-v3-20261207T095514.jsonl": {
+    "sha256": "87ff6879880e1c94c22713a6e6540e6eac9439727ed85d3e38124b5c35850e35",
+    "bytes": 1062
+  },
+  "repair-results/sigma-instruct-window-15-16-v3-20261207T095049.jsonl": {
+    "sha256": "4ec3766784be7d70074a0fdb2f30bb26b50c9f23d082f8ac4e92103bfc5e7667",
+    "bytes": 1233
+  },
+  "repair-results/sigma-instruct-window-16-17-v3-20261207T095302.jsonl": {
+    "sha256": "fb90bccb48e360f58adf7522f5982d2b385637bd86ac80311ccad3578b722812",
+    "bytes": 1181
+  },
+  "repair-results/sigma-instruct-window-8-9-v3-20261207T093137.jsonl": {
+    "sha256": "a1d6e1863bd8c2a2c8ff4cdd4dfde345cc1e7249a95726326ae548639241a7fd",
+    "bytes": 1047
+  },
+  "repair-results/sigma-instruct-window-34-35-v3-20261207T105019.jsonl": {
+    "sha256": "76880e84d900a2236e06ded98a89760947bc4ced005b70b95c6601d6ef814534",
+    "bytes": 469
+  },
+  "repair-results/sigma-instruct-window-14-15-v3-20261207T094658.jsonl": {
+    "sha256": "df9dd80a848434f3a77ea105f11d14e2a86328df1cf60b03fc79442f5e056db7",
+    "bytes": 1182
+  },
+  "repair-results/sigma-instruct-window-23-24-v3-20261207T101242.jsonl": {
+    "sha256": "92fd87ac8f42e6b851183f8241e67180a8d71e2cccaf0ffb140d2b000ba55fa6",
+    "bytes": 469
+  },
+  "repair-results/sigma-instruct-window-11-12-v3-20261207T093811.jsonl": {
+    "sha256": "0abbf293f927301f4fbeced14d18684af93a1f415ae40f7dff741fdbda309be3",
+    "bytes": 608
+  },
+  "repair-results/sigma-instruct-window-35-36-v3-20261207T105234.jsonl": {
+    "sha256": "7c78ca2036fab1b0629d2dfdbd07fc85eb7fd9ca2190052d9dd6f856b4eb1044",
+    "bytes": 1412
+  },
+  "repair-results/sigma-instruct-window-7-8-v3-20261207T092741.jsonl": {
+    "sha256": "c385df3282cd4fe26dac359d6020d0358ea2d9ce36037a8d31a7240ede8e784e",
+    "bytes": 911
+  },
+  "repair-results/sigma-instruct-window-10-11-v3-20261207T093601.jsonl": {
+    "sha256": "73f0fbc4e15ad8ca7626d4ec256446ee06c0bb3fa736816691af4453bf1b094c",
+    "bytes": 1137
+  },
+  "repair-results/sigma-instruct-window-38-39-v3-20261207T110035.jsonl": {
+    "sha256": "c4783b50467cde8af60ac18749a347b2d7e5e2afa09a258ff3567e7519beb198",
+    "bytes": 470
+  },
+  "repair-results/sigma-instruct-window-19-20-v3-20261207T100113.jsonl": {
+    "sha256": "b42b28ea0765d58b62c49920b1c3c78e23a5aeb4cb20f1da284b0330cc48cbd1",
+    "bytes": 1315
+  },
+  "repair-results/sigma-instruct-window-13-14-v3-20261207T094435.jsonl": {
+    "sha256": "76ca04e856b29c272fd8d8e15e69b0575cc82f81cac36bc44a3ca717fdbb4d59",
+    "bytes": 970
+  },
+  "repair-results/sigma-instruct-window-24-25-v3-20261207T101640.jsonl": {
+    "sha256": "3c67d2baf0464c92560081ef6189546410696b71437bb19979269eb3d5b9deb0",
+    "bytes": 470
+  },
+  "repair-results/sigma-instruct-window-18-19-v3-20261207T095722.jsonl": {
+    "sha256": "74dac80b7ebe8ab38e30a6bb353e889e92bfddf760415284af1ba2bd01d68e32",
+    "bytes": 1071
+  },
+  "repair-results/sigma-instruct-window-25-26-v3-20261207T101857.jsonl": {
+    "sha256": "68b1d6529786e4983530871f504a8b9228aa374ff1aa23d658347f04f0d8a91b",
+    "bytes": 1058
+  },
+  "repair-results/sigma-instruct-window-12-13-v3-20261207T094223.jsonl": {
+    "sha256": "95d1d74c75ef95a0e430bd3648f105d26a28e44c514a129cf0b28308fa9fcee4",
+    "bytes": 1132
+  },
+  "repair-results/sigma-instruct-window-3-4-v3-20261207T091709.jsonl": {
+    "sha256": "49f3bcc406dda12db3aa28261cbdcdfa40fe91c4b2efc06cb6c7969041ae7a2a",
+    "bytes": 1036
+  },
+  "repair-results/sigma-instruct-window-28-29-v3-20261207T102726.jsonl": {
+    "sha256": "b6671ed3e55c6b8a313b42a89cb76079438bb7822a4dcdc92dd9dbfd59821cbf",
+    "bytes": 469
+  },
+  "repair-results/sigma-instruct-window-21-22-v3-20261207T100826.jsonl": {
+    "sha256": "1b2348012e3f1bdb8c4ff2d2e93d9a131b43a81d7c0aa1b3f68a2bae6584d8b9",
+    "bytes": 1069
+  },
+  "repair-results/sigma-instruct-window-26-27-v3-20261207T102112.jsonl": {
+    "sha256": "8c8945787b77651d6425ddf508a848cfdcafa1f45911657a7aee096283bec192",
+    "bytes": 1040
+  },
+  "repair-results/sigma-instruct-window-6-7-v3-20261207T092531.jsonl": {
+    "sha256": "8b5fabc9094b5669432788cfe5a756f03d126d1943ffc0951aeda8dbe4fc5439",
+    "bytes": 1185
+  },
+  "repair-results/sigma-instruct-window-39-40-v3-20261207T110422.jsonl": {
+    "sha256": "6a070c4afa2043c11e22e9b814235d5fd05daf4879a7fdffcc42c1c1476b3ac1",
+    "bytes": 469
+  },
+  "repair-results/sigma-instruct-window-33-34-v3-20261207T104518.jsonl": {
+    "sha256": "6e93a1900e8abcde764c4a639818538cd6adf3a3950d27c3d17f8f5066a68454",
+    "bytes": 469
+  },
+  "repair-results/sigma-instruct-window-31-32-v3-20261207T103542.jsonl": {
+    "sha256": "063077cb446847512db4b749c6556888517db6f86ee044e8c32cc06f8ce8a8c6",
+    "bytes": 1119
+  },
+  "repair-results/sigma-instruct-window-5-6-v3-20261207T092319.jsonl": {
+    "sha256": "2bcf60b24a8506c10d2c452e2e3e59d682c2d0de454b7c8664a43b5ad7badf2e",
+    "bytes": 1136
+  },
+  "repair-results/sigma-instruct-window-9-10-v3-20261207T093351.jsonl": {
+    "sha256": "100f466c3165d6a7f9c56598c0a48bb99c17c4bc949f1f6f0fd60ab46fc265aa",
+    "bytes": 1193
+  },
+  "repair-results/sigma-instruct-window-1-2-v3-20261207T091248.jsonl": {
+    "sha256": "6a89f59fea1b17340c28fc7232c7d01d3047df81135154ff7c0939474fe257ee",
+    "bytes": 1098
+  },
+  "repair-results/sigma-instruct-window-29-30-v3-20261207T102941.jsonl": {
+    "sha256": "6729e31257381330325b127a71dc97b75c25944fb942845aafc746c6d0ff7aa4",
+    "bytes": 469
+  },
+  "repair-results/sigma-instruct-window-36-37-v3-20261207T105446.jsonl": {
+    "sha256": "e87b0077d7c35bedfde2df76f1e4b4410fd40ef1f0adeec70559cfd457c1485b",
+    "bytes": 1159
+  },
+  "repair-results/sigma-instruct-window-37-38-v3-20261207T105649.jsonl": {
+    "sha256": "0c757f2cbce1473381e9e57717efa73a898c958c5d15927a2f7921b509fee972",
+    "bytes": 467
+  },
+  "repair-results/sigma-instruct-window-20-21-v3-20261207T100611.jsonl": {
+    "sha256": "1824a9c51430be3c6b69fd623af2cc5d5bfa129d9e93219fafb5a2814cb1b615",
+    "bytes": 1147
+  },
+  "repair-results/sigma-instruct-window-0-1-v3-20261207T090527.jsonl": {
+    "sha256": "51ea8fdafd4f33d3bbbd2b66cc88376e3a4bcf38c173947bf581d84651f03d27",
+    "bytes": 1270
+  },
+  "repair-results/sigma-instruct-window-27-28-v4-20261207T191918.jsonl": {
+    "sha256": "8b3201750876c102fdb5036d0b8b15dd2436593651b739ee471ea291865d8cfc",
+    "bytes": 469
+  },
+  "repair-results/sigma-instruct-window-29-30-v4-20261207T192703.jsonl": {
+    "sha256": "72b9668fbc9eae5c433372d02cee02b6b88f2275c11d26904884a27c44801a38",
+    "bytes": 469
+  },
+  "repair-results/sigma-instruct-window-30-31-v4-20261207T192914.jsonl": {
+    "sha256": "deb8cdb945bad80d3e7061592e8c6d05b1939ea14b3c7df3587b3ce6d4b54054",
+    "bytes": 994
+  },
+  "repair-results/sigma-instruct-window-7-8-v4-20261207T180833.jsonl": {
+    "sha256": "2acdd3ed0ba23d7bdd6d60eee4aced8d9ffb92553a33784035b1cc13e08ad64c",
+    "bytes": 2356
+  },
+  "repair-results/sigma-instruct-window-32-33-v4-20261207T193531.jsonl": {
+    "sha256": "4a5a1584bcf7d9de91b5776fed00969a4b1de73b13091c756ad2e30350a17621",
+    "bytes": 468
+  },
+  "repair-results/sigma-instruct-window-25-26-v4-20261207T191510.jsonl": {
+    "sha256": "7f5e943e2729f3f57a0e842cfeee35896a65c0a644092abc6c4531d329a4daa1",
+    "bytes": 989
+  },
+  "repair-results/sigma-instruct-window-23-24-v4-20261207T190859.jsonl": {
+    "sha256": "a2406e736beccbc2ea0e456241199f362a9a48b077f9ed8d95625e7e278e2b55",
+    "bytes": 469
+  },
+  "repair-results/sigma-instruct-window-31-32-v4-20261207T193310.jsonl": {
+    "sha256": "6fb791533b6d09a3952458366b1771e6d75b0192a999f978b190adde4578f239",
+    "bytes": 982
+  },
+  "repair-results/sigma-instruct-window-26-27-v4-20261207T191714.jsonl": {
+    "sha256": "8c4f664bb5799d947d871a11b60b0290790fb6ed5b566f8f7a9bfa8172f8df33",
+    "bytes": 991
+  },
+  "repair-results/sigma-instruct-window-1-2-v4-20261207T175150.jsonl": {
+    "sha256": "ac393e9b685725a884092e1b46d3db25453bc2675042754a45fbf614c8652739",
+    "bytes": 998
+  },
+  "repair-results/sigma-instruct-window-35-36-v4-20261207T194646.jsonl": {
+    "sha256": "933ce8b76e50ea27f25e6678f6fd4caa6b3a7edc0ece52376e05544e83780b77",
+    "bytes": 979
+  },
+  "repair-results/sigma-instruct-window-4-5-v4-20261207T180026.jsonl": {
+    "sha256": "811ea0af8af1d0784d77abaf59b89990590958f82e55981a2a4f971d5aa821d4",
+    "bytes": 1000
+  },
+  "repair-results/sigma-instruct-window-0-1-v4-20261207T174930.jsonl": {
+    "sha256": "e8868619b7cfdbf5e557a29c07425617227bf906900dba42e92c5e515819f3e6",
+    "bytes": 1000
+  },
+  "repair-results/sigma-instruct-window-22-23-v4-20261207T190646.jsonl": {
+    "sha256": "f645e7495bd4cdd86b6e2817f527173597f2f897708383ac61e1979c0736e796",
+    "bytes": 468
+  },
+  "repair-results/sigma-instruct-window-13-14-v4-20261207T182614.jsonl": {
+    "sha256": "f5003cfca019c3b4fa8f78dbe8781b0da622256f6107a0e9e0a3b9fc792e150c",
+    "bytes": 1816
+  },
+  "repair-results/sigma-instruct-window-14-15-v4-20261207T182837.jsonl": {
+    "sha256": "6458557c4efa31787b2bd97c49a51227a5f1eaef8d66d7c1616125db5fab945d",
+    "bytes": 999
+  },
+  "repair-results/sigma-instruct-window-18-19-v4-20261207T183718.jsonl": {
+    "sha256": "e3b5d68281f29abb335d85f37991b3f6a30e1902d6fc05da25f2777dd6ff9004",
+    "bytes": 1814
+  },
+  "repair-results/sigma-instruct-window-16-17-v4-20261207T183257.jsonl": {
+    "sha256": "276b722c8556ffdef36d19a80675a6e1f788615474860a78a13e8b432b6c8dc6",
+    "bytes": 994
+  },
+  "repair-results/sigma-instruct-window-6-7-v4-20261207T180432.jsonl": {
+    "sha256": "d4eeb5f1241fdda867edcb5a492998b17019a6810c3a94d04b198c13b4c21e2e",
+    "bytes": 998
+  },
+  "repair-results/sigma-instruct-window-20-21-v4-20261207T190229.jsonl": {
+    "sha256": "440a57fb5b2c629182fe3985e8d45f43fb3256f664c488e4ba7ab0eb2eb46cb8",
+    "bytes": 979
+  },
+  "repair-results/sigma-instruct-window-39-40-v4-20261207T195719.jsonl": {
+    "sha256": "7c75a5d6fddb43a493f55cce4295399e5088c9e76cebede77f5cbb82a026bf38",
+    "bytes": 469
+  },
+  "repair-results/sigma-instruct-window-21-22-v4-20261207T190437.jsonl": {
+    "sha256": "8ccbc26c1fda7f0351a10e45d4ab72c57d6ac187b236ef00fcce79142bcf181d",
+    "bytes": 992
+  },
+  "repair-results/sigma-instruct-window-19-20-v4-20261207T183921.jsonl": {
+    "sha256": "14221e184593868a5a00d7898edd04468217f25abe0ce7c650b99e56bb439fdb",
+    "bytes": 1002
+  },
+  "repair-results/sigma-instruct-window-36-37-v4-20261207T194905.jsonl": {
+    "sha256": "c4b56be52f9c4b8d48d0dedf8a4ef772e2d18c81f4c464c828d717a716f4ffa4",
+    "bytes": 986
+  },
+  "repair-results/sigma-instruct-window-24-25-v4-20261207T191255.jsonl": {
+    "sha256": "bea45d5b398d833dd36f7e3964c9c553c3fe358cfd750240566d820a9606c583",
+    "bytes": 469
+  },
+  "repair-results/sigma-instruct-window-15-16-v4-20261207T183041.jsonl": {
+    "sha256": "234b91956c837c4d850ded712891636bbd86321b9233915f1b515203cddd9f6b",
+    "bytes": 1000
+  },
+  "repair-results/sigma-instruct-window-8-9-v4-20261207T181100.jsonl": {
+    "sha256": "35c8e35f2ece0c5ce22da00e2f855d861a89a81f1f9fa81b55048a5bfa306a5d",
+    "bytes": 1826
+  },
+  "repair-results/sigma-instruct-window-17-18-v4-20261207T183508.jsonl": {
+    "sha256": "f25ca8dde2754b05fe6b024f572a6b2bd2578b6cff187d688a71838cc3d961e0",
+    "bytes": 1012
+  },
+  "repair-results/sigma-instruct-window-3-4-v4-20261207T175814.jsonl": {
+    "sha256": "7744cde5aeb50a61ed629bbdf33903c1a125111302957a2f3901736476f0e696",
+    "bytes": 1813
+  },
+  "repair-results/sigma-instruct-window-2-3-v4-20261207T175400.jsonl": {
+    "sha256": "1b0fdbfa1fb0cc27e9e8c341c2207bc0aadc055a76fae811c6ce8d5fa7c5e841",
+    "bytes": 1005
+  },
+  "repair-results/sigma-instruct-window-38-39-v4-20261207T195324.jsonl": {
+    "sha256": "443778efdac23684fa2f6d6f71d225803358ac695e41536a69194a02abc514b7",
+    "bytes": 469
+  },
+  "repair-results/sigma-instruct-window-9-10-v4-20261207T181310.jsonl": {
+    "sha256": "6048de0a8eb82dd4a1bca6f66ed4af0302fa179d0c56b58136868d4ac2c162b2",
+    "bytes": 1000
+  },
+  "repair-results/sigma-instruct-window-34-35-v4-20261207T194145.jsonl": {
+    "sha256": "dd1ba435b8b73b2e691064261cf4d5becfcf354747970ccae399e979f1e26106",
+    "bytes": 469
+  },
+  "repair-results/sigma-instruct-window-5-6-v4-20261207T180230.jsonl": {
+    "sha256": "337e96e729a2fe4a3db1ccb4199e17c68af351b3e6222431a848fb0091014901",
+    "bytes": 1001
+  },
+  "repair-results/sigma-instruct-window-37-38-v4-20261207T195111.jsonl": {
+    "sha256": "7f2e5bd4c9b1a65b0f468f19263d07289f00ba8149160f178b425a1f85e0b892",
+    "bytes": 468
+  },
+  "repair-results/sigma-instruct-window-10-11-v4-20261207T181758.jsonl": {
+    "sha256": "0f0fd0b54dd8d1901b60187a75a4746c6861879e2fea7d7045c0f700320817cf",
+    "bytes": 1000
+  },
+  "repair-results/sigma-instruct-window-11-12-v4-20261207T182003.jsonl": {
+    "sha256": "3105cff5be9be8d86fc65eb595e2e99876ee0ce601014d866476f46d06121b25",
+    "bytes": 1082
+  },
+  "repair-results/sigma-instruct-window-12-13-v4-20261207T182218.jsonl": {
+    "sha256": "0e8bff629af4deb0c2519c607bb9bfb1cae5470af908c59eb72acbe0df1ce923",
+    "bytes": 1006
+  },
+  "repair-results/sigma-instruct-window-28-29-v4-20261207T192448.jsonl": {
+    "sha256": "655a9b2eb96a852b149842f5d34bc7e2d9566a6ceecb70e61ec672398c315955",
+    "bytes": 469
+  },
+  "repair-results/sigma-instruct-window-33-34-v4-20261207T193747.jsonl": {
+    "sha256": "803cf74e6a03d533db3e8830d56c810cea67f0e7d9b2a40e5bcd0c88f207cf3c",
+    "bytes": 469
+  },
+  "baseline/INKLING-REGRADING-20261124.json": {
+    "sha256": "7c5afbab2dc9e8f4bfcf791f75ca8bd98949e3cbfa1ab0ec16df38118a9dfb7d",
+    "bytes": 1284
+  }
+}

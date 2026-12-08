@@ -1,0 +1,137 @@
+profile,category,passed,failed,na,error,planned
+Qwen4 35B-A3B,code,40,0,0,0,40
+Qwen4 35B-A3B,agent,38,2,0,0,40
+Qwen4 35B-A3B,executive,27,3,0,0,30
+Qwen4 35B-A3B,companion,0,25,0,0,25
+Qwen4 35B-A3B,reason,20,0,0,0,20
+Qwen4 35B-A3B,context,20,0,0,0,20
+Qwen4 35B-A3B,vision,15,0,0,0,15
+Qwen4 35B-A3B,recovery,7,3,0,0,10
+Gemma 4 26B,code,40,0,0,0,40
+Gemma 4 26B,agent,37,3,0,0,40
+Gemma 4 26B,executive,30,0,0,0,30
+Gemma 4 26B,companion,25,0,0,0,25
+Gemma 4 26B,reason,12,8,0,0,20
+Gemma 4 26B,context,20,0,0,0,20
+Gemma 4 26B,vision,5,10,0,0,15
+Gemma 4 26B,recovery,10,0,0,0,10
+Qwen3.8 27B,code,40,0,0,0,40
+Qwen3.8 27B,agent,39,1,0,0,40
+Qwen3.8 27B,executive,30,0,0,0,30
+Qwen3.8 27B,companion,0,25,0,0,25
+Qwen3.8 27B,reason,20,0,0,0,20
+Qwen3.8 27B,context,20,0,0,0,20
+Qwen3.8 27B,vision,11,4,0,0,15
+Qwen3.8 27B,recovery,10,0,0,0,10
+GPT-OSS 20B,code,33,7,0,0,40
+GPT-OSS 20B,agent,39,1,0,0,40
+GPT-OSS 20B,executive,29,1,0,0,30
+GPT-OSS 20B,companion,25,0,0,0,25
+GPT-OSS 20B,reason,16,4,0,0,20
+GPT-OSS 20B,context,20,0,0,0,20
+GPT-OSS 20B,vision,0,0,15,0,15
+GPT-OSS 20B,recovery,5,5,0,0,10
+Qwen3-Coder 30B,code,40,0,0,0,40
+Qwen3-Coder 30B,agent,0,40,0,0,40
+Qwen3-Coder 30B,executive,0,30,0,0,30
+Qwen3-Coder 30B,companion,0,25,0,0,25
+Qwen3-Coder 30B,reason,0,20,0,0,20
+Qwen3-Coder 30B,context,20,0,0,0,20
+Qwen3-Coder 30B,vision,0,0,15,0,15
+Qwen3-Coder 30B,recovery,3,7,0,0,10
+Devstral Small 2 24B,code,40,0,0,0,40
+Devstral Small 2 24B,agent,32,8,0,0,40
+Devstral Small 2 24B,executive,30,0,0,0,30
+Devstral Small 2 24B,companion,25,0,0,0,25
+Devstral Small 2 24B,reason,0,20,0,0,20
+Devstral Small 2 24B,context,19,1,0,0,20
+Devstral Small 2 24B,vision,0,0,15,0,15
+Devstral Small 2 24B,recovery,4,6,0,0,10
+Nemotron Lightning 30B,code,40,0,0,0,40
+Nemotron Lightning 30B,agent,34,6,0,0,40
+Nemotron Lightning 30B,executive,24,6,0,0,30
+Nemotron Lightning 30B,companion,4,21,0,0,25
+Nemotron Lightning 30B,reason,16,4,0,0,20
+Nemotron Lightning 30B,context,19,1,0,0,20
+Nemotron Lightning 30B,vision,0,0,15,0,15
+Nemotron Lightning 30B,recovery,4,6,0,0,10
+Inkling 2 Mini,code,40,0,0,0,40
+Inkling 2 Mini,agent,34,6,0,0,40
+Inkling 2 Mini,executive,30,0,0,0,30
+Inkling 2 Mini,companion,17,8,0,0,25
+Inkling 2 Mini,reason,16,4,0,0,20
+Inkling 2 Mini,context,20,0,0,0,20
+Inkling 2 Mini,vision,15,0,0,0,15
+Inkling 2 Mini,recovery,9,1,0,0,10
+Nemotron Bolt 74B,code,40,0,0,0,40
+Nemotron Bolt 74B,agent,40,0,0,0,40
+Nemotron Bolt 74B,executive,24,6,0,0,30
+Nemotron Bolt 74B,companion,24,1,0,0,25
+Nemotron Bolt 74B,reason,16,4,0,0,20
+Nemotron Bolt 74B,context,19,1,0,0,20
+Nemotron Bolt 74B,vision,14,1,0,0,15
+Nemotron Bolt 74B,recovery,9,1,0,0,10
+Dory 4B x1,code,39,1,0,0,40
+Dory 4B x1,agent,39,1,0,0,40
+Dory 4B x1,executive,24,6,0,0,30
+Dory 4B x1,companion,3,22,0,0,25
+Dory 4B x1,reason,13,7,0,0,20
+Dory 4B x1,context,20,0,0,0,20
+Dory 4B x1,vision,0,0,15,0,15
+Dory 4B x1,recovery,3,7,0,0,10
+Dory 4B x2,code,40,0,0,0,40
+Dory 4B x2,agent,37,3,0,0,40
+Dory 4B x2,executive,21,9,0,0,30
+Dory 4B x2,companion,2,23,0,0,25
+Dory 4B x2,reason,13,7,0,0,20
+Dory 4B x2,context,20,0,0,0,20
+Dory 4B x2,vision,0,0,15,0,15
+Dory 4B x2,recovery,5,5,0,0,10
+Dory 4B x4,code,40,0,0,0,40
+Dory 4B x4,agent,40,0,0,0,40
+Dory 4B x4,executive,22,8,0,0,30
+Dory 4B x4,companion,0,25,0,0,25
+Dory 4B x4,reason,16,4,0,0,20
+Dory 4B x4,context,20,0,0,0,20
+Dory 4B x4,vision,0,0,15,0,15
+Dory 4B x4,recovery,3,7,0,0,10
+VarLoop x1,code,39,1,0,0,40
+VarLoop x1,agent,36,4,0,0,40
+VarLoop x1,executive,20,10,0,0,30
+VarLoop x1,companion,25,0,0,0,25
+VarLoop x1,reason,16,4,0,0,20
+VarLoop x1,context,20,0,0,0,20
+VarLoop x1,vision,0,0,15,0,15
+VarLoop x1,recovery,10,0,0,0,10
+VarLoop x2,code,40,0,0,0,40
+VarLoop x2,agent,39,1,0,0,40
+VarLoop x2,executive,20,10,0,0,30
+VarLoop x2,companion,25,0,0,0,25
+VarLoop x2,reason,16,4,0,0,20
+VarLoop x2,context,19,1,0,0,20
+VarLoop x2,vision,0,0,15,0,15
+VarLoop x2,recovery,10,0,0,0,10
+VarLoop x3,code,40,0,0,0,40
+VarLoop x3,agent,40,0,0,0,40
+VarLoop x3,executive,27,3,0,0,30
+VarLoop x3,companion,25,0,0,0,25
+VarLoop x3,reason,17,3,0,0,20
+VarLoop x3,context,19,1,0,0,20
+VarLoop x3,vision,0,0,15,0,15
+VarLoop x3,recovery,10,0,0,0,10
+VarLoop x4,code,40,0,0,0,40
+VarLoop x4,agent,40,0,0,0,40
+VarLoop x4,executive,27,3,0,0,30
+VarLoop x4,companion,25,0,0,0,25
+VarLoop x4,reason,19,1,0,0,20
+VarLoop x4,context,20,0,0,0,20
+VarLoop x4,vision,0,0,15,0,15
+VarLoop x4,recovery,10,0,0,0,10
+VarLoop x5,code,40,0,0,0,40
+VarLoop x5,agent,40,0,0,0,40
+VarLoop x5,executive,27,3,0,0,30
+VarLoop x5,companion,25,0,0,0,25
+VarLoop x5,reason,19,1,0,0,20
+VarLoop x5,context,20,0,0,0,20
+VarLoop x5,vision,0,0,15,0,15
+VarLoop x5,recovery,10,0,0,0,10

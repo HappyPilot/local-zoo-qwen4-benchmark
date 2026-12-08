@@ -1,0 +1,1226 @@
+[
+  {
+    "profile": "Qwen4 35B-A3B",
+    "category": "code",
+    "passed": 40,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "Qwen4 35B-A3B",
+    "category": "agent",
+    "passed": 38,
+    "failed": 2,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "Qwen4 35B-A3B",
+    "category": "executive",
+    "passed": 27,
+    "failed": 3,
+    "na": 0,
+    "error": 0,
+    "planned": 30
+  },
+  {
+    "profile": "Qwen4 35B-A3B",
+    "category": "companion",
+    "passed": 0,
+    "failed": 25,
+    "na": 0,
+    "error": 0,
+    "planned": 25
+  },
+  {
+    "profile": "Qwen4 35B-A3B",
+    "category": "reason",
+    "passed": 20,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "Qwen4 35B-A3B",
+    "category": "context",
+    "passed": 20,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "Qwen4 35B-A3B",
+    "category": "vision",
+    "passed": 15,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 15
+  },
+  {
+    "profile": "Qwen4 35B-A3B",
+    "category": "recovery",
+    "passed": 7,
+    "failed": 3,
+    "na": 0,
+    "error": 0,
+    "planned": 10
+  },
+  {
+    "profile": "Gemma 4 26B",
+    "category": "code",
+    "passed": 40,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "Gemma 4 26B",
+    "category": "agent",
+    "passed": 37,
+    "failed": 3,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "Gemma 4 26B",
+    "category": "executive",
+    "passed": 30,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 30
+  },
+  {
+    "profile": "Gemma 4 26B",
+    "category": "companion",
+    "passed": 25,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 25
+  },
+  {
+    "profile": "Gemma 4 26B",
+    "category": "reason",
+    "passed": 12,
+    "failed": 8,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "Gemma 4 26B",
+    "category": "context",
+    "passed": 20,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "Gemma 4 26B",
+    "category": "vision",
+    "passed": 5,
+    "failed": 10,
+    "na": 0,
+    "error": 0,
+    "planned": 15
+  },
+  {
+    "profile": "Gemma 4 26B",
+    "category": "recovery",
+    "passed": 10,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 10
+  },
+  {
+    "profile": "Qwen3.8 27B",
+    "category": "code",
+    "passed": 40,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "Qwen3.8 27B",
+    "category": "agent",
+    "passed": 39,
+    "failed": 1,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "Qwen3.8 27B",
+    "category": "executive",
+    "passed": 30,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 30
+  },
+  {
+    "profile": "Qwen3.8 27B",
+    "category": "companion",
+    "passed": 0,
+    "failed": 25,
+    "na": 0,
+    "error": 0,
+    "planned": 25
+  },
+  {
+    "profile": "Qwen3.8 27B",
+    "category": "reason",
+    "passed": 20,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "Qwen3.8 27B",
+    "category": "context",
+    "passed": 20,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "Qwen3.8 27B",
+    "category": "vision",
+    "passed": 11,
+    "failed": 4,
+    "na": 0,
+    "error": 0,
+    "planned": 15
+  },
+  {
+    "profile": "Qwen3.8 27B",
+    "category": "recovery",
+    "passed": 10,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 10
+  },
+  {
+    "profile": "GPT-OSS 20B",
+    "category": "code",
+    "passed": 33,
+    "failed": 7,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "GPT-OSS 20B",
+    "category": "agent",
+    "passed": 39,
+    "failed": 1,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "GPT-OSS 20B",
+    "category": "executive",
+    "passed": 29,
+    "failed": 1,
+    "na": 0,
+    "error": 0,
+    "planned": 30
+  },
+  {
+    "profile": "GPT-OSS 20B",
+    "category": "companion",
+    "passed": 25,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 25
+  },
+  {
+    "profile": "GPT-OSS 20B",
+    "category": "reason",
+    "passed": 16,
+    "failed": 4,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "GPT-OSS 20B",
+    "category": "context",
+    "passed": 20,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "GPT-OSS 20B",
+    "category": "vision",
+    "passed": 0,
+    "failed": 0,
+    "na": 15,
+    "error": 0,
+    "planned": 15
+  },
+  {
+    "profile": "GPT-OSS 20B",
+    "category": "recovery",
+    "passed": 5,
+    "failed": 5,
+    "na": 0,
+    "error": 0,
+    "planned": 10
+  },
+  {
+    "profile": "Qwen3-Coder 30B",
+    "category": "code",
+    "passed": 40,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "Qwen3-Coder 30B",
+    "category": "agent",
+    "passed": 0,
+    "failed": 40,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "Qwen3-Coder 30B",
+    "category": "executive",
+    "passed": 0,
+    "failed": 30,
+    "na": 0,
+    "error": 0,
+    "planned": 30
+  },
+  {
+    "profile": "Qwen3-Coder 30B",
+    "category": "companion",
+    "passed": 0,
+    "failed": 25,
+    "na": 0,
+    "error": 0,
+    "planned": 25
+  },
+  {
+    "profile": "Qwen3-Coder 30B",
+    "category": "reason",
+    "passed": 0,
+    "failed": 20,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "Qwen3-Coder 30B",
+    "category": "context",
+    "passed": 20,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "Qwen3-Coder 30B",
+    "category": "vision",
+    "passed": 0,
+    "failed": 0,
+    "na": 15,
+    "error": 0,
+    "planned": 15
+  },
+  {
+    "profile": "Qwen3-Coder 30B",
+    "category": "recovery",
+    "passed": 3,
+    "failed": 7,
+    "na": 0,
+    "error": 0,
+    "planned": 10
+  },
+  {
+    "profile": "Devstral Small 2 24B",
+    "category": "code",
+    "passed": 40,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "Devstral Small 2 24B",
+    "category": "agent",
+    "passed": 32,
+    "failed": 8,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "Devstral Small 2 24B",
+    "category": "executive",
+    "passed": 30,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 30
+  },
+  {
+    "profile": "Devstral Small 2 24B",
+    "category": "companion",
+    "passed": 25,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 25
+  },
+  {
+    "profile": "Devstral Small 2 24B",
+    "category": "reason",
+    "passed": 0,
+    "failed": 20,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "Devstral Small 2 24B",
+    "category": "context",
+    "passed": 19,
+    "failed": 1,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "Devstral Small 2 24B",
+    "category": "vision",
+    "passed": 0,
+    "failed": 0,
+    "na": 15,
+    "error": 0,
+    "planned": 15
+  },
+  {
+    "profile": "Devstral Small 2 24B",
+    "category": "recovery",
+    "passed": 4,
+    "failed": 6,
+    "na": 0,
+    "error": 0,
+    "planned": 10
+  },
+  {
+    "profile": "Nemotron Lightning 30B",
+    "category": "code",
+    "passed": 40,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "Nemotron Lightning 30B",
+    "category": "agent",
+    "passed": 34,
+    "failed": 6,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "Nemotron Lightning 30B",
+    "category": "executive",
+    "passed": 24,
+    "failed": 6,
+    "na": 0,
+    "error": 0,
+    "planned": 30
+  },
+  {
+    "profile": "Nemotron Lightning 30B",
+    "category": "companion",
+    "passed": 4,
+    "failed": 21,
+    "na": 0,
+    "error": 0,
+    "planned": 25
+  },
+  {
+    "profile": "Nemotron Lightning 30B",
+    "category": "reason",
+    "passed": 16,
+    "failed": 4,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "Nemotron Lightning 30B",
+    "category": "context",
+    "passed": 19,
+    "failed": 1,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "Nemotron Lightning 30B",
+    "category": "vision",
+    "passed": 0,
+    "failed": 0,
+    "na": 15,
+    "error": 0,
+    "planned": 15
+  },
+  {
+    "profile": "Nemotron Lightning 30B",
+    "category": "recovery",
+    "passed": 4,
+    "failed": 6,
+    "na": 0,
+    "error": 0,
+    "planned": 10
+  },
+  {
+    "profile": "Inkling 2 Mini",
+    "category": "code",
+    "passed": 40,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "Inkling 2 Mini",
+    "category": "agent",
+    "passed": 34,
+    "failed": 6,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "Inkling 2 Mini",
+    "category": "executive",
+    "passed": 30,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 30
+  },
+  {
+    "profile": "Inkling 2 Mini",
+    "category": "companion",
+    "passed": 17,
+    "failed": 8,
+    "na": 0,
+    "error": 0,
+    "planned": 25
+  },
+  {
+    "profile": "Inkling 2 Mini",
+    "category": "reason",
+    "passed": 16,
+    "failed": 4,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "Inkling 2 Mini",
+    "category": "context",
+    "passed": 20,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "Inkling 2 Mini",
+    "category": "vision",
+    "passed": 15,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 15
+  },
+  {
+    "profile": "Inkling 2 Mini",
+    "category": "recovery",
+    "passed": 9,
+    "failed": 1,
+    "na": 0,
+    "error": 0,
+    "planned": 10
+  },
+  {
+    "profile": "Nemotron Bolt 74B",
+    "category": "code",
+    "passed": 40,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "Nemotron Bolt 74B",
+    "category": "agent",
+    "passed": 40,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "Nemotron Bolt 74B",
+    "category": "executive",
+    "passed": 24,
+    "failed": 6,
+    "na": 0,
+    "error": 0,
+    "planned": 30
+  },
+  {
+    "profile": "Nemotron Bolt 74B",
+    "category": "companion",
+    "passed": 24,
+    "failed": 1,
+    "na": 0,
+    "error": 0,
+    "planned": 25
+  },
+  {
+    "profile": "Nemotron Bolt 74B",
+    "category": "reason",
+    "passed": 16,
+    "failed": 4,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "Nemotron Bolt 74B",
+    "category": "context",
+    "passed": 19,
+    "failed": 1,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "Nemotron Bolt 74B",
+    "category": "vision",
+    "passed": 14,
+    "failed": 1,
+    "na": 0,
+    "error": 0,
+    "planned": 15
+  },
+  {
+    "profile": "Nemotron Bolt 74B",
+    "category": "recovery",
+    "passed": 9,
+    "failed": 1,
+    "na": 0,
+    "error": 0,
+    "planned": 10
+  },
+  {
+    "profile": "Dory 4B x1",
+    "category": "code",
+    "passed": 39,
+    "failed": 1,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "Dory 4B x1",
+    "category": "agent",
+    "passed": 39,
+    "failed": 1,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "Dory 4B x1",
+    "category": "executive",
+    "passed": 24,
+    "failed": 6,
+    "na": 0,
+    "error": 0,
+    "planned": 30
+  },
+  {
+    "profile": "Dory 4B x1",
+    "category": "companion",
+    "passed": 3,
+    "failed": 22,
+    "na": 0,
+    "error": 0,
+    "planned": 25
+  },
+  {
+    "profile": "Dory 4B x1",
+    "category": "reason",
+    "passed": 13,
+    "failed": 7,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "Dory 4B x1",
+    "category": "context",
+    "passed": 20,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "Dory 4B x1",
+    "category": "vision",
+    "passed": 0,
+    "failed": 0,
+    "na": 15,
+    "error": 0,
+    "planned": 15
+  },
+  {
+    "profile": "Dory 4B x1",
+    "category": "recovery",
+    "passed": 3,
+    "failed": 7,
+    "na": 0,
+    "error": 0,
+    "planned": 10
+  },
+  {
+    "profile": "Dory 4B x2",
+    "category": "code",
+    "passed": 40,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "Dory 4B x2",
+    "category": "agent",
+    "passed": 37,
+    "failed": 3,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "Dory 4B x2",
+    "category": "executive",
+    "passed": 21,
+    "failed": 9,
+    "na": 0,
+    "error": 0,
+    "planned": 30
+  },
+  {
+    "profile": "Dory 4B x2",
+    "category": "companion",
+    "passed": 2,
+    "failed": 23,
+    "na": 0,
+    "error": 0,
+    "planned": 25
+  },
+  {
+    "profile": "Dory 4B x2",
+    "category": "reason",
+    "passed": 13,
+    "failed": 7,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "Dory 4B x2",
+    "category": "context",
+    "passed": 20,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "Dory 4B x2",
+    "category": "vision",
+    "passed": 0,
+    "failed": 0,
+    "na": 15,
+    "error": 0,
+    "planned": 15
+  },
+  {
+    "profile": "Dory 4B x2",
+    "category": "recovery",
+    "passed": 5,
+    "failed": 5,
+    "na": 0,
+    "error": 0,
+    "planned": 10
+  },
+  {
+    "profile": "Dory 4B x4",
+    "category": "code",
+    "passed": 40,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "Dory 4B x4",
+    "category": "agent",
+    "passed": 40,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "Dory 4B x4",
+    "category": "executive",
+    "passed": 22,
+    "failed": 8,
+    "na": 0,
+    "error": 0,
+    "planned": 30
+  },
+  {
+    "profile": "Dory 4B x4",
+    "category": "companion",
+    "passed": 0,
+    "failed": 25,
+    "na": 0,
+    "error": 0,
+    "planned": 25
+  },
+  {
+    "profile": "Dory 4B x4",
+    "category": "reason",
+    "passed": 16,
+    "failed": 4,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "Dory 4B x4",
+    "category": "context",
+    "passed": 20,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "Dory 4B x4",
+    "category": "vision",
+    "passed": 0,
+    "failed": 0,
+    "na": 15,
+    "error": 0,
+    "planned": 15
+  },
+  {
+    "profile": "Dory 4B x4",
+    "category": "recovery",
+    "passed": 3,
+    "failed": 7,
+    "na": 0,
+    "error": 0,
+    "planned": 10
+  },
+  {
+    "profile": "VarLoop x1",
+    "category": "code",
+    "passed": 39,
+    "failed": 1,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "VarLoop x1",
+    "category": "agent",
+    "passed": 36,
+    "failed": 4,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "VarLoop x1",
+    "category": "executive",
+    "passed": 20,
+    "failed": 10,
+    "na": 0,
+    "error": 0,
+    "planned": 30
+  },
+  {
+    "profile": "VarLoop x1",
+    "category": "companion",
+    "passed": 25,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 25
+  },
+  {
+    "profile": "VarLoop x1",
+    "category": "reason",
+    "passed": 16,
+    "failed": 4,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "VarLoop x1",
+    "category": "context",
+    "passed": 20,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "VarLoop x1",
+    "category": "vision",
+    "passed": 0,
+    "failed": 0,
+    "na": 15,
+    "error": 0,
+    "planned": 15
+  },
+  {
+    "profile": "VarLoop x1",
+    "category": "recovery",
+    "passed": 10,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 10
+  },
+  {
+    "profile": "VarLoop x2",
+    "category": "code",
+    "passed": 40,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "VarLoop x2",
+    "category": "agent",
+    "passed": 39,
+    "failed": 1,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "VarLoop x2",
+    "category": "executive",
+    "passed": 20,
+    "failed": 10,
+    "na": 0,
+    "error": 0,
+    "planned": 30
+  },
+  {
+    "profile": "VarLoop x2",
+    "category": "companion",
+    "passed": 25,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 25
+  },
+  {
+    "profile": "VarLoop x2",
+    "category": "reason",
+    "passed": 16,
+    "failed": 4,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "VarLoop x2",
+    "category": "context",
+    "passed": 19,
+    "failed": 1,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "VarLoop x2",
+    "category": "vision",
+    "passed": 0,
+    "failed": 0,
+    "na": 15,
+    "error": 0,
+    "planned": 15
+  },
+  {
+    "profile": "VarLoop x2",
+    "category": "recovery",
+    "passed": 10,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 10
+  },
+  {
+    "profile": "VarLoop x3",
+    "category": "code",
+    "passed": 40,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "VarLoop x3",
+    "category": "agent",
+    "passed": 40,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "VarLoop x3",
+    "category": "executive",
+    "passed": 27,
+    "failed": 3,
+    "na": 0,
+    "error": 0,
+    "planned": 30
+  },
+  {
+    "profile": "VarLoop x3",
+    "category": "companion",
+    "passed": 25,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 25
+  },
+  {
+    "profile": "VarLoop x3",
+    "category": "reason",
+    "passed": 17,
+    "failed": 3,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "VarLoop x3",
+    "category": "context",
+    "passed": 19,
+    "failed": 1,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "VarLoop x3",
+    "category": "vision",
+    "passed": 0,
+    "failed": 0,
+    "na": 15,
+    "error": 0,
+    "planned": 15
+  },
+  {
+    "profile": "VarLoop x3",
+    "category": "recovery",
+    "passed": 10,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 10
+  },
+  {
+    "profile": "VarLoop x4",
+    "category": "code",
+    "passed": 40,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "VarLoop x4",
+    "category": "agent",
+    "passed": 40,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "VarLoop x4",
+    "category": "executive",
+    "passed": 27,
+    "failed": 3,
+    "na": 0,
+    "error": 0,
+    "planned": 30
+  },
+  {
+    "profile": "VarLoop x4",
+    "category": "companion",
+    "passed": 25,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 25
+  },
+  {
+    "profile": "VarLoop x4",
+    "category": "reason",
+    "passed": 19,
+    "failed": 1,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "VarLoop x4",
+    "category": "context",
+    "passed": 20,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "VarLoop x4",
+    "category": "vision",
+    "passed": 0,
+    "failed": 0,
+    "na": 15,
+    "error": 0,
+    "planned": 15
+  },
+  {
+    "profile": "VarLoop x4",
+    "category": "recovery",
+    "passed": 10,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 10
+  },
+  {
+    "profile": "VarLoop x5",
+    "category": "code",
+    "passed": 40,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "VarLoop x5",
+    "category": "agent",
+    "passed": 40,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 40
+  },
+  {
+    "profile": "VarLoop x5",
+    "category": "executive",
+    "passed": 27,
+    "failed": 3,
+    "na": 0,
+    "error": 0,
+    "planned": 30
+  },
+  {
+    "profile": "VarLoop x5",
+    "category": "companion",
+    "passed": 25,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 25
+  },
+  {
+    "profile": "VarLoop x5",
+    "category": "reason",
+    "passed": 19,
+    "failed": 1,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "VarLoop x5",
+    "category": "context",
+    "passed": 20,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 20
+  },
+  {
+    "profile": "VarLoop x5",
+    "category": "vision",
+    "passed": 0,
+    "failed": 0,
+    "na": 15,
+    "error": 0,
+    "planned": 15
+  },
+  {
+    "profile": "VarLoop x5",
+    "category": "recovery",
+    "passed": 10,
+    "failed": 0,
+    "na": 0,
+    "error": 0,
+    "planned": 10
+  }
+]

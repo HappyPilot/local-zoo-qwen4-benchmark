@@ -1,0 +1,155 @@
+[
+  {
+    "profile": "Qwen4 35B-A3B",
+    "source": "baseline/qwen4-v0.40.21-smoke.jsonl",
+    "records": 16,
+    "passed": 12,
+    "failed": 4,
+    "error": 0,
+    "na": 0
+  },
+  {
+    "profile": "Gemma 4 26B",
+    "source": "baseline/reference-v0.40.21-smoke.jsonl",
+    "records": 16,
+    "passed": 16,
+    "failed": 0,
+    "error": 0,
+    "na": 0
+  },
+  {
+    "profile": "Qwen3.8 27B",
+    "source": "baseline/reference-v0.40.21-smoke.jsonl",
+    "records": 16,
+    "passed": 14,
+    "failed": 2,
+    "error": 0,
+    "na": 0
+  },
+  {
+    "profile": "GPT-OSS 20B",
+    "source": "baseline/reference-v0.40.21-smoke.jsonl",
+    "records": 16,
+    "passed": 14,
+    "failed": 0,
+    "error": 0,
+    "na": 2
+  },
+  {
+    "profile": "Qwen3-Coder 30B",
+    "source": "baseline/reference-v0.40.21-smoke.jsonl",
+    "records": 16,
+    "passed": 6,
+    "failed": 8,
+    "error": 0,
+    "na": 2
+  },
+  {
+    "profile": "Devstral Small 2 24B",
+    "source": "baseline/reference-v0.40.21-smoke.jsonl",
+    "records": 16,
+    "passed": 10,
+    "failed": 4,
+    "error": 0,
+    "na": 2
+  },
+  {
+    "profile": "Nemotron Lightning 30B",
+    "source": "baseline/reference-v0.40.21-smoke.jsonl",
+    "records": 16,
+    "passed": 10,
+    "failed": 4,
+    "error": 0,
+    "na": 2
+  },
+  {
+    "profile": "Inkling 2 Mini",
+    "source": "inkling-2-mini-smoke.jsonl",
+    "records": 16,
+    "passed": 16,
+    "failed": 0,
+    "error": 0,
+    "na": 0
+  },
+  {
+    "profile": "Nemotron Bolt 74B",
+    "source": "localzoo-eval-bolt-nodraft-ngl24-smoke.jsonl",
+    "records": 16,
+    "passed": 14,
+    "failed": 2,
+    "error": 0,
+    "na": 0
+  },
+  {
+    "profile": "Dory 4B x1",
+    "source": "localzoo-eval-dory-pinned-cpu-loop-1-smoke.jsonl",
+    "records": 16,
+    "passed": 10,
+    "failed": 4,
+    "error": 0,
+    "na": 2
+  },
+  {
+    "profile": "Dory 4B x2",
+    "source": "localzoo-eval-dory-pinned-cpu-loop-2-smoke.jsonl",
+    "records": 16,
+    "passed": 10,
+    "failed": 4,
+    "error": 0,
+    "na": 2
+  },
+  {
+    "profile": "Dory 4B x4",
+    "source": "localzoo-eval-dory-pinned-cpu-loop-4-smoke.jsonl",
+    "records": 16,
+    "passed": 9,
+    "failed": 5,
+    "error": 0,
+    "na": 2
+  },
+  {
+    "profile": "VarLoop x1",
+    "source": "localzoo-eval-varloop-loop-1-text-smoke.jsonl",
+    "records": 16,
+    "passed": 14,
+    "failed": 0,
+    "error": 0,
+    "na": 2
+  },
+  {
+    "profile": "VarLoop x2",
+    "source": "localzoo-eval-varloop-loop-2-text-smoke.jsonl",
+    "records": 16,
+    "passed": 13,
+    "failed": 1,
+    "error": 0,
+    "na": 2
+  },
+  {
+    "profile": "VarLoop x3",
+    "source": "localzoo-eval-varloop-loop-3-text-smoke.jsonl",
+    "records": 16,
+    "passed": 14,
+    "failed": 0,
+    "error": 0,
+    "na": 2
+  },
+  {
+    "profile": "VarLoop x4",
+    "source": "localzoo-eval-varloop-loop-4-text-smoke.jsonl",
+    "records": 16,
+    "passed": 14,
+    "failed": 0,
+    "error": 0,
+    "na": 2
+  },
+  {
+    "profile": "VarLoop x5",
+    "source": "localzoo-eval-varloop-loop-5-text-smoke.jsonl",
+    "records": 16,
+    "passed": 14,
+    "failed": 0,
+    "error": 0,
+    "na": 2
+  }
+]
