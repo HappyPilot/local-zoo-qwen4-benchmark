@@ -7,6 +7,10 @@ This is a new, additive frozen snapshot. The original December 5 baseline remain
 - [Detailed P0–P2 technical report (PDF, English)](P0-P2_Detailed_Benchmark_Report_EN.pdf)
 - [Combined reference and challenger report (PDF, English)](Combined_Local_Model_Benchmark_Report_EN.pdf)
 
+## Environment and configuration
+
+See [ENVIRONMENT.md](ENVIRONMENT.md) for the hardware/software snapshot, request settings and all 17 model configurations, including CPU Dory and separate Sigma settings. [config-evidence.json](config-evidence.json) contains selected archived configuration fields and distinguishes them from the later host inventory.
+
 ## Coverage
 
 17 full-suite configurations, 3,400 terminal records, 200 planned cases per configuration. Ten new full-suite profiles: Inkling, Bolt, five VarLoop and three Dory configurations. All missing/error rows from Bolt, Dory and the earlier Lightning reference are resolved, with 15 vision exclusions on text-only profiles. Sigma Base has three technical probes; Instruct has two complete 40-case experiments (v3 and corrected v4). Those are **not** part of the shared full-suite ranking. November's separate 40-case Maya comparison is included for historical context in the combined PDF.

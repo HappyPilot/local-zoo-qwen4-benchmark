@@ -15,9 +15,37 @@ This repository contains the frozen synthetic corpus, deterministic grader, fina
 | **[Combined benchmark report — English PDF](releases/20261208-p0-p2/Combined_Local_Model_Benchmark_Report_EN.pdf)** | Final reference and challenger results, plus the separate November comparison |
 | [Detailed P0–P2 report — English PDF](releases/20261208-p0-p2/P0-P2_Detailed_Benchmark_Report_EN.pdf) | Challenger configurations, recovery work, Sigma experiments and limitations |
 | [Complete release and methodology notes](releases/20261208-p0-p2/README.md) | Frozen December 8 evidence package |
+| [Environment and model configuration](releases/20261208-p0-p2/ENVIRONMENT.md) | Hardware, runtimes, quantization, request settings and profile exceptions |
 | [Final scores (CSV)](releases/20261208-p0-p2/summary.csv) / [JSON](releases/20261208-p0-p2/summary.json) | All 17 configurations, timing, coverage and tool-error aggregates |
 | [Category results (CSV)](releases/20261208-p0-p2/categories.csv) | All 136 configuration/category rows |
 | [Final case records (JSONL)](releases/20261208-p0-p2/case_records.jsonl) | All 3,400 terminal case records, including explicit vision exclusions |
+
+## Test environment and configuration
+
+| Component | Configuration |
+|---|---|
+| Host | MSI Stealth A16 AI+ A3XWJG |
+| CPU | AMD Ryzen AI 9 HX 370; 12 cores / 24 logical CPUs |
+| GPU | NVIDIA GeForce RTX 5090 **Laptop GPU**, 24,463 MiB reported VRAM |
+| Memory | 64 GB installed RAM; approximately 60.91 GiB OS-visible; approximately 2 GiB swap |
+| OS | Linux `7.0.0-44-generic`, x86_64; later inventory identifies Ubuntu 26.04.1 LTS |
+| NVIDIA driver | `595.99.02` |
+| Host Python / main engine | Python `3.14.4`; Ollama `0.40.21` |
+| Execution conditions | Shared host, local SSD, existing GPU admission proxy, sequential cases |
+
+GPU, driver, kernel, memory and Python values come from the [December 6 publication snapshot](evidence/hardware-snapshot.txt). Chassis, CPU and Ubuntu release were identified by **later inventory on December 8**; they were not logged per case.
+
+**Scored Ollama requests:** temperature `0`, seed `42`, default context `8192`, retrieval contexts `8192/16384/32768`, maximum **1536 generated tokens per request**, up to **8 model/tool turns per case**, `keep_alive=15s`, non-streaming output. Native reasoning defaults were retained. A shared per-request token cap is not an equal-compute or whole-task budget.
+
+| Configuration exception | Why it matters |
+|---|---|
+| VarLoop ×1–×5 | IQ4_NL weights with fixed loop counts 1–5; text-only profiles |
+| Dory ×1/×2/×4 | **CPU**, pinned llama.cpp, Q5_K_M, fixed 32768 context, 6 threads, f16 KV cache |
+| Bolt | IQ2_XXS, drafter disabled, `num_gpu=24` and `num_batch=128` |
+| Bolt / Lightning recovery | Three retrieval IDs expanded from 8192 to 16384; excluded from every profile's common182 score |
+| Sigma | Separate BF16/PyTorch experiment with a 128-token Instruct cap; excluded from the main ranking |
+
+See the **[complete environment and per-model configuration](releases/20261208-p0-p2/ENVIRONMENT.md)** for all 17 weight formats, sampler/cache exceptions, exact source references and the Qwen4 tag/parameter-metadata discrepancy. [Selected configuration evidence](releases/20261208-p0-p2/config-evidence.json) and [exact model digests](releases/20261208-p0-p2/profiles.json) are provided alongside it. Unrecorded CUDA/toolchain and per-case placement settings are identified explicitly.
 
 ## Main findings
 
