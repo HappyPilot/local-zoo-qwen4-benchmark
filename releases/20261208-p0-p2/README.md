@@ -6,6 +6,8 @@ This is a new, additive frozen snapshot. The original December 5 baseline remain
 
 - [Detailed P0–P2 technical report (PDF, English)](P0-P2_Detailed_Benchmark_Report_EN.pdf)
 - [Combined reference and challenger report (PDF, English)](Combined_Local_Model_Benchmark_Report_EN.pdf)
+- [Подробный отчёт P0–P2 (PDF, русский)](P0-P2_Detailed_Benchmark_Report_RU.pdf)
+- [Объединённый отчёт по моделям (PDF, русский)](Combined_Local_Model_Benchmark_Report_RU.pdf)
 
 ## Coverage
 
@@ -80,3 +82,5 @@ python3 -B verify.py
 ```
 
 Rebuild PDFs with Python, matplotlib and NumPy installed: `python3 -B make_reports.py`.
+
+Russian PDF editions use the same verified JSON/CSV inputs and are rendered with `python3 -B make_reports_ru.py`.

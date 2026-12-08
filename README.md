@@ -11,6 +11,8 @@ The [new combined benchmark](releases/20261208-p0-p2/README.md) includes all 17 
 
 - [Detailed P0–P2 report (PDF)](releases/20261208-p0-p2/P0-P2_Detailed_Benchmark_Report_EN.pdf)
 - [Combined reference and challenger report (PDF)](releases/20261208-p0-p2/Combined_Local_Model_Benchmark_Report_EN.pdf)
+- [Подробный отчёт P0–P2 (PDF, русский)](releases/20261208-p0-p2/P0-P2_Detailed_Benchmark_Report_RU.pdf)
+- [Объединённый отчёт (PDF, русский)](releases/20261208-p0-p2/Combined_Local_Model_Benchmark_Report_RU.pdf)
 - [Final scores](releases/20261208-p0-p2/summary.csv) and [category breakdown](releases/20261208-p0-p2/categories.csv)
 
 The original Qwen4 snapshot below remains the historical December 5–6 result, including the originally incomplete Lightning run. Consult the new extension for recovered final scores.
