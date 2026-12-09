@@ -1,0 +1,12 @@
+2026-12-09T14:56:59.946955+00:00
+BASE_COMMIT d7c50257ae45adedbb44a9532a581909fcaa7c70
+PASS original release 20 tracked files unchanged byte-for-byte; root original fixture and grader unchanged
+PASS 128 local Markdown links resolve
+PASS 88 rerun case records: 77 PASS, 11 FAIL
+PASS 18/18 streaming measurements complete
+PASS final PDF hash matches inspected six-page artifact
+PASS no unredacted generated thinking field in new raw JSONL; only11 static metadata.settings.thinking=native default labels are present
+PASS original root checksum entries reconciled; only changed root README/METHODOLOGY hashes updated
+PASS staged git diff --check with core.whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol; CSV writer CRLF endings preserved as data
+PASS no oversized release files; maximum 10305475 bytes
+Final release SHA256SUMS is generated after this validation log and optional review receipts.

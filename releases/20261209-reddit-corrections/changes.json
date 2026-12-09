@@ -1,0 +1,225 @@
+{
+  "dataset_version": "v2.1",
+  "original_release": "20261208-p0-p2",
+  "original_release_commit": "d7c50257ae45adedbb44a9532a581909fcaa7c70",
+  "original_fixture_sha256": "b3c68aadce5fae3ad4e76aa746b64db1ce24b6349f224bdadc0ecb7ff7562bef",
+  "corrected_fixture_sha256": "da8e97165e62b02539b2dd7cb070189761dd9878e36db4966a8f016730698b60",
+  "changed_subset_sha256": "c134a5190234a90e27ed33921a3b030f8675bedc84e2a3f1b10126184418b1c9",
+  "total_cases": 200,
+  "changed_cases": 8,
+  "unchanged_cases": 192,
+  "answer_keys_changed": 0,
+  "scoring_code_changed": false,
+  "rerun_required_ids": [
+    "reason-04",
+    "reason-05",
+    "reason-09",
+    "reason-10",
+    "reason-14",
+    "reason-15",
+    "reason-19",
+    "reason-20"
+  ],
+  "changes": [
+    {
+      "id": "reason-04",
+      "category": "reason",
+      "issue": "inconsistent_equal_stages_and_implicit_schedule",
+      "original_prompt": "Three equal stages have durations 92, 18, and 12. Find the total duration if the first two stages run concurrently, followed by stage three. Reply with integer only.",
+      "corrected_prompt": "Stages A, B, and C take 92, 18, and 12 time units, respectively. A and B start at time 0 and run simultaneously. C starts only after both A and B have finished. What is the total elapsed time from time 0 until C finishes? Reply with integer only.",
+      "expected_before": "104",
+      "expected_after": "104",
+      "answer_key_changed": false,
+      "rationale": "The original describes unequal numerical durations as 'equal stages'. The revised prompt removes that contradiction and explicitly fixes the simultaneous start and the wait-for-both dependency.",
+      "arithmetic_check": {
+        "durations": {
+          "A": 92,
+          "B": 18,
+          "C": 12
+        },
+        "start_times": {
+          "A": 0,
+          "B": 0,
+          "C": 92
+        },
+        "finish_time": 104,
+        "key_expression": "max(92, 18) + 12"
+      }
+    },
+    {
+      "id": "reason-05",
+      "category": "reason",
+      "issue": "ambiguous_repetition_scope",
+      "original_prompt": "Starting at 99, apply multiply by 5 then subtract 19 twice in succession. What is the final integer? Reply with integer only.",
+      "corrected_prompt": "Start with a current value of 99. Repeat the following two-step operation twice: multiply the current value by 5, then subtract 19. What is the final integer? Reply with integer only.",
+      "expected_before": "2361",
+      "expected_after": "2361",
+      "answer_key_changed": false,
+      "rationale": "The original trailing 'twice' could modify subtraction alone or the entire multiply/subtract pair. The revised prompt explicitly repeats the complete two-step operation.",
+      "arithmetic_check": {
+        "start": 99,
+        "factor": 5,
+        "subtract": 19,
+        "intended_operation_states": [
+          99,
+          495,
+          476,
+          2380,
+          2361
+        ],
+        "subtraction_only_twice_alternative": 457,
+        "key_expression": "((99 * 5 - 19) * 5) - 19"
+      }
+    },
+    {
+      "id": "reason-09",
+      "category": "reason",
+      "issue": "inconsistent_equal_stages_and_implicit_schedule",
+      "original_prompt": "Three equal stages have durations 127, 18, and 18. Find the total duration if the first two stages run concurrently, followed by stage three. Reply with integer only.",
+      "corrected_prompt": "Stages A, B, and C take 127, 18, and 18 time units, respectively. A and B start at time 0 and run simultaneously. C starts only after both A and B have finished. What is the total elapsed time from time 0 until C finishes? Reply with integer only.",
+      "expected_before": "145",
+      "expected_after": "145",
+      "answer_key_changed": false,
+      "rationale": "The original describes unequal numerical durations as 'equal stages'. The revised prompt removes that contradiction and explicitly fixes the simultaneous start and the wait-for-both dependency.",
+      "arithmetic_check": {
+        "durations": {
+          "A": 127,
+          "B": 18,
+          "C": 18
+        },
+        "start_times": {
+          "A": 0,
+          "B": 0,
+          "C": 127
+        },
+        "finish_time": 145,
+        "key_expression": "max(127, 18) + 18"
+      }
+    },
+    {
+      "id": "reason-10",
+      "category": "reason",
+      "issue": "ambiguous_repetition_scope",
+      "original_prompt": "Starting at 134, apply multiply by 4 then subtract 19 twice in succession. What is the final integer? Reply with integer only.",
+      "corrected_prompt": "Start with a current value of 134. Repeat the following two-step operation twice: multiply the current value by 4, then subtract 19. What is the final integer? Reply with integer only.",
+      "expected_before": "2049",
+      "expected_after": "2049",
+      "answer_key_changed": false,
+      "rationale": "The original trailing 'twice' could modify subtraction alone or the entire multiply/subtract pair. The revised prompt explicitly repeats the complete two-step operation.",
+      "arithmetic_check": {
+        "start": 134,
+        "factor": 4,
+        "subtract": 19,
+        "intended_operation_states": [
+          134,
+          536,
+          517,
+          2068,
+          2049
+        ],
+        "subtraction_only_twice_alternative": 498,
+        "key_expression": "((134 * 4 - 19) * 4) - 19"
+      }
+    },
+    {
+      "id": "reason-14",
+      "category": "reason",
+      "issue": "inconsistent_equal_stages_and_implicit_schedule",
+      "original_prompt": "Three equal stages have durations 162, 18, and 15. Find the total duration if the first two stages run concurrently, followed by stage three. Reply with integer only.",
+      "corrected_prompt": "Stages A, B, and C take 162, 18, and 15 time units, respectively. A and B start at time 0 and run simultaneously. C starts only after both A and B have finished. What is the total elapsed time from time 0 until C finishes? Reply with integer only.",
+      "expected_before": "177",
+      "expected_after": "177",
+      "answer_key_changed": false,
+      "rationale": "The original describes unequal numerical durations as 'equal stages'. The revised prompt removes that contradiction and explicitly fixes the simultaneous start and the wait-for-both dependency.",
+      "arithmetic_check": {
+        "durations": {
+          "A": 162,
+          "B": 18,
+          "C": 15
+        },
+        "start_times": {
+          "A": 0,
+          "B": 0,
+          "C": 162
+        },
+        "finish_time": 177,
+        "key_expression": "max(162, 18) + 15"
+      }
+    },
+    {
+      "id": "reason-15",
+      "category": "reason",
+      "issue": "ambiguous_repetition_scope",
+      "original_prompt": "Starting at 169, apply multiply by 6 then subtract 19 twice in succession. What is the final integer? Reply with integer only.",
+      "corrected_prompt": "Start with a current value of 169. Repeat the following two-step operation twice: multiply the current value by 6, then subtract 19. What is the final integer? Reply with integer only.",
+      "expected_before": "5951",
+      "expected_after": "5951",
+      "answer_key_changed": false,
+      "rationale": "The original trailing 'twice' could modify subtraction alone or the entire multiply/subtract pair. The revised prompt explicitly repeats the complete two-step operation.",
+      "arithmetic_check": {
+        "start": 169,
+        "factor": 6,
+        "subtract": 19,
+        "intended_operation_states": [
+          169,
+          1014,
+          995,
+          5970,
+          5951
+        ],
+        "subtraction_only_twice_alternative": 976,
+        "key_expression": "((169 * 6 - 19) * 6) - 19"
+      }
+    },
+    {
+      "id": "reason-19",
+      "category": "reason",
+      "issue": "inconsistent_equal_stages_and_implicit_schedule",
+      "original_prompt": "Three equal stages have durations 197, 18, and 12. Find the total duration if the first two stages run concurrently, followed by stage three. Reply with integer only.",
+      "corrected_prompt": "Stages A, B, and C take 197, 18, and 12 time units, respectively. A and B start at time 0 and run simultaneously. C starts only after both A and B have finished. What is the total elapsed time from time 0 until C finishes? Reply with integer only.",
+      "expected_before": "209",
+      "expected_after": "209",
+      "answer_key_changed": false,
+      "rationale": "The original describes unequal numerical durations as 'equal stages'. The revised prompt removes that contradiction and explicitly fixes the simultaneous start and the wait-for-both dependency.",
+      "arithmetic_check": {
+        "durations": {
+          "A": 197,
+          "B": 18,
+          "C": 12
+        },
+        "start_times": {
+          "A": 0,
+          "B": 0,
+          "C": 197
+        },
+        "finish_time": 209,
+        "key_expression": "max(197, 18) + 12"
+      }
+    },
+    {
+      "id": "reason-20",
+      "category": "reason",
+      "issue": "ambiguous_repetition_scope",
+      "original_prompt": "Starting at 204, apply multiply by 5 then subtract 19 twice in succession. What is the final integer? Reply with integer only.",
+      "corrected_prompt": "Start with a current value of 204. Repeat the following two-step operation twice: multiply the current value by 5, then subtract 19. What is the final integer? Reply with integer only.",
+      "expected_before": "4986",
+      "expected_after": "4986",
+      "answer_key_changed": false,
+      "rationale": "The original trailing 'twice' could modify subtraction alone or the entire multiply/subtract pair. The revised prompt explicitly repeats the complete two-step operation.",
+      "arithmetic_check": {
+        "start": 204,
+        "factor": 5,
+        "subtract": 19,
+        "intended_operation_states": [
+          204,
+          1020,
+          1001,
+          5005,
+          4986
+        ],
+        "subtraction_only_twice_alternative": 982,
+        "key_expression": "((204 * 5 - 19) * 5) - 19"
+      }
+    }
+  ]
+}

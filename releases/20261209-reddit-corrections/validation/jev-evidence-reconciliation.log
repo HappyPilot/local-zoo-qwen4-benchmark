@@ -1,0 +1,13 @@
+2026-12-09T14:59:45.983502+00:00
+Jev returned escalation, with no explanatory counterexample. The sensitivity file was not supplied in its evidence bundle; deterministic source checks below address that omission. No repeated Jev call was made to seek a different verdict.
+PASS direct original-record sensitivity: VarLoop x4 175/178; no new inference
+PASS direct original-record sensitivity: VarLoop x5 175/178; no new inference
+PASS direct original-record sensitivity: VarLoop x3 174/178; no new inference
+PASS 18 complete measurements: three per prompt/state group; short18 tokens, long4976 tokens
+PASS first-generated-fragment offsets equal actual first nonempty content event arrivals; no thinking events were emitted
+PASS cold trials have empty pre-request model residency; warm trials show loaded residency
+PASS cached token counts: cold/fresh0, repeated short13 and long4975
+UNKNOWN / NOT_CONTROLLED: OS and disk cache state; no source evidence claims OS-cache-cold conditions
+TTFT definition is client receipt of first generated stream fragment, not prompt duration or an internal token-generation timestamp
+JEV_AUTO_ACCEPT: NOT_GRANTED; numeric reviewer confidence is uncalibrated and does not override the retained source evidence
+STREAM_RAW_SHA256 35c2539582597102dc116a063858adfbe8fbb219307e39235dd9dac2f3099b76

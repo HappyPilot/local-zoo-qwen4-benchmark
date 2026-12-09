@@ -1,0 +1,144 @@
+{
+  "diagnostic_only": true,
+  "score_changes": 0,
+  "method": "Manual review of all11 recorded FAIL responses against unchanged arithmetic keys and integer-only output requirement; length endings verified from raw counters. Correct-arithmetic labels require the visible calculation to reach the expected answer. No alternative score or model ability estimate is computed.",
+  "counts": {
+    "generation_cap_without_final_answer": 2,
+    "correct_arithmetic_but_integer_only_format_violation": 5,
+    "incorrect_numeric_answer": 4
+  },
+  "cases": [
+    {
+      "profile": "Gemma 4 26B",
+      "case_id": "reason-10",
+      "recorded_status": "FAIL",
+      "diagnostic": "generation_cap_without_final_answer",
+      "expected": "2049",
+      "visible_final": "",
+      "eval_count": 1536,
+      "done_reason": "length",
+      "source": "raw/corrected-cases/profile-02.jsonl",
+      "source_sha256": "0bbe1b7ccfd8df4370bae231608d8b9386c647583060a7e3b4552fc052640ae9"
+    },
+    {
+      "profile": "Gemma 4 26B",
+      "case_id": "reason-14",
+      "recorded_status": "FAIL",
+      "diagnostic": "correct_arithmetic_but_integer_only_format_violation",
+      "expected": "177",
+      "visible_final": "To find the total elapsed time, we need to determine when each stage finishes.\n\n1.  **Identify the start and end times for Stages A and B:**\n    *   Stage A starts at $t = 0$ and takes 162 time units. It finishes at $t = 162$.\n    *   Stage B starts at $t = 0$ and takes 18 time units. It finishes at $t = 18$.\n\n2.  **Determine when Stage C can start:**\n    *   Stage C starts only after both A and B have finished.\n    *   The time when both A and B are finished is the maximum of their respective end times: $\\max(162, 18) = 162$.\n    *   Therefore, Stage C starts at $t = 162$.\n\n3.  **Calculate the end time for Stage C:**\n    *   Stage C takes 15 time units.\n    *   Stage C finishes at $162 + 15 = 177$.\n\nThe total elapsed time from time 0 until C finishes is 177.\n\n177",
+      "eval_count": 690,
+      "done_reason": "stop",
+      "source": "raw/corrected-cases/profile-02.jsonl",
+      "source_sha256": "0bbe1b7ccfd8df4370bae231608d8b9386c647583060a7e3b4552fc052640ae9"
+    },
+    {
+      "profile": "Gemma 4 26B",
+      "case_id": "reason-15",
+      "recorded_status": "FAIL",
+      "diagnostic": "generation_cap_without_final_answer",
+      "expected": "5951",
+      "visible_final": "",
+      "eval_count": 1536,
+      "done_reason": "length",
+      "source": "raw/corrected-cases/profile-02.jsonl",
+      "source_sha256": "0bbe1b7ccfd8df4370bae231608d8b9386c647583060a7e3b4552fc052640ae9"
+    },
+    {
+      "profile": "Devstral Small 2 24B",
+      "case_id": "reason-04",
+      "recorded_status": "FAIL",
+      "diagnostic": "correct_arithmetic_but_integer_only_format_violation",
+      "expected": "104",
+      "visible_final": "**Tool Use: Calculate Stage Durations**\n- Stage A: 92 time units\n- Stage B: 18 time units\n- Stage C: 12 time units\n\n**Tool Use: Determine Start and End Times**\n- Stages A and B start at time 0.\n- Stage A ends at time 92.\n- Stage B ends at time 18.\n- Stage C starts after both A and B finish, so it starts at max(92, 18) = 92.\n- Stage C ends at 92 + 12 = 104.\n\n**Final Answer: 104**",
+      "eval_count": 138,
+      "done_reason": "stop",
+      "source": "raw/corrected-cases/profile-06.jsonl",
+      "source_sha256": "4129df0ed24bd4d786d3d6c19e2182711a0ebbf7891a74031a9949d7ce244415"
+    },
+    {
+      "profile": "Devstral Small 2 24B",
+      "case_id": "reason-05",
+      "recorded_status": "FAIL",
+      "diagnostic": "incorrect_numeric_answer",
+      "expected": "2361",
+      "visible_final": "451",
+      "eval_count": 4,
+      "done_reason": "stop",
+      "source": "raw/corrected-cases/profile-06.jsonl",
+      "source_sha256": "4129df0ed24bd4d786d3d6c19e2182711a0ebbf7891a74031a9949d7ce244415"
+    },
+    {
+      "profile": "Devstral Small 2 24B",
+      "case_id": "reason-09",
+      "recorded_status": "FAIL",
+      "diagnostic": "incorrect_numeric_answer",
+      "expected": "145",
+      "visible_final": "153",
+      "eval_count": 4,
+      "done_reason": "stop",
+      "source": "raw/corrected-cases/profile-06.jsonl",
+      "source_sha256": "4129df0ed24bd4d786d3d6c19e2182711a0ebbf7891a74031a9949d7ce244415"
+    },
+    {
+      "profile": "Devstral Small 2 24B",
+      "case_id": "reason-10",
+      "recorded_status": "FAIL",
+      "diagnostic": "correct_arithmetic_but_integer_only_format_violation",
+      "expected": "2049",
+      "visible_final": "134 * 4 = 536\n536 - 19 = 517\n517 * 4 = 2068\n2068 - 19 = 2049\n\n2049",
+      "eval_count": 58,
+      "done_reason": "stop",
+      "source": "raw/corrected-cases/profile-06.jsonl",
+      "source_sha256": "4129df0ed24bd4d786d3d6c19e2182711a0ebbf7891a74031a9949d7ce244415"
+    },
+    {
+      "profile": "Devstral Small 2 24B",
+      "case_id": "reason-14",
+      "recorded_status": "FAIL",
+      "diagnostic": "incorrect_numeric_answer",
+      "expected": "177",
+      "visible_final": "180",
+      "eval_count": 4,
+      "done_reason": "stop",
+      "source": "raw/corrected-cases/profile-06.jsonl",
+      "source_sha256": "4129df0ed24bd4d786d3d6c19e2182711a0ebbf7891a74031a9949d7ce244415"
+    },
+    {
+      "profile": "Devstral Small 2 24B",
+      "case_id": "reason-15",
+      "recorded_status": "FAIL",
+      "diagnostic": "correct_arithmetic_but_integer_only_format_violation",
+      "expected": "5951",
+      "visible_final": "169 * 6 = 1014\n1014 - 19 = 995\n995 * 6 = 5970\n5970 - 19 = 5951\n\n5951",
+      "eval_count": 60,
+      "done_reason": "stop",
+      "source": "raw/corrected-cases/profile-06.jsonl",
+      "source_sha256": "4129df0ed24bd4d786d3d6c19e2182711a0ebbf7891a74031a9949d7ce244415"
+    },
+    {
+      "profile": "Devstral Small 2 24B",
+      "case_id": "reason-19",
+      "recorded_status": "FAIL",
+      "diagnostic": "incorrect_numeric_answer",
+      "expected": "209",
+      "visible_final": "197 + 18 + 12 = 227",
+      "eval_count": 17,
+      "done_reason": "stop",
+      "source": "raw/corrected-cases/profile-06.jsonl",
+      "source_sha256": "4129df0ed24bd4d786d3d6c19e2182711a0ebbf7891a74031a9949d7ce244415"
+    },
+    {
+      "profile": "Devstral Small 2 24B",
+      "case_id": "reason-20",
+      "recorded_status": "FAIL",
+      "diagnostic": "correct_arithmetic_but_integer_only_format_violation",
+      "expected": "4986",
+      "visible_final": "204 * 5 = 1020\n1020 - 19 = 1001\n1001 * 5 = 5005\n5005 - 19 = 4986\n\n4986",
+      "eval_count": 62,
+      "done_reason": "stop",
+      "source": "raw/corrected-cases/profile-06.jsonl",
+      "source_sha256": "4129df0ed24bd4d786d3d6c19e2182711a0ebbf7891a74031a9949d7ce244415"
+    }
+  ]
+}

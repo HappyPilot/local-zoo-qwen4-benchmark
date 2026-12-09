@@ -1,0 +1,1478 @@
+INDEPENDENT STREAMING RAW-RESULT VALIDATION
+{"platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O", "python": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.3.34.2)]", "validation_at_utc": "2026-12-09T14:48:14.033038+00:00", "validator_sha256": "a284f7ea05f1f11ffebf1eec434709a2e67483b4d7712a0f557597109da37366"}
+No inference or live-service operations. Read-only verification of archived raw files; output is this log and STREAMING_TTFT.md.
+Independent calculations use Python sorting for medians; streaming_probe.py is not imported.
+STATUS: PASS
+Assertions passed: 1041
+Rows: 82 total = 18 measurements + 18 preparations + 46 inspections.
+Measurements: 18 unique planned and observed; 18 valid; 0 skipped; 0 errors.
+Cached prompt tokens: cold/fresh 0; repeated short 13/18; repeated long 4975/4976.
+Placement: every loaded ps snapshot size=size_vram=17270738777 bytes; context=8192.
+Initial short/model-cold TTFT sample 19.564328148 s retained.
+Checksums verified: metadata.json, prompts.json, requests.jsonl, summary.json
+
+SHA256 metadata.json
+SHA256 prompts.json
+SHA256 requests.jsonl
+SHA256 summary.json
+complete raw manifest
+82 unique HTTP request records
+18 measured requests
+separate measured/preparation/inspection counts
+18 unique planned trials
+all planned trial IDs present
+no duplicated measured trials
+exact model pin
+runtime version
+explicit shared generation options
+thinking disabled and three repeats
+request-0001: request complete
+request-0001: payload hash
+request-0002: request complete
+request-0002: payload hash
+request-0003: request complete
+request-0003: payload hash
+request-0004: request complete
+request-0004: payload hash
+request-0005: request complete
+request-0005: payload hash
+request-0006: request complete
+request-0006: payload hash
+request-0008: request complete
+request-0008: payload hash
+request-0007: request complete
+request-0007: payload hash
+request-0009: request complete
+request-0009: payload hash
+request-0010: request complete
+request-0010: payload hash
+request-0011: request complete
+request-0011: payload hash
+request-0012: request complete
+request-0012: payload hash
+request-0014: request complete
+request-0014: payload hash
+request-0013: request complete
+request-0013: payload hash
+request-0015: request complete
+request-0015: payload hash
+request-0017: request complete
+request-0017: payload hash
+request-0016: request complete
+request-0016: payload hash
+request-0018: request complete
+request-0018: payload hash
+request-0019: request complete
+request-0019: payload hash
+request-0021: request complete
+request-0021: payload hash
+request-0020: request complete
+request-0020: payload hash
+request-0022: request complete
+request-0022: payload hash
+request-0023: request complete
+request-0023: payload hash
+request-0024: request complete
+request-0024: payload hash
+request-0025: request complete
+request-0025: payload hash
+request-0027: request complete
+request-0027: payload hash
+request-0026: request complete
+request-0026: payload hash
+request-0028: request complete
+request-0028: payload hash
+request-0030: request complete
+request-0030: payload hash
+request-0029: request complete
+request-0029: payload hash
+request-0031: request complete
+request-0031: payload hash
+request-0032: request complete
+request-0032: payload hash
+request-0034: request complete
+request-0034: payload hash
+request-0033: request complete
+request-0033: payload hash
+request-0035: request complete
+request-0035: payload hash
+request-0036: request complete
+request-0036: payload hash
+request-0037: request complete
+request-0037: payload hash
+request-0038: request complete
+request-0038: payload hash
+request-0040: request complete
+request-0040: payload hash
+request-0039: request complete
+request-0039: payload hash
+request-0041: request complete
+request-0041: payload hash
+request-0043: request complete
+request-0043: payload hash
+request-0042: request complete
+request-0042: payload hash
+request-0044: request complete
+request-0044: payload hash
+request-0045: request complete
+request-0045: payload hash
+request-0047: request complete
+request-0047: payload hash
+request-0046: request complete
+request-0046: payload hash
+request-0048: request complete
+request-0048: payload hash
+request-0049: request complete
+request-0049: payload hash
+request-0050: request complete
+request-0050: payload hash
+request-0051: request complete
+request-0051: payload hash
+request-0053: request complete
+request-0053: payload hash
+request-0052: request complete
+request-0052: payload hash
+request-0054: request complete
+request-0054: payload hash
+request-0056: request complete
+request-0056: payload hash
+request-0055: request complete
+request-0055: payload hash
+request-0057: request complete
+request-0057: payload hash
+request-0058: request complete
+request-0058: payload hash
+request-0060: request complete
+request-0060: payload hash
+request-0059: request complete
+request-0059: payload hash
+request-0061: request complete
+request-0061: payload hash
+request-0062: request complete
+request-0062: payload hash
+request-0063: request complete
+request-0063: payload hash
+request-0064: request complete
+request-0064: payload hash
+request-0066: request complete
+request-0066: payload hash
+request-0065: request complete
+request-0065: payload hash
+request-0067: request complete
+request-0067: payload hash
+request-0069: request complete
+request-0069: payload hash
+request-0068: request complete
+request-0068: payload hash
+request-0070: request complete
+request-0070: payload hash
+request-0071: request complete
+request-0071: payload hash
+request-0073: request complete
+request-0073: payload hash
+request-0072: request complete
+request-0072: payload hash
+request-0074: request complete
+request-0074: payload hash
+request-0075: request complete
+request-0075: payload hash
+request-0076: request complete
+request-0076: payload hash
+request-0077: request complete
+request-0077: payload hash
+request-0079: request complete
+request-0079: payload hash
+request-0078: request complete
+request-0078: payload hash
+request-0080: request complete
+request-0080: payload hash
+request-0082: request complete
+request-0082: payload hash
+request-0081: request complete
+request-0081: payload hash
+request IDs follow actual start order
+r1-short-model_cold: plan metadata
+r1-short-model_cold: exact published prompt payload
+r1-short-model_cold: streaming/no-thinking request
+r1-short-model_cold: options invariant
+r1-short-model_cold: observed pin
+r1-short-model_cold: recorded conditions
+r1-short-model_cold: monotonic event offsets
+r1-short-model_cold: event offsets inside HTTP request
+r1-short-model_cold: exactly one terminal done
+r1-short-model_cold: final response preserved
+r1-short-model_cold: first-fragment timing recomputed
+r1-short-model_cold: no thinking emitted
+r1-short-model_cold: output character accounting
+r1-short-model_cold: no thinking text published
+r1-short-model_cold: no hidden positive thinking count
+r1-short-model_cold: exact server metrics
+r1-short-model_cold: measured nonnegative integer metrics
+r1-short-model_cold: actual prompt token count
+r1-short-model_cold: actual cached token count
+r1-short-model_cold: client wall contains reported server total
+r1-short-model_cold: ps_before matches raw inspection
+r1-short-model_cold: cold model absent
+r1-short-model_cold: ps_after matches raw inspection
+r1-short-model_cold: ps_after loaded pin/context
+r1-short-model_cold: ps_after GPU allocation
+r1-short-model_cold: completed unload preparation
+r1-short-model_cold: unload option consistency
+r1-short-model_warm_fresh_prompt: plan metadata
+r1-short-model_warm_fresh_prompt: exact published prompt payload
+r1-short-model_warm_fresh_prompt: streaming/no-thinking request
+r1-short-model_warm_fresh_prompt: options invariant
+r1-short-model_warm_fresh_prompt: observed pin
+r1-short-model_warm_fresh_prompt: recorded conditions
+r1-short-model_warm_fresh_prompt: monotonic event offsets
+r1-short-model_warm_fresh_prompt: event offsets inside HTTP request
+r1-short-model_warm_fresh_prompt: exactly one terminal done
+r1-short-model_warm_fresh_prompt: final response preserved
+r1-short-model_warm_fresh_prompt: first-fragment timing recomputed
+r1-short-model_warm_fresh_prompt: no thinking emitted
+r1-short-model_warm_fresh_prompt: output character accounting
+r1-short-model_warm_fresh_prompt: no thinking text published
+r1-short-model_warm_fresh_prompt: no hidden positive thinking count
+r1-short-model_warm_fresh_prompt: exact server metrics
+r1-short-model_warm_fresh_prompt: measured nonnegative integer metrics
+r1-short-model_warm_fresh_prompt: actual prompt token count
+r1-short-model_warm_fresh_prompt: actual cached token count
+r1-short-model_warm_fresh_prompt: client wall contains reported server total
+r1-short-model_warm_fresh_prompt: ps_before matches raw inspection
+r1-short-model_warm_fresh_prompt: ps_before loaded pin/context
+r1-short-model_warm_fresh_prompt: ps_before GPU allocation
+r1-short-model_warm_fresh_prompt: ps_after matches raw inspection
+r1-short-model_warm_fresh_prompt: ps_after loaded pin/context
+r1-short-model_warm_fresh_prompt: ps_after GPU allocation
+r1-short-model_warm_fresh_prompt: completed unload preparation
+r1-short-model_warm_fresh_prompt: unload option consistency
+r1-short-model_warm_fresh_prompt: same-options completed preload
+r1-short-model_warm_fresh_prompt: empty preload
+r1-short-model_warm_repeated_prompt: plan metadata
+r1-short-model_warm_repeated_prompt: exact published prompt payload
+r1-short-model_warm_repeated_prompt: streaming/no-thinking request
+r1-short-model_warm_repeated_prompt: options invariant
+r1-short-model_warm_repeated_prompt: observed pin
+r1-short-model_warm_repeated_prompt: recorded conditions
+r1-short-model_warm_repeated_prompt: monotonic event offsets
+r1-short-model_warm_repeated_prompt: event offsets inside HTTP request
+r1-short-model_warm_repeated_prompt: exactly one terminal done
+r1-short-model_warm_repeated_prompt: final response preserved
+r1-short-model_warm_repeated_prompt: first-fragment timing recomputed
+r1-short-model_warm_repeated_prompt: no thinking emitted
+r1-short-model_warm_repeated_prompt: output character accounting
+r1-short-model_warm_repeated_prompt: no thinking text published
+r1-short-model_warm_repeated_prompt: no hidden positive thinking count
+r1-short-model_warm_repeated_prompt: exact server metrics
+r1-short-model_warm_repeated_prompt: measured nonnegative integer metrics
+r1-short-model_warm_repeated_prompt: actual prompt token count
+r1-short-model_warm_repeated_prompt: actual cached token count
+r1-short-model_warm_repeated_prompt: client wall contains reported server total
+r1-short-model_warm_repeated_prompt: ps_before matches raw inspection
+r1-short-model_warm_repeated_prompt: ps_before loaded pin/context
+r1-short-model_warm_repeated_prompt: ps_before GPU allocation
+r1-short-model_warm_repeated_prompt: ps_after matches raw inspection
+r1-short-model_warm_repeated_prompt: ps_after loaded pin/context
+r1-short-model_warm_repeated_prompt: ps_after GPU allocation
+r1-short-model_warm_repeated_prompt: correct repeated-prompt seed
+r1-short-model_warm_repeated_prompt: identical seed/request payload
+r1-short-model_warm_repeated_prompt: no reload between seed and repetition
+r1-long-model_cold: plan metadata
+r1-long-model_cold: exact published prompt payload
+r1-long-model_cold: streaming/no-thinking request
+r1-long-model_cold: options invariant
+r1-long-model_cold: observed pin
+r1-long-model_cold: recorded conditions
+r1-long-model_cold: monotonic event offsets
+r1-long-model_cold: event offsets inside HTTP request
+r1-long-model_cold: exactly one terminal done
+r1-long-model_cold: final response preserved
+r1-long-model_cold: first-fragment timing recomputed
+r1-long-model_cold: no thinking emitted
+r1-long-model_cold: output character accounting
+r1-long-model_cold: no thinking text published
+r1-long-model_cold: no hidden positive thinking count
+r1-long-model_cold: exact server metrics
+r1-long-model_cold: measured nonnegative integer metrics
+r1-long-model_cold: actual prompt token count
+r1-long-model_cold: actual cached token count
+r1-long-model_cold: client wall contains reported server total
+r1-long-model_cold: ps_before matches raw inspection
+r1-long-model_cold: cold model absent
+r1-long-model_cold: ps_after matches raw inspection
+r1-long-model_cold: ps_after loaded pin/context
+r1-long-model_cold: ps_after GPU allocation
+r1-long-model_cold: completed unload preparation
+r1-long-model_cold: unload option consistency
+r1-long-model_warm_fresh_prompt: plan metadata
+r1-long-model_warm_fresh_prompt: exact published prompt payload
+r1-long-model_warm_fresh_prompt: streaming/no-thinking request
+r1-long-model_warm_fresh_prompt: options invariant
+r1-long-model_warm_fresh_prompt: observed pin
+r1-long-model_warm_fresh_prompt: recorded conditions
+r1-long-model_warm_fresh_prompt: monotonic event offsets
+r1-long-model_warm_fresh_prompt: event offsets inside HTTP request
+r1-long-model_warm_fresh_prompt: exactly one terminal done
+r1-long-model_warm_fresh_prompt: final response preserved
+r1-long-model_warm_fresh_prompt: first-fragment timing recomputed
+r1-long-model_warm_fresh_prompt: no thinking emitted
+r1-long-model_warm_fresh_prompt: output character accounting
+r1-long-model_warm_fresh_prompt: no thinking text published
+r1-long-model_warm_fresh_prompt: no hidden positive thinking count
+r1-long-model_warm_fresh_prompt: exact server metrics
+r1-long-model_warm_fresh_prompt: measured nonnegative integer metrics
+r1-long-model_warm_fresh_prompt: actual prompt token count
+r1-long-model_warm_fresh_prompt: actual cached token count
+r1-long-model_warm_fresh_prompt: client wall contains reported server total
+r1-long-model_warm_fresh_prompt: ps_before matches raw inspection
+r1-long-model_warm_fresh_prompt: ps_before loaded pin/context
+r1-long-model_warm_fresh_prompt: ps_before GPU allocation
+r1-long-model_warm_fresh_prompt: ps_after matches raw inspection
+r1-long-model_warm_fresh_prompt: ps_after loaded pin/context
+r1-long-model_warm_fresh_prompt: ps_after GPU allocation
+r1-long-model_warm_fresh_prompt: completed unload preparation
+r1-long-model_warm_fresh_prompt: unload option consistency
+r1-long-model_warm_fresh_prompt: same-options completed preload
+r1-long-model_warm_fresh_prompt: empty preload
+r1-long-model_warm_repeated_prompt: plan metadata
+r1-long-model_warm_repeated_prompt: exact published prompt payload
+r1-long-model_warm_repeated_prompt: streaming/no-thinking request
+r1-long-model_warm_repeated_prompt: options invariant
+r1-long-model_warm_repeated_prompt: observed pin
+r1-long-model_warm_repeated_prompt: recorded conditions
+r1-long-model_warm_repeated_prompt: monotonic event offsets
+r1-long-model_warm_repeated_prompt: event offsets inside HTTP request
+r1-long-model_warm_repeated_prompt: exactly one terminal done
+r1-long-model_warm_repeated_prompt: final response preserved
+r1-long-model_warm_repeated_prompt: first-fragment timing recomputed
+r1-long-model_warm_repeated_prompt: no thinking emitted
+r1-long-model_warm_repeated_prompt: output character accounting
+r1-long-model_warm_repeated_prompt: no thinking text published
+r1-long-model_warm_repeated_prompt: no hidden positive thinking count
+r1-long-model_warm_repeated_prompt: exact server metrics
+r1-long-model_warm_repeated_prompt: measured nonnegative integer metrics
+r1-long-model_warm_repeated_prompt: actual prompt token count
+r1-long-model_warm_repeated_prompt: actual cached token count
+r1-long-model_warm_repeated_prompt: client wall contains reported server total
+r1-long-model_warm_repeated_prompt: ps_before matches raw inspection
+r1-long-model_warm_repeated_prompt: ps_before loaded pin/context
+r1-long-model_warm_repeated_prompt: ps_before GPU allocation
+r1-long-model_warm_repeated_prompt: ps_after matches raw inspection
+r1-long-model_warm_repeated_prompt: ps_after loaded pin/context
+r1-long-model_warm_repeated_prompt: ps_after GPU allocation
+r1-long-model_warm_repeated_prompt: correct repeated-prompt seed
+r1-long-model_warm_repeated_prompt: identical seed/request payload
+r1-long-model_warm_repeated_prompt: no reload between seed and repetition
+r2-long-model_cold: plan metadata
+r2-long-model_cold: exact published prompt payload
+r2-long-model_cold: streaming/no-thinking request
+r2-long-model_cold: options invariant
+r2-long-model_cold: observed pin
+r2-long-model_cold: recorded conditions
+r2-long-model_cold: monotonic event offsets
+r2-long-model_cold: event offsets inside HTTP request
+r2-long-model_cold: exactly one terminal done
+r2-long-model_cold: final response preserved
+r2-long-model_cold: first-fragment timing recomputed
+r2-long-model_cold: no thinking emitted
+r2-long-model_cold: output character accounting
+r2-long-model_cold: no thinking text published
+r2-long-model_cold: no hidden positive thinking count
+r2-long-model_cold: exact server metrics
+r2-long-model_cold: measured nonnegative integer metrics
+r2-long-model_cold: actual prompt token count
+r2-long-model_cold: actual cached token count
+r2-long-model_cold: client wall contains reported server total
+r2-long-model_cold: ps_before matches raw inspection
+r2-long-model_cold: cold model absent
+r2-long-model_cold: ps_after matches raw inspection
+r2-long-model_cold: ps_after loaded pin/context
+r2-long-model_cold: ps_after GPU allocation
+r2-long-model_cold: completed unload preparation
+r2-long-model_cold: unload option consistency
+r2-long-model_warm_fresh_prompt: plan metadata
+r2-long-model_warm_fresh_prompt: exact published prompt payload
+r2-long-model_warm_fresh_prompt: streaming/no-thinking request
+r2-long-model_warm_fresh_prompt: options invariant
+r2-long-model_warm_fresh_prompt: observed pin
+r2-long-model_warm_fresh_prompt: recorded conditions
+r2-long-model_warm_fresh_prompt: monotonic event offsets
+r2-long-model_warm_fresh_prompt: event offsets inside HTTP request
+r2-long-model_warm_fresh_prompt: exactly one terminal done
+r2-long-model_warm_fresh_prompt: final response preserved
+r2-long-model_warm_fresh_prompt: first-fragment timing recomputed
+r2-long-model_warm_fresh_prompt: no thinking emitted
+r2-long-model_warm_fresh_prompt: output character accounting
+r2-long-model_warm_fresh_prompt: no thinking text published
+r2-long-model_warm_fresh_prompt: no hidden positive thinking count
+r2-long-model_warm_fresh_prompt: exact server metrics
+r2-long-model_warm_fresh_prompt: measured nonnegative integer metrics
+r2-long-model_warm_fresh_prompt: actual prompt token count
+r2-long-model_warm_fresh_prompt: actual cached token count
+r2-long-model_warm_fresh_prompt: client wall contains reported server total
+r2-long-model_warm_fresh_prompt: ps_before matches raw inspection
+r2-long-model_warm_fresh_prompt: ps_before loaded pin/context
+r2-long-model_warm_fresh_prompt: ps_before GPU allocation
+r2-long-model_warm_fresh_prompt: ps_after matches raw inspection
+r2-long-model_warm_fresh_prompt: ps_after loaded pin/context
+r2-long-model_warm_fresh_prompt: ps_after GPU allocation
+r2-long-model_warm_fresh_prompt: completed unload preparation
+r2-long-model_warm_fresh_prompt: unload option consistency
+r2-long-model_warm_fresh_prompt: same-options completed preload
+r2-long-model_warm_fresh_prompt: empty preload
+r2-long-model_warm_repeated_prompt: plan metadata
+r2-long-model_warm_repeated_prompt: exact published prompt payload
+r2-long-model_warm_repeated_prompt: streaming/no-thinking request
+r2-long-model_warm_repeated_prompt: options invariant
+r2-long-model_warm_repeated_prompt: observed pin
+r2-long-model_warm_repeated_prompt: recorded conditions
+r2-long-model_warm_repeated_prompt: monotonic event offsets
+r2-long-model_warm_repeated_prompt: event offsets inside HTTP request
+r2-long-model_warm_repeated_prompt: exactly one terminal done
+r2-long-model_warm_repeated_prompt: final response preserved
+r2-long-model_warm_repeated_prompt: first-fragment timing recomputed
+r2-long-model_warm_repeated_prompt: no thinking emitted
+r2-long-model_warm_repeated_prompt: output character accounting
+r2-long-model_warm_repeated_prompt: no thinking text published
+r2-long-model_warm_repeated_prompt: no hidden positive thinking count
+r2-long-model_warm_repeated_prompt: exact server metrics
+r2-long-model_warm_repeated_prompt: measured nonnegative integer metrics
+r2-long-model_warm_repeated_prompt: actual prompt token count
+r2-long-model_warm_repeated_prompt: actual cached token count
+r2-long-model_warm_repeated_prompt: client wall contains reported server total
+r2-long-model_warm_repeated_prompt: ps_before matches raw inspection
+r2-long-model_warm_repeated_prompt: ps_before loaded pin/context
+r2-long-model_warm_repeated_prompt: ps_before GPU allocation
+r2-long-model_warm_repeated_prompt: ps_after matches raw inspection
+r2-long-model_warm_repeated_prompt: ps_after loaded pin/context
+r2-long-model_warm_repeated_prompt: ps_after GPU allocation
+r2-long-model_warm_repeated_prompt: correct repeated-prompt seed
+r2-long-model_warm_repeated_prompt: identical seed/request payload
+r2-long-model_warm_repeated_prompt: no reload between seed and repetition
+r2-short-model_cold: plan metadata
+r2-short-model_cold: exact published prompt payload
+r2-short-model_cold: streaming/no-thinking request
+r2-short-model_cold: options invariant
+r2-short-model_cold: observed pin
+r2-short-model_cold: recorded conditions
+r2-short-model_cold: monotonic event offsets
+r2-short-model_cold: event offsets inside HTTP request
+r2-short-model_cold: exactly one terminal done
+r2-short-model_cold: final response preserved
+r2-short-model_cold: first-fragment timing recomputed
+r2-short-model_cold: no thinking emitted
+r2-short-model_cold: output character accounting
+r2-short-model_cold: no thinking text published
+r2-short-model_cold: no hidden positive thinking count
+r2-short-model_cold: exact server metrics
+r2-short-model_cold: measured nonnegative integer metrics
+r2-short-model_cold: actual prompt token count
+r2-short-model_cold: actual cached token count
+r2-short-model_cold: client wall contains reported server total
+r2-short-model_cold: ps_before matches raw inspection
+r2-short-model_cold: cold model absent
+r2-short-model_cold: ps_after matches raw inspection
+r2-short-model_cold: ps_after loaded pin/context
+r2-short-model_cold: ps_after GPU allocation
+r2-short-model_cold: completed unload preparation
+r2-short-model_cold: unload option consistency
+r2-short-model_warm_fresh_prompt: plan metadata
+r2-short-model_warm_fresh_prompt: exact published prompt payload
+r2-short-model_warm_fresh_prompt: streaming/no-thinking request
+r2-short-model_warm_fresh_prompt: options invariant
+r2-short-model_warm_fresh_prompt: observed pin
+r2-short-model_warm_fresh_prompt: recorded conditions
+r2-short-model_warm_fresh_prompt: monotonic event offsets
+r2-short-model_warm_fresh_prompt: event offsets inside HTTP request
+r2-short-model_warm_fresh_prompt: exactly one terminal done
+r2-short-model_warm_fresh_prompt: final response preserved
+r2-short-model_warm_fresh_prompt: first-fragment timing recomputed
+r2-short-model_warm_fresh_prompt: no thinking emitted
+r2-short-model_warm_fresh_prompt: output character accounting
+r2-short-model_warm_fresh_prompt: no thinking text published
+r2-short-model_warm_fresh_prompt: no hidden positive thinking count
+r2-short-model_warm_fresh_prompt: exact server metrics
+r2-short-model_warm_fresh_prompt: measured nonnegative integer metrics
+r2-short-model_warm_fresh_prompt: actual prompt token count
+r2-short-model_warm_fresh_prompt: actual cached token count
+r2-short-model_warm_fresh_prompt: client wall contains reported server total
+r2-short-model_warm_fresh_prompt: ps_before matches raw inspection
+r2-short-model_warm_fresh_prompt: ps_before loaded pin/context
+r2-short-model_warm_fresh_prompt: ps_before GPU allocation
+r2-short-model_warm_fresh_prompt: ps_after matches raw inspection
+r2-short-model_warm_fresh_prompt: ps_after loaded pin/context
+r2-short-model_warm_fresh_prompt: ps_after GPU allocation
+r2-short-model_warm_fresh_prompt: completed unload preparation
+r2-short-model_warm_fresh_prompt: unload option consistency
+r2-short-model_warm_fresh_prompt: same-options completed preload
+r2-short-model_warm_fresh_prompt: empty preload
+r2-short-model_warm_repeated_prompt: plan metadata
+r2-short-model_warm_repeated_prompt: exact published prompt payload
+r2-short-model_warm_repeated_prompt: streaming/no-thinking request
+r2-short-model_warm_repeated_prompt: options invariant
+r2-short-model_warm_repeated_prompt: observed pin
+r2-short-model_warm_repeated_prompt: recorded conditions
+r2-short-model_warm_repeated_prompt: monotonic event offsets
+r2-short-model_warm_repeated_prompt: event offsets inside HTTP request
+r2-short-model_warm_repeated_prompt: exactly one terminal done
+r2-short-model_warm_repeated_prompt: final response preserved
+r2-short-model_warm_repeated_prompt: first-fragment timing recomputed
+r2-short-model_warm_repeated_prompt: no thinking emitted
+r2-short-model_warm_repeated_prompt: output character accounting
+r2-short-model_warm_repeated_prompt: no thinking text published
+r2-short-model_warm_repeated_prompt: no hidden positive thinking count
+r2-short-model_warm_repeated_prompt: exact server metrics
+r2-short-model_warm_repeated_prompt: measured nonnegative integer metrics
+r2-short-model_warm_repeated_prompt: actual prompt token count
+r2-short-model_warm_repeated_prompt: actual cached token count
+r2-short-model_warm_repeated_prompt: client wall contains reported server total
+r2-short-model_warm_repeated_prompt: ps_before matches raw inspection
+r2-short-model_warm_repeated_prompt: ps_before loaded pin/context
+r2-short-model_warm_repeated_prompt: ps_before GPU allocation
+r2-short-model_warm_repeated_prompt: ps_after matches raw inspection
+r2-short-model_warm_repeated_prompt: ps_after loaded pin/context
+r2-short-model_warm_repeated_prompt: ps_after GPU allocation
+r2-short-model_warm_repeated_prompt: correct repeated-prompt seed
+r2-short-model_warm_repeated_prompt: identical seed/request payload
+r2-short-model_warm_repeated_prompt: no reload between seed and repetition
+r3-short-model_cold: plan metadata
+r3-short-model_cold: exact published prompt payload
+r3-short-model_cold: streaming/no-thinking request
+r3-short-model_cold: options invariant
+r3-short-model_cold: observed pin
+r3-short-model_cold: recorded conditions
+r3-short-model_cold: monotonic event offsets
+r3-short-model_cold: event offsets inside HTTP request
+r3-short-model_cold: exactly one terminal done
+r3-short-model_cold: final response preserved
+r3-short-model_cold: first-fragment timing recomputed
+r3-short-model_cold: no thinking emitted
+r3-short-model_cold: output character accounting
+r3-short-model_cold: no thinking text published
+r3-short-model_cold: no hidden positive thinking count
+r3-short-model_cold: exact server metrics
+r3-short-model_cold: measured nonnegative integer metrics
+r3-short-model_cold: actual prompt token count
+r3-short-model_cold: actual cached token count
+r3-short-model_cold: client wall contains reported server total
+r3-short-model_cold: ps_before matches raw inspection
+r3-short-model_cold: cold model absent
+r3-short-model_cold: ps_after matches raw inspection
+r3-short-model_cold: ps_after loaded pin/context
+r3-short-model_cold: ps_after GPU allocation
+r3-short-model_cold: completed unload preparation
+r3-short-model_cold: unload option consistency
+r3-short-model_warm_fresh_prompt: plan metadata
+r3-short-model_warm_fresh_prompt: exact published prompt payload
+r3-short-model_warm_fresh_prompt: streaming/no-thinking request
+r3-short-model_warm_fresh_prompt: options invariant
+r3-short-model_warm_fresh_prompt: observed pin
+r3-short-model_warm_fresh_prompt: recorded conditions
+r3-short-model_warm_fresh_prompt: monotonic event offsets
+r3-short-model_warm_fresh_prompt: event offsets inside HTTP request
+r3-short-model_warm_fresh_prompt: exactly one terminal done
+r3-short-model_warm_fresh_prompt: final response preserved
+r3-short-model_warm_fresh_prompt: first-fragment timing recomputed
+r3-short-model_warm_fresh_prompt: no thinking emitted
+r3-short-model_warm_fresh_prompt: output character accounting
+r3-short-model_warm_fresh_prompt: no thinking text published
+r3-short-model_warm_fresh_prompt: no hidden positive thinking count
+r3-short-model_warm_fresh_prompt: exact server metrics
+r3-short-model_warm_fresh_prompt: measured nonnegative integer metrics
+r3-short-model_warm_fresh_prompt: actual prompt token count
+r3-short-model_warm_fresh_prompt: actual cached token count
+r3-short-model_warm_fresh_prompt: client wall contains reported server total
+r3-short-model_warm_fresh_prompt: ps_before matches raw inspection
+r3-short-model_warm_fresh_prompt: ps_before loaded pin/context
+r3-short-model_warm_fresh_prompt: ps_before GPU allocation
+r3-short-model_warm_fresh_prompt: ps_after matches raw inspection
+r3-short-model_warm_fresh_prompt: ps_after loaded pin/context
+r3-short-model_warm_fresh_prompt: ps_after GPU allocation
+r3-short-model_warm_fresh_prompt: completed unload preparation
+r3-short-model_warm_fresh_prompt: unload option consistency
+r3-short-model_warm_fresh_prompt: same-options completed preload
+r3-short-model_warm_fresh_prompt: empty preload
+r3-short-model_warm_repeated_prompt: plan metadata
+r3-short-model_warm_repeated_prompt: exact published prompt payload
+r3-short-model_warm_repeated_prompt: streaming/no-thinking request
+r3-short-model_warm_repeated_prompt: options invariant
+r3-short-model_warm_repeated_prompt: observed pin
+r3-short-model_warm_repeated_prompt: recorded conditions
+r3-short-model_warm_repeated_prompt: monotonic event offsets
+r3-short-model_warm_repeated_prompt: event offsets inside HTTP request
+r3-short-model_warm_repeated_prompt: exactly one terminal done
+r3-short-model_warm_repeated_prompt: final response preserved
+r3-short-model_warm_repeated_prompt: first-fragment timing recomputed
+r3-short-model_warm_repeated_prompt: no thinking emitted
+r3-short-model_warm_repeated_prompt: output character accounting
+r3-short-model_warm_repeated_prompt: no thinking text published
+r3-short-model_warm_repeated_prompt: no hidden positive thinking count
+r3-short-model_warm_repeated_prompt: exact server metrics
+r3-short-model_warm_repeated_prompt: measured nonnegative integer metrics
+r3-short-model_warm_repeated_prompt: actual prompt token count
+r3-short-model_warm_repeated_prompt: actual cached token count
+r3-short-model_warm_repeated_prompt: client wall contains reported server total
+r3-short-model_warm_repeated_prompt: ps_before matches raw inspection
+r3-short-model_warm_repeated_prompt: ps_before loaded pin/context
+r3-short-model_warm_repeated_prompt: ps_before GPU allocation
+r3-short-model_warm_repeated_prompt: ps_after matches raw inspection
+r3-short-model_warm_repeated_prompt: ps_after loaded pin/context
+r3-short-model_warm_repeated_prompt: ps_after GPU allocation
+r3-short-model_warm_repeated_prompt: correct repeated-prompt seed
+r3-short-model_warm_repeated_prompt: identical seed/request payload
+r3-short-model_warm_repeated_prompt: no reload between seed and repetition
+r3-long-model_cold: plan metadata
+r3-long-model_cold: exact published prompt payload
+r3-long-model_cold: streaming/no-thinking request
+r3-long-model_cold: options invariant
+r3-long-model_cold: observed pin
+r3-long-model_cold: recorded conditions
+r3-long-model_cold: monotonic event offsets
+r3-long-model_cold: event offsets inside HTTP request
+r3-long-model_cold: exactly one terminal done
+r3-long-model_cold: final response preserved
+r3-long-model_cold: first-fragment timing recomputed
+r3-long-model_cold: no thinking emitted
+r3-long-model_cold: output character accounting
+r3-long-model_cold: no thinking text published
+r3-long-model_cold: no hidden positive thinking count
+r3-long-model_cold: exact server metrics
+r3-long-model_cold: measured nonnegative integer metrics
+r3-long-model_cold: actual prompt token count
+r3-long-model_cold: actual cached token count
+r3-long-model_cold: client wall contains reported server total
+r3-long-model_cold: ps_before matches raw inspection
+r3-long-model_cold: cold model absent
+r3-long-model_cold: ps_after matches raw inspection
+r3-long-model_cold: ps_after loaded pin/context
+r3-long-model_cold: ps_after GPU allocation
+r3-long-model_cold: completed unload preparation
+r3-long-model_cold: unload option consistency
+r3-long-model_warm_fresh_prompt: plan metadata
+r3-long-model_warm_fresh_prompt: exact published prompt payload
+r3-long-model_warm_fresh_prompt: streaming/no-thinking request
+r3-long-model_warm_fresh_prompt: options invariant
+r3-long-model_warm_fresh_prompt: observed pin
+r3-long-model_warm_fresh_prompt: recorded conditions
+r3-long-model_warm_fresh_prompt: monotonic event offsets
+r3-long-model_warm_fresh_prompt: event offsets inside HTTP request
+r3-long-model_warm_fresh_prompt: exactly one terminal done
+r3-long-model_warm_fresh_prompt: final response preserved
+r3-long-model_warm_fresh_prompt: first-fragment timing recomputed
+r3-long-model_warm_fresh_prompt: no thinking emitted
+r3-long-model_warm_fresh_prompt: output character accounting
+r3-long-model_warm_fresh_prompt: no thinking text published
+r3-long-model_warm_fresh_prompt: no hidden positive thinking count
+r3-long-model_warm_fresh_prompt: exact server metrics
+r3-long-model_warm_fresh_prompt: measured nonnegative integer metrics
+r3-long-model_warm_fresh_prompt: actual prompt token count
+r3-long-model_warm_fresh_prompt: actual cached token count
+r3-long-model_warm_fresh_prompt: client wall contains reported server total
+r3-long-model_warm_fresh_prompt: ps_before matches raw inspection
+r3-long-model_warm_fresh_prompt: ps_before loaded pin/context
+r3-long-model_warm_fresh_prompt: ps_before GPU allocation
+r3-long-model_warm_fresh_prompt: ps_after matches raw inspection
+r3-long-model_warm_fresh_prompt: ps_after loaded pin/context
+r3-long-model_warm_fresh_prompt: ps_after GPU allocation
+r3-long-model_warm_fresh_prompt: completed unload preparation
+r3-long-model_warm_fresh_prompt: unload option consistency
+r3-long-model_warm_fresh_prompt: same-options completed preload
+r3-long-model_warm_fresh_prompt: empty preload
+r3-long-model_warm_repeated_prompt: plan metadata
+r3-long-model_warm_repeated_prompt: exact published prompt payload
+r3-long-model_warm_repeated_prompt: streaming/no-thinking request
+r3-long-model_warm_repeated_prompt: options invariant
+r3-long-model_warm_repeated_prompt: observed pin
+r3-long-model_warm_repeated_prompt: recorded conditions
+r3-long-model_warm_repeated_prompt: monotonic event offsets
+r3-long-model_warm_repeated_prompt: event offsets inside HTTP request
+r3-long-model_warm_repeated_prompt: exactly one terminal done
+r3-long-model_warm_repeated_prompt: final response preserved
+r3-long-model_warm_repeated_prompt: first-fragment timing recomputed
+r3-long-model_warm_repeated_prompt: no thinking emitted
+r3-long-model_warm_repeated_prompt: output character accounting
+r3-long-model_warm_repeated_prompt: no thinking text published
+r3-long-model_warm_repeated_prompt: no hidden positive thinking count
+r3-long-model_warm_repeated_prompt: exact server metrics
+r3-long-model_warm_repeated_prompt: measured nonnegative integer metrics
+r3-long-model_warm_repeated_prompt: actual prompt token count
+r3-long-model_warm_repeated_prompt: actual cached token count
+r3-long-model_warm_repeated_prompt: client wall contains reported server total
+r3-long-model_warm_repeated_prompt: ps_before matches raw inspection
+r3-long-model_warm_repeated_prompt: ps_before loaded pin/context
+r3-long-model_warm_repeated_prompt: ps_before GPU allocation
+r3-long-model_warm_repeated_prompt: ps_after matches raw inspection
+r3-long-model_warm_repeated_prompt: ps_after loaded pin/context
+r3-long-model_warm_repeated_prompt: ps_after GPU allocation
+r3-long-model_warm_repeated_prompt: correct repeated-prompt seed
+r3-long-model_warm_repeated_prompt: identical seed/request payload
+r3-long-model_warm_repeated_prompt: no reload between seed and repetition
+consistent reported resident/VRAM allocation across all loaded snapshots
+group repetition accounting short/model_cold
+no omitted/error samples short/model_cold
+first_generated_chunk_s: keys
+first_generated_chunk_s: n
+first_generated_chunk_s: median
+first_generated_chunk_s: min
+first_generated_chunk_s: max
+first_visible_content_s: keys
+first_visible_content_s: n
+first_visible_content_s: median
+first_visible_content_s: min
+first_visible_content_s: max
+first_thinking_chunk_s: keys
+first_thinking_chunk_s: n
+first_thinking_chunk_s: median
+first_thinking_chunk_s: min
+first_thinking_chunk_s: max
+client_request_wall_s: keys
+client_request_wall_s: n
+client_request_wall_s: median
+client_request_wall_s: min
+client_request_wall_s: max
+server_total_duration_s: keys
+server_total_duration_s: n
+server_total_duration_s: median
+server_total_duration_s: min
+server_total_duration_s: max
+server_load_duration_s: keys
+server_load_duration_s: n
+server_load_duration_s: median
+server_load_duration_s: min
+server_load_duration_s: max
+server_prompt_eval_count: keys
+server_prompt_eval_count: n
+server_prompt_eval_count: median
+server_prompt_eval_count: min
+server_prompt_eval_count: max
+server_prompt_eval_cached_count: keys
+server_prompt_eval_cached_count: n
+server_prompt_eval_cached_count: median
+server_prompt_eval_cached_count: min
+server_prompt_eval_cached_count: max
+server_prompt_eval_duration_s: keys
+server_prompt_eval_duration_s: n
+server_prompt_eval_duration_s: median
+server_prompt_eval_duration_s: min
+server_prompt_eval_duration_s: max
+server_eval_count: keys
+server_eval_count: n
+server_eval_count: median
+server_eval_count: min
+server_eval_count: max
+server_eval_duration_s: keys
+server_eval_duration_s: n
+server_eval_duration_s: median
+server_eval_duration_s: min
+server_eval_duration_s: max
+group repetition accounting short/model_warm_fresh_prompt
+no omitted/error samples short/model_warm_fresh_prompt
+first_generated_chunk_s: keys
+first_generated_chunk_s: n
+first_generated_chunk_s: median
+first_generated_chunk_s: min
+first_generated_chunk_s: max
+first_visible_content_s: keys
+first_visible_content_s: n
+first_visible_content_s: median
+first_visible_content_s: min
+first_visible_content_s: max
+first_thinking_chunk_s: keys
+first_thinking_chunk_s: n
+first_thinking_chunk_s: median
+first_thinking_chunk_s: min
+first_thinking_chunk_s: max
+client_request_wall_s: keys
+client_request_wall_s: n
+client_request_wall_s: median
+client_request_wall_s: min
+client_request_wall_s: max
+server_total_duration_s: keys
+server_total_duration_s: n
+server_total_duration_s: median
+server_total_duration_s: min
+server_total_duration_s: max
+server_load_duration_s: keys
+server_load_duration_s: n
+server_load_duration_s: median
+server_load_duration_s: min
+server_load_duration_s: max
+server_prompt_eval_count: keys
+server_prompt_eval_count: n
+server_prompt_eval_count: median
+server_prompt_eval_count: min
+server_prompt_eval_count: max
+server_prompt_eval_cached_count: keys
+server_prompt_eval_cached_count: n
+server_prompt_eval_cached_count: median
+server_prompt_eval_cached_count: min
+server_prompt_eval_cached_count: max
+server_prompt_eval_duration_s: keys
+server_prompt_eval_duration_s: n
+server_prompt_eval_duration_s: median
+server_prompt_eval_duration_s: min
+server_prompt_eval_duration_s: max
+server_eval_count: keys
+server_eval_count: n
+server_eval_count: median
+server_eval_count: min
+server_eval_count: max
+server_eval_duration_s: keys
+server_eval_duration_s: n
+server_eval_duration_s: median
+server_eval_duration_s: min
+server_eval_duration_s: max
+group repetition accounting short/model_warm_repeated_prompt
+no omitted/error samples short/model_warm_repeated_prompt
+first_generated_chunk_s: keys
+first_generated_chunk_s: n
+first_generated_chunk_s: median
+first_generated_chunk_s: min
+first_generated_chunk_s: max
+first_visible_content_s: keys
+first_visible_content_s: n
+first_visible_content_s: median
+first_visible_content_s: min
+first_visible_content_s: max
+first_thinking_chunk_s: keys
+first_thinking_chunk_s: n
+first_thinking_chunk_s: median
+first_thinking_chunk_s: min
+first_thinking_chunk_s: max
+client_request_wall_s: keys
+client_request_wall_s: n
+client_request_wall_s: median
+client_request_wall_s: min
+client_request_wall_s: max
+server_total_duration_s: keys
+server_total_duration_s: n
+server_total_duration_s: median
+server_total_duration_s: min
+server_total_duration_s: max
+server_load_duration_s: keys
+server_load_duration_s: n
+server_load_duration_s: median
+server_load_duration_s: min
+server_load_duration_s: max
+server_prompt_eval_count: keys
+server_prompt_eval_count: n
+server_prompt_eval_count: median
+server_prompt_eval_count: min
+server_prompt_eval_count: max
+server_prompt_eval_cached_count: keys
+server_prompt_eval_cached_count: n
+server_prompt_eval_cached_count: median
+server_prompt_eval_cached_count: min
+server_prompt_eval_cached_count: max
+server_prompt_eval_duration_s: keys
+server_prompt_eval_duration_s: n
+server_prompt_eval_duration_s: median
+server_prompt_eval_duration_s: min
+server_prompt_eval_duration_s: max
+server_eval_count: keys
+server_eval_count: n
+server_eval_count: median
+server_eval_count: min
+server_eval_count: max
+server_eval_duration_s: keys
+server_eval_duration_s: n
+server_eval_duration_s: median
+server_eval_duration_s: min
+server_eval_duration_s: max
+group repetition accounting long/model_cold
+no omitted/error samples long/model_cold
+first_generated_chunk_s: keys
+first_generated_chunk_s: n
+first_generated_chunk_s: median
+first_generated_chunk_s: min
+first_generated_chunk_s: max
+first_visible_content_s: keys
+first_visible_content_s: n
+first_visible_content_s: median
+first_visible_content_s: min
+first_visible_content_s: max
+first_thinking_chunk_s: keys
+first_thinking_chunk_s: n
+first_thinking_chunk_s: median
+first_thinking_chunk_s: min
+first_thinking_chunk_s: max
+client_request_wall_s: keys
+client_request_wall_s: n
+client_request_wall_s: median
+client_request_wall_s: min
+client_request_wall_s: max
+server_total_duration_s: keys
+server_total_duration_s: n
+server_total_duration_s: median
+server_total_duration_s: min
+server_total_duration_s: max
+server_load_duration_s: keys
+server_load_duration_s: n
+server_load_duration_s: median
+server_load_duration_s: min
+server_load_duration_s: max
+server_prompt_eval_count: keys
+server_prompt_eval_count: n
+server_prompt_eval_count: median
+server_prompt_eval_count: min
+server_prompt_eval_count: max
+server_prompt_eval_cached_count: keys
+server_prompt_eval_cached_count: n
+server_prompt_eval_cached_count: median
+server_prompt_eval_cached_count: min
+server_prompt_eval_cached_count: max
+server_prompt_eval_duration_s: keys
+server_prompt_eval_duration_s: n
+server_prompt_eval_duration_s: median
+server_prompt_eval_duration_s: min
+server_prompt_eval_duration_s: max
+server_eval_count: keys
+server_eval_count: n
+server_eval_count: median
+server_eval_count: min
+server_eval_count: max
+server_eval_duration_s: keys
+server_eval_duration_s: n
+server_eval_duration_s: median
+server_eval_duration_s: min
+server_eval_duration_s: max
+group repetition accounting long/model_warm_fresh_prompt
+no omitted/error samples long/model_warm_fresh_prompt
+first_generated_chunk_s: keys
+first_generated_chunk_s: n
+first_generated_chunk_s: median
+first_generated_chunk_s: min
+first_generated_chunk_s: max
+first_visible_content_s: keys
+first_visible_content_s: n
+first_visible_content_s: median
+first_visible_content_s: min
+first_visible_content_s: max
+first_thinking_chunk_s: keys
+first_thinking_chunk_s: n
+first_thinking_chunk_s: median
+first_thinking_chunk_s: min
+first_thinking_chunk_s: max
+client_request_wall_s: keys
+client_request_wall_s: n
+client_request_wall_s: median
+client_request_wall_s: min
+client_request_wall_s: max
+server_total_duration_s: keys
+server_total_duration_s: n
+server_total_duration_s: median
+server_total_duration_s: min
+server_total_duration_s: max
+server_load_duration_s: keys
+server_load_duration_s: n
+server_load_duration_s: median
+server_load_duration_s: min
+server_load_duration_s: max
+server_prompt_eval_count: keys
+server_prompt_eval_count: n
+server_prompt_eval_count: median
+server_prompt_eval_count: min
+server_prompt_eval_count: max
+server_prompt_eval_cached_count: keys
+server_prompt_eval_cached_count: n
+server_prompt_eval_cached_count: median
+server_prompt_eval_cached_count: min
+server_prompt_eval_cached_count: max
+server_prompt_eval_duration_s: keys
+server_prompt_eval_duration_s: n
+server_prompt_eval_duration_s: median
+server_prompt_eval_duration_s: min
+server_prompt_eval_duration_s: max
+server_eval_count: keys
+server_eval_count: n
+server_eval_count: median
+server_eval_count: min
+server_eval_count: max
+server_eval_duration_s: keys
+server_eval_duration_s: n
+server_eval_duration_s: median
+server_eval_duration_s: min
+server_eval_duration_s: max
+group repetition accounting long/model_warm_repeated_prompt
+no omitted/error samples long/model_warm_repeated_prompt
+first_generated_chunk_s: keys
+first_generated_chunk_s: n
+first_generated_chunk_s: median
+first_generated_chunk_s: min
+first_generated_chunk_s: max
+first_visible_content_s: keys
+first_visible_content_s: n
+first_visible_content_s: median
+first_visible_content_s: min
+first_visible_content_s: max
+first_thinking_chunk_s: keys
+first_thinking_chunk_s: n
+first_thinking_chunk_s: median
+first_thinking_chunk_s: min
+first_thinking_chunk_s: max
+client_request_wall_s: keys
+client_request_wall_s: n
+client_request_wall_s: median
+client_request_wall_s: min
+client_request_wall_s: max
+server_total_duration_s: keys
+server_total_duration_s: n
+server_total_duration_s: median
+server_total_duration_s: min
+server_total_duration_s: max
+server_load_duration_s: keys
+server_load_duration_s: n
+server_load_duration_s: median
+server_load_duration_s: min
+server_load_duration_s: max
+server_prompt_eval_count: keys
+server_prompt_eval_count: n
+server_prompt_eval_count: median
+server_prompt_eval_count: min
+server_prompt_eval_count: max
+server_prompt_eval_cached_count: keys
+server_prompt_eval_cached_count: n
+server_prompt_eval_cached_count: median
+server_prompt_eval_cached_count: min
+server_prompt_eval_cached_count: max
+server_prompt_eval_duration_s: keys
+server_prompt_eval_duration_s: n
+server_prompt_eval_duration_s: median
+server_prompt_eval_duration_s: min
+server_prompt_eval_duration_s: max
+server_eval_count: keys
+server_eval_count: n
+server_eval_count: median
+server_eval_count: min
+server_eval_count: max
+server_eval_duration_s: keys
+server_eval_duration_s: n
+server_eval_duration_s: median
+server_eval_duration_s: min
+server_eval_duration_s: max
+top-level summary reconciles
+initial 19.564328148-second sample retained
+
+INDEPENDENTLY RECOMPUTED GROUPS
+[
+  {
+    "prompt_length": "short",
+    "state": "model_cold",
+    "first_generated_chunk_s": {
+      "n": 3,
+      "median": 4.649264874,
+      "min": 3.752729508,
+      "max": 19.564328148
+    },
+    "first_visible_content_s": {
+      "n": 3,
+      "median": 4.649264874,
+      "min": 3.752729508,
+      "max": 19.564328148
+    },
+    "first_thinking_chunk_s": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null
+    },
+    "client_request_wall_s": {
+      "n": 3,
+      "median": 4.675773867,
+      "min": 3.778299783,
+      "max": 19.592680993
+    },
+    "server_total_duration_s": {
+      "n": 3,
+      "median": 4.67525539,
+      "min": 3.777820731,
+      "max": 19.59242975
+    },
+    "server_load_duration_s": {
+      "n": 3,
+      "median": 4.497389767,
+      "min": 3.607579326,
+      "max": 19.299648354
+    },
+    "server_prompt_eval_count": {
+      "n": 3,
+      "median": 18,
+      "min": 18,
+      "max": 18
+    },
+    "server_prompt_eval_cached_count": {
+      "n": 3,
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "server_prompt_eval_duration_s": {
+      "n": 3,
+      "median": 0.149634,
+      "min": 0.142981,
+      "max": 0.248055
+    },
+    "server_eval_count": {
+      "n": 3,
+      "median": 3,
+      "min": 3,
+      "max": 3
+    },
+    "server_eval_duration_s": {
+      "n": 3,
+      "median": 0.026607,
+      "min": 0.025668,
+      "max": 0.0377
+    }
+  },
+  {
+    "prompt_length": "short",
+    "state": "model_warm_fresh_prompt",
+    "first_generated_chunk_s": {
+      "n": 3,
+      "median": 0.152415935,
+      "min": 0.14501156,
+      "max": 0.23487266
+    },
+    "first_visible_content_s": {
+      "n": 3,
+      "median": 0.152415935,
+      "min": 0.14501156,
+      "max": 0.23487266
+    },
+    "first_thinking_chunk_s": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null
+    },
+    "client_request_wall_s": {
+      "n": 3,
+      "median": 0.179286208,
+      "min": 0.17049968,
+      "max": 0.271743546
+    },
+    "server_total_duration_s": {
+      "n": 3,
+      "median": 0.178787209,
+      "min": 0.170144112,
+      "max": 0.271361076
+    },
+    "server_load_duration_s": {
+      "n": 3,
+      "median": 0.001233483,
+      "min": 0.001000114,
+      "max": 0.002742374
+    },
+    "server_prompt_eval_count": {
+      "n": 3,
+      "median": 18,
+      "min": 18,
+      "max": 18
+    },
+    "server_prompt_eval_cached_count": {
+      "n": 3,
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "server_prompt_eval_duration_s": {
+      "n": 3,
+      "median": 0.148938,
+      "min": 0.141228,
+      "max": 0.228432
+    },
+    "server_eval_count": {
+      "n": 3,
+      "median": 3,
+      "min": 3,
+      "max": 3
+    },
+    "server_eval_duration_s": {
+      "n": 3,
+      "median": 0.026525,
+      "min": 0.02572,
+      "max": 0.036618
+    }
+  },
+  {
+    "prompt_length": "short",
+    "state": "model_warm_repeated_prompt",
+    "first_generated_chunk_s": {
+      "n": 3,
+      "median": 0.02247174,
+      "min": 0.022363385,
+      "max": 0.024168435
+    },
+    "first_visible_content_s": {
+      "n": 3,
+      "median": 0.02247174,
+      "min": 0.022363385,
+      "max": 0.024168435
+    },
+    "first_thinking_chunk_s": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null
+    },
+    "client_request_wall_s": {
+      "n": 3,
+      "median": 0.039008703,
+      "min": 0.037608255,
+      "max": 0.041323272
+    },
+    "server_total_duration_s": {
+      "n": 3,
+      "median": 0.038570336,
+      "min": 0.037229091,
+      "max": 0.04114227
+    },
+    "server_load_duration_s": {
+      "n": 3,
+      "median": 0.000960038,
+      "min": 0.000875799,
+      "max": 0.001251887
+    },
+    "server_prompt_eval_count": {
+      "n": 3,
+      "median": 18,
+      "min": 18,
+      "max": 18
+    },
+    "server_prompt_eval_cached_count": {
+      "n": 3,
+      "median": 13,
+      "min": 13,
+      "max": 13
+    },
+    "server_prompt_eval_duration_s": {
+      "n": 3,
+      "median": 0.019098,
+      "min": 0.018792,
+      "max": 0.020751
+    },
+    "server_eval_count": {
+      "n": 3,
+      "median": 3,
+      "min": 3,
+      "max": 3
+    },
+    "server_eval_duration_s": {
+      "n": 3,
+      "median": 0.016172999,
+      "min": 0.015317,
+      "max": 0.017326
+    }
+  },
+  {
+    "prompt_length": "long",
+    "state": "model_cold",
+    "first_generated_chunk_s": {
+      "n": 3,
+      "median": 5.362249651,
+      "min": 5.189311638,
+      "max": 5.857812321
+    },
+    "first_visible_content_s": {
+      "n": 3,
+      "median": 5.362249651,
+      "min": 5.189311638,
+      "max": 5.857812321
+    },
+    "first_thinking_chunk_s": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null
+    },
+    "client_request_wall_s": {
+      "n": 3,
+      "median": 5.384477451,
+      "min": 5.21407311,
+      "max": 5.886359181
+    },
+    "server_total_duration_s": {
+      "n": 3,
+      "median": 5.383962561,
+      "min": 5.213622811,
+      "max": 5.885822711
+    },
+    "server_load_duration_s": {
+      "n": 3,
+      "median": 3.854493152,
+      "min": 3.650548897,
+      "max": 4.279778574
+    },
+    "server_prompt_eval_count": {
+      "n": 3,
+      "median": 4976,
+      "min": 4976,
+      "max": 4976
+    },
+    "server_prompt_eval_cached_count": {
+      "n": 3,
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "server_prompt_eval_duration_s": {
+      "n": 3,
+      "median": 1.527658,
+      "min": 1.498591,
+      "max": 1.56994
+    },
+    "server_eval_count": {
+      "n": 3,
+      "median": 2,
+      "min": 2,
+      "max": 2
+    },
+    "server_eval_duration_s": {
+      "n": 3,
+      "median": 0.024746,
+      "min": 0.022033,
+      "max": 0.028678
+    }
+  },
+  {
+    "prompt_length": "long",
+    "state": "model_warm_fresh_prompt",
+    "first_generated_chunk_s": {
+      "n": 3,
+      "median": 1.535999817,
+      "min": 1.513899116,
+      "max": 1.543541009
+    },
+    "first_visible_content_s": {
+      "n": 3,
+      "median": 1.535999817,
+      "min": 1.513899116,
+      "max": 1.543541009
+    },
+    "first_thinking_chunk_s": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null
+    },
+    "client_request_wall_s": {
+      "n": 3,
+      "median": 1.55791065,
+      "min": 1.535394628,
+      "max": 1.565346694
+    },
+    "server_total_duration_s": {
+      "n": 3,
+      "median": 1.557622668,
+      "min": 1.535051722,
+      "max": 1.564804633
+    },
+    "server_load_duration_s": {
+      "n": 3,
+      "median": 0.000948196,
+      "min": 0.000932506,
+      "max": 0.001113578
+    },
+    "server_prompt_eval_count": {
+      "n": 3,
+      "median": 4976,
+      "min": 4976,
+      "max": 4976
+    },
+    "server_prompt_eval_cached_count": {
+      "n": 3,
+      "median": 0,
+      "min": 0,
+      "max": 0
+    },
+    "server_prompt_eval_duration_s": {
+      "n": 3,
+      "median": 1.52581,
+      "min": 1.503909,
+      "max": 1.532517
+    },
+    "server_eval_count": {
+      "n": 3,
+      "median": 2,
+      "min": 2,
+      "max": 2
+    },
+    "server_eval_duration_s": {
+      "n": 3,
+      "median": 0.021629,
+      "min": 0.021445,
+      "max": 0.022038
+    }
+  },
+  {
+    "prompt_length": "long",
+    "state": "model_warm_repeated_prompt",
+    "first_generated_chunk_s": {
+      "n": 3,
+      "median": 0.039169896,
+      "min": 0.039164696,
+      "max": 0.049591723
+    },
+    "first_visible_content_s": {
+      "n": 3,
+      "median": 0.039169896,
+      "min": 0.039164696,
+      "max": 0.049591723
+    },
+    "first_thinking_chunk_s": {
+      "n": 0,
+      "median": null,
+      "min": null,
+      "max": null
+    },
+    "client_request_wall_s": {
+      "n": 3,
+      "median": 0.045637556,
+      "min": 0.045350385,
+      "max": 0.055772483
+    },
+    "server_total_duration_s": {
+      "n": 3,
+      "median": 0.04535834,
+      "min": 0.045115603,
+      "max": 0.055365457
+    },
+    "server_load_duration_s": {
+      "n": 3,
+      "median": 0.001344442,
+      "min": 0.000944138,
+      "max": 0.001401279
+    },
+    "server_prompt_eval_count": {
+      "n": 3,
+      "median": 4976,
+      "min": 4976,
+      "max": 4976
+    },
+    "server_prompt_eval_cached_count": {
+      "n": 3,
+      "median": 4975,
+      "min": 4975,
+      "max": 4975
+    },
+    "server_prompt_eval_duration_s": {
+      "n": 3,
+      "median": 0.029709,
+      "min": 0.029386,
+      "max": 0.038731
+    },
+    "server_eval_count": {
+      "n": 3,
+      "median": 2,
+      "min": 2,
+      "max": 2
+    },
+    "server_eval_duration_s": {
+      "n": 3,
+      "median": 0.006193,
+      "min": 0.006051,
+      "max": 0.006366
+    }
+  }
+]

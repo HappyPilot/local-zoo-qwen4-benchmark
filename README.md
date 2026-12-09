@@ -2,7 +2,17 @@
 
 **17 full-suite configurations · 200 planned cases each · 3,400 finalized case records.**
 
-Measured December 5–7, 2026; final combined results published December 8, 2026.
+Measured December 5–7, 2026; original combined results published December 8, 2026.
+
+## December 9 correction: dataset v2.1 and measured timing
+
+**[Read the correction report](releases/20261209-reddit-corrections/README.md)** · [English PDF addendum](releases/20261209-reddit-corrections/Local_Zoo_Corrections_Addendum_EN.pdf) · [raw corrected-case answers](releases/20261209-reddit-corrections/raw/corrected-cases/)
+
+The wording audit confirmed four ambiguous repetition tasks and four inconsistent stage descriptions. Dataset v2.1 changes those eight prompts, preserves every answer key and leaves 192 cases unchanged. The original release and its full-suite figures below remain historical evidence.
+
+The corrected eight-case subset was rerun on **11 exact pinned configurations: 88 answers, 77 PASS, 11 FAIL and zero infrastructure ERROR**. Six profiles had previously retired local weights and are explicitly skipped. All five VarLoop depths now score 8/8 on this subset; the original four-case exclusion sensitivity is separately **175/178 for ×4/×5 and 174/178 for ×3**. Neither result is a new full-suite leaderboard. [All old/new subset scores and limitations](releases/20261209-reddit-corrections/README.md#2-actual-rerun-of-the-changed-eight-cases).
+
+Historical scored responses were non-streaming, so **their TTFT is unknown**. The addendum publishes actual recorded prompt tokens, prompt processing and full client request wall times for **10,897 historical requests**. A separate **18-measurement Gemma 4 streaming experiment** distinguishes model-unloaded, warm/fresh-prompt and warm/repeated-prompt states, with actual cache counts and client first-fragment timestamps. [Historical timing](releases/20261209-reddit-corrections/HISTORICAL_TIMING.md) · [Streaming results and raw evidence](releases/20261209-reddit-corrections/STREAMING_TTFT.md).
 
 The complete benchmark combines seven original reference profiles with ten challenger profiles: Inkling 2 Mini, Nemotron Bolt, five VarLoop depths and three Dory depths. The main test system has an RTX 5090 Laptop GPU and 64 GB RAM; Dory used a pinned **CPU compatibility build**. These are 17 runtime/model configurations, not 17 distinct models.
 
@@ -12,6 +22,8 @@ This repository contains the frozen synthetic corpus, deterministic grader, fina
 
 | Resource | Contents |
 |---|---|
+| **[December 9 correction and timing addendum](releases/20261209-reddit-corrections/README.md)** / [PDF](releases/20261209-reddit-corrections/Local_Zoo_Corrections_Addendum_EN.pdf) | Separate corrected dataset, actual eight-case reruns, explicit skips, historical request timings and streaming TTFT |
+| [Dataset v2.1](releases/20261209-reddit-corrections/cases-v2.1.json) / [exact changes](releases/20261209-reddit-corrections/changes.json) | Eight prompt-only corrections; unchanged keys and scorer |
 | **[Combined benchmark report — English PDF](releases/20261208-p0-p2/Combined_Local_Model_Benchmark_Report_EN.pdf)** | Final reference and challenger results, plus the separate November comparison |
 | [Detailed P0–P2 report — English PDF](releases/20261208-p0-p2/P0-P2_Detailed_Benchmark_Report_EN.pdf) | Challenger configurations, recovery work, Sigma experiments and limitations |
 | [Complete release and methodology notes](releases/20261208-p0-p2/README.md) | Frozen December 8 evidence package |
@@ -47,7 +59,7 @@ GPU, driver, kernel, memory and Python values come from the [December 6 publicat
 
 See the **[complete environment and per-model configuration](releases/20261208-p0-p2/ENVIRONMENT.md)** for all 17 weight formats, sampler/cache exceptions, exact source references and the Qwen4 tag/parameter-metadata discrepancy. [Selected configuration evidence](releases/20261208-p0-p2/config-evidence.json) and [exact model digests](releases/20261208-p0-p2/profiles.json) are provided alongside it. Unrecorded CUDA/toolchain and per-case placement settings are identified explicitly.
 
-## Main findings
+## Main findings — original December 8 release
 
 - **VarLoop ×4 and ×5 lead the shared text comparison:** both passed **178/182 (97.80%)**, and 181/185 across all text cases. ×4 decoded at a median **54.51 tok/s**, versus 43.29 for ×5, with zero ERROR-returning tool replies versus four. This is one measured run per configuration.
 - **Gemma 4 26B passed 171/182 shared text cases**, including 30/30 executive, 25/25 companion and 10/10 recovery cases. Its full multimodal score is 179/200.
@@ -58,7 +70,7 @@ See the **[complete environment and per-model configuration](releases/20261208-p
 
 The tables below are derived from the [final summary](releases/20261208-p0-p2/summary.json) and [category data](releases/20261208-p0-p2/categories.json).
 
-## Final results — all 17 configurations
+## Original December 8 results — all 17 configurations
 
 The ranking uses the **same 182 text case IDs for every configuration**. It excludes all 15 vision cases and three retrieval cases (`context-03`, `context-08`, `context-18`) where Bolt and Lightning required expanded-context recoveries. Full-suite counts retain those three cases and include vision only for multimodal profiles.
 

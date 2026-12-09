@@ -1,0 +1,322 @@
+profile,case_id,original_status,original_final,original_expected,corrected_status,corrected_final,corrected_expected,reason,corrected_run_source
+Qwen4 35B-A3B,reason-04,PASS,104,104,PASS,104,104,,raw/corrected-cases/profile-01.jsonl
+Qwen4 35B-A3B,reason-05,PASS,2361,2361,PASS,2361,2361,,raw/corrected-cases/profile-01.jsonl
+Qwen4 35B-A3B,reason-09,PASS,145,145,PASS,145,145,,raw/corrected-cases/profile-01.jsonl
+Qwen4 35B-A3B,reason-10,PASS,2049,2049,PASS,2049,2049,,raw/corrected-cases/profile-01.jsonl
+Qwen4 35B-A3B,reason-14,PASS,177,177,PASS,177,177,,raw/corrected-cases/profile-01.jsonl
+Qwen4 35B-A3B,reason-15,PASS,5951,5951,PASS,5951,5951,,raw/corrected-cases/profile-01.jsonl
+Qwen4 35B-A3B,reason-19,PASS,209,209,PASS,209,209,,raw/corrected-cases/profile-01.jsonl
+Qwen4 35B-A3B,reason-20,PASS,4986,4986,PASS,4986,4986,,raw/corrected-cases/profile-01.jsonl
+Gemma 4 26B,reason-04,FAIL,,104,PASS,104,104,,raw/corrected-cases/profile-02.jsonl
+Gemma 4 26B,reason-05,FAIL,457,2361,PASS,2361,2361,,raw/corrected-cases/profile-02.jsonl
+Gemma 4 26B,reason-09,FAIL,,145,PASS,145,145,,raw/corrected-cases/profile-02.jsonl
+Gemma 4 26B,reason-10,FAIL,,2049,FAIL,,2049,,raw/corrected-cases/profile-02.jsonl
+Gemma 4 26B,reason-14,PASS,177,177,FAIL,"To find the total elapsed time, we need to determine when each stage finishes.
+
+1.  **Identify the start and end times for Stages A and B:**
+    *   Stage A starts at $t = 0$ and takes 162 time units. It finishes at $t = 162$.
+    *   Stage B starts at $t = 0$ and takes 18 time units. It finishes at $t = 18$.
+
+2.  **Determine when Stage C can start:**
+    *   Stage C starts only after both A and B have finished.
+    *   The time when both A and B are finished is the maximum of their respective end times: $\max(162, 18) = 162$.
+    *   Therefore, Stage C starts at $t = 162$.
+
+3.  **Calculate the end time for Stage C:**
+    *   Stage C takes 15 time units.
+    *   Stage C finishes at $162 + 15 = 177$.
+
+The total elapsed time from time 0 until C finishes is 177.
+
+177",177,,raw/corrected-cases/profile-02.jsonl
+Gemma 4 26B,reason-15,FAIL,,5951,FAIL,,5951,,raw/corrected-cases/profile-02.jsonl
+Gemma 4 26B,reason-19,FAIL,,209,PASS,209,209,,raw/corrected-cases/profile-02.jsonl
+Gemma 4 26B,reason-20,FAIL,,4986,PASS,4986,4986,,raw/corrected-cases/profile-02.jsonl
+Qwen3.8 27B,reason-04,PASS,104,104,PASS,104,104,,raw/corrected-cases/profile-03.jsonl
+Qwen3.8 27B,reason-05,PASS,2361,2361,PASS,2361,2361,,raw/corrected-cases/profile-03.jsonl
+Qwen3.8 27B,reason-09,PASS,145,145,PASS,145,145,,raw/corrected-cases/profile-03.jsonl
+Qwen3.8 27B,reason-10,PASS,2049,2049,PASS,2049,2049,,raw/corrected-cases/profile-03.jsonl
+Qwen3.8 27B,reason-14,PASS,177,177,PASS,177,177,,raw/corrected-cases/profile-03.jsonl
+Qwen3.8 27B,reason-15,PASS,5951,5951,PASS,5951,5951,,raw/corrected-cases/profile-03.jsonl
+Qwen3.8 27B,reason-19,PASS,209,209,PASS,209,209,,raw/corrected-cases/profile-03.jsonl
+Qwen3.8 27B,reason-20,PASS,4986,4986,PASS,4986,4986,,raw/corrected-cases/profile-03.jsonl
+GPT-OSS 20B,reason-04,PASS,104,104,PASS,104,104,,raw/corrected-cases/profile-04.jsonl
+GPT-OSS 20B,reason-05,FAIL,457,2361,PASS,2361,2361,,raw/corrected-cases/profile-04.jsonl
+GPT-OSS 20B,reason-09,PASS,145,145,PASS,145,145,,raw/corrected-cases/profile-04.jsonl
+GPT-OSS 20B,reason-10,FAIL,498,2049,PASS,2049,2049,,raw/corrected-cases/profile-04.jsonl
+GPT-OSS 20B,reason-14,PASS,177,177,PASS,177,177,,raw/corrected-cases/profile-04.jsonl
+GPT-OSS 20B,reason-15,FAIL,976,5951,PASS,5951,5951,,raw/corrected-cases/profile-04.jsonl
+GPT-OSS 20B,reason-19,PASS,209,209,PASS,209,209,,raw/corrected-cases/profile-04.jsonl
+GPT-OSS 20B,reason-20,FAIL,982,4986,PASS,4986,4986,,raw/corrected-cases/profile-04.jsonl
+Qwen3-Coder 30B,reason-04,FAIL,"I need to find the total duration of three stages where the first two stages run concurrently, followed by the third stage.
+
+Given information:
+- Stage 1 duration: 92
+- Stage 2 duration: 18
+- Stage 3 duration: 12
+
+Since the first two stages run concurrently, I need to find the maximum duration between them:
+- Stage 1: 92 units
+- Stage 2: 18 units
+- Concurrent duration = max(92, 18) = 92 units
+
+Then stage 3 runs sequentially after the concurrent stages are complete:
+- Total duration = Concurrent time + Stage 3 duration
+- Total duration = 92 + 12 = 104 units
+
+104",104,SKIPPED,,104,Retired model-weight blobs are absent; no model download was performed.,
+Qwen3-Coder 30B,reason-05,FAIL,"I need to start at 99 and apply the operations in succession: multiply by 5, then subtract 19, then subtract 19 again.
+
+Starting number: 99
+
+Step 1: Multiply by 5
+99 × 5 = 495
+
+Step 2: Subtract 19
+495 - 19 = 476
+
+Step 3: Subtract 19 again
+476 - 19 = 457
+
+The final integer is 457.",2361,SKIPPED,,2361,Retired model-weight blobs are absent; no model download was performed.,
+Qwen3-Coder 30B,reason-09,FAIL,"I need to find the total duration when three stages run with the first two running concurrently, followed by the third stage.
+
+Given information:
+- Stage 1 duration: 127
+- Stage 2 duration: 18
+- Stage 3 duration: 18
+- First two stages run concurrently
+- Stage three runs after both stages 1 and 2 are complete
+
+When stages run concurrently, the total time is determined by the longest concurrent stage.
+
+For the first two stages running concurrently:
+- Stage 1 takes 127 time units
+- Stage 2 takes 18 time units
+- Since they run simultaneously, the concurrent period lasts 127 time units (the longer of the two)
+
+After both stages 1 and 2 complete, stage 3 begins:
+- Stage 3 duration: 18 time units
+
+Total duration = Concurrent time + Stage 3 time
+Total duration = 127 + 18 = 145
+
+145",145,SKIPPED,,145,Retired model-weight blobs are absent; no model download was performed.,
+Qwen3-Coder 30B,reason-10,FAIL,"I need to follow the operations step by step, starting with 134.
+
+Starting number: 134
+
+Step 1: Multiply by 4
+134 × 4 = 536
+
+Step 2: Subtract 19
+536 - 19 = 517
+
+Step 3: Subtract 19 again
+517 - 19 = 498
+
+The final integer is 498.",2049,SKIPPED,,2049,Retired model-weight blobs are absent; no model download was performed.,
+Qwen3-Coder 30B,reason-14,FAIL,"I need to find the total duration when three stages run with the first two running concurrently, followed by the third stage.
+
+Given:
+- Stage 1 duration: 162
+- Stage 2 duration: 18
+- Stage 3 duration: 15
+
+When the first two stages run concurrently, the concurrent time is determined by the longer of the two stages, which is 162.
+
+Then stage 3 runs sequentially after the concurrent stages are complete.
+
+Total duration = max(Stage 1, Stage 2) + Stage 3
+Total duration = max(162, 18) + 15
+Total duration = 162 + 15
+Total duration = 177
+
+177",177,SKIPPED,,177,Retired model-weight blobs are absent; no model download was performed.,
+Qwen3-Coder 30B,reason-15,FAIL,"I need to follow the operations step by step, starting with 169.
+
+Starting number: 169
+
+Step 1: Multiply by 6
+169 × 6 = 1014
+
+Step 2: Subtract 19
+1014 - 19 = 995
+
+Step 3: Subtract 19 again
+995 - 19 = 976
+
+The final integer is 976.",5951,SKIPPED,,5951,Retired model-weight blobs are absent; no model download was performed.,
+Qwen3-Coder 30B,reason-19,FAIL,"I need to find the total duration when three stages are executed with specific concurrency patterns.
+
+Given information:
+- Stage 1 duration: 197
+- Stage 2 duration: 18
+- Stage 3 duration: 12
+- First two stages run concurrently, followed by stage three
+
+When stages run concurrently, the total time is determined by the longest concurrent stage, plus any subsequent sequential stages.
+
+For the first two stages running concurrently:
+- The concurrent execution time = max(197, 18) = 197
+
+Then stage three runs sequentially after the concurrent stages:
+- Stage three duration = 12
+
+Total duration = Concurrent time + Sequential time
+Total duration = 197 + 12 = 209
+
+209",209,SKIPPED,,209,Retired model-weight blobs are absent; no model download was performed.,
+Qwen3-Coder 30B,reason-20,FAIL,"I need to follow the operations step by step, starting with 204.
+
+Starting number: 204
+
+Step 1: Multiply by 5
+204 × 5 = 1020
+
+Step 2: Subtract 19
+1020 - 19 = 1001
+
+Step 3: Subtract 19 again
+1001 - 19 = 982
+
+The final integer is 982.",4986,SKIPPED,,4986,Retired model-weight blobs are absent; no model download was performed.,
+Devstral Small 2 24B,reason-04,FAIL,92,104,FAIL,"**Tool Use: Calculate Stage Durations**
+- Stage A: 92 time units
+- Stage B: 18 time units
+- Stage C: 12 time units
+
+**Tool Use: Determine Start and End Times**
+- Stages A and B start at time 0.
+- Stage A ends at time 92.
+- Stage B ends at time 18.
+- Stage C starts after both A and B finish, so it starts at max(92, 18) = 92.
+- Stage C ends at 92 + 12 = 104.
+
+**Final Answer: 104**",104,,raw/corrected-cases/profile-06.jsonl
+Devstral Small 2 24B,reason-05,FAIL,"99 * 5 = 495
+495 - 19 = 476
+476 - 19 = 457
+
+457",2361,FAIL,451,2361,,raw/corrected-cases/profile-06.jsonl
+Devstral Small 2 24B,reason-09,FAIL,127,145,FAIL,153,145,,raw/corrected-cases/profile-06.jsonl
+Devstral Small 2 24B,reason-10,FAIL,"134 * 4 = 536
+536 - 19 = 517
+517 - 19 = 498
+
+498",2049,FAIL,"134 * 4 = 536
+536 - 19 = 517
+517 * 4 = 2068
+2068 - 19 = 2049
+
+2049",2049,,raw/corrected-cases/profile-06.jsonl
+Devstral Small 2 24B,reason-14,FAIL,162,177,FAIL,180,177,,raw/corrected-cases/profile-06.jsonl
+Devstral Small 2 24B,reason-15,FAIL,"169 * 6 = 1014
+1014 - 19 = 995
+995 - 19 = 976
+
+976",5951,FAIL,"169 * 6 = 1014
+1014 - 19 = 995
+995 * 6 = 5970
+5970 - 19 = 5951
+
+5951",5951,,raw/corrected-cases/profile-06.jsonl
+Devstral Small 2 24B,reason-19,FAIL,197,209,FAIL,197 + 18 + 12 = 227,209,,raw/corrected-cases/profile-06.jsonl
+Devstral Small 2 24B,reason-20,FAIL,"204 * 5 = 1020
+1020 - 19 = 1001
+1001 - 19 = 982
+
+982",4986,FAIL,"204 * 5 = 1020
+1020 - 19 = 1001
+1001 * 5 = 5005
+5005 - 19 = 4986
+
+4986",4986,,raw/corrected-cases/profile-06.jsonl
+Nemotron Lightning 30B,reason-04,PASS,104,104,SKIPPED,,104,Retired model-weight blobs are absent; no model download was performed.,
+Nemotron Lightning 30B,reason-05,FAIL,457,2361,SKIPPED,,2361,Retired model-weight blobs are absent; no model download was performed.,
+Nemotron Lightning 30B,reason-09,PASS,145,145,SKIPPED,,145,Retired model-weight blobs are absent; no model download was performed.,
+Nemotron Lightning 30B,reason-10,FAIL,498,2049,SKIPPED,,2049,Retired model-weight blobs are absent; no model download was performed.,
+Nemotron Lightning 30B,reason-14,PASS,177,177,SKIPPED,,177,Retired model-weight blobs are absent; no model download was performed.,
+Nemotron Lightning 30B,reason-15,FAIL,976,5951,SKIPPED,,5951,Retired model-weight blobs are absent; no model download was performed.,
+Nemotron Lightning 30B,reason-19,PASS,209,209,SKIPPED,,209,Retired model-weight blobs are absent; no model download was performed.,
+Nemotron Lightning 30B,reason-20,FAIL,982,4986,SKIPPED,,4986,Retired model-weight blobs are absent; no model download was performed.,
+Inkling 2 Mini,reason-04,PASS,104,104,PASS,104,104,,raw/corrected-cases/profile-08.jsonl
+Inkling 2 Mini,reason-05,FAIL,457,2361,PASS,2361,2361,,raw/corrected-cases/profile-08.jsonl
+Inkling 2 Mini,reason-09,PASS,145,145,PASS,145,145,,raw/corrected-cases/profile-08.jsonl
+Inkling 2 Mini,reason-10,FAIL,498,2049,PASS,2049,2049,,raw/corrected-cases/profile-08.jsonl
+Inkling 2 Mini,reason-14,PASS,177,177,PASS,177,177,,raw/corrected-cases/profile-08.jsonl
+Inkling 2 Mini,reason-15,FAIL,976,5951,PASS,5951,5951,,raw/corrected-cases/profile-08.jsonl
+Inkling 2 Mini,reason-19,PASS,209,209,PASS,209,209,,raw/corrected-cases/profile-08.jsonl
+Inkling 2 Mini,reason-20,FAIL,982,4986,PASS,4986,4986,,raw/corrected-cases/profile-08.jsonl
+Nemotron Bolt 74B,reason-04,PASS,104,104,SKIPPED,,104,Retired model-weight blobs are absent; no model download was performed.,
+Nemotron Bolt 74B,reason-05,FAIL,457,2361,SKIPPED,,2361,Retired model-weight blobs are absent; no model download was performed.,
+Nemotron Bolt 74B,reason-09,PASS,145,145,SKIPPED,,145,Retired model-weight blobs are absent; no model download was performed.,
+Nemotron Bolt 74B,reason-10,FAIL,498,2049,SKIPPED,,2049,Retired model-weight blobs are absent; no model download was performed.,
+Nemotron Bolt 74B,reason-14,PASS,177,177,SKIPPED,,177,Retired model-weight blobs are absent; no model download was performed.,
+Nemotron Bolt 74B,reason-15,FAIL,976,5951,SKIPPED,,5951,Retired model-weight blobs are absent; no model download was performed.,
+Nemotron Bolt 74B,reason-19,PASS,209,209,SKIPPED,,209,Retired model-weight blobs are absent; no model download was performed.,
+Nemotron Bolt 74B,reason-20,FAIL,982,4986,SKIPPED,,4986,Retired model-weight blobs are absent; no model download was performed.,
+Dory 4B x1,reason-04,FAIL,,104,SKIPPED,,104,Retired Dory GGUF is absent; no model download was performed.,
+Dory 4B x1,reason-05,FAIL,,2361,SKIPPED,,2361,Retired Dory GGUF is absent; no model download was performed.,
+Dory 4B x1,reason-09,FAIL,,145,SKIPPED,,145,Retired Dory GGUF is absent; no model download was performed.,
+Dory 4B x1,reason-10,FAIL,,2049,SKIPPED,,2049,Retired Dory GGUF is absent; no model download was performed.,
+Dory 4B x1,reason-14,PASS,177,177,SKIPPED,,177,Retired Dory GGUF is absent; no model download was performed.,
+Dory 4B x1,reason-15,FAIL,,5951,SKIPPED,,5951,Retired Dory GGUF is absent; no model download was performed.,
+Dory 4B x1,reason-19,FAIL,,209,SKIPPED,,209,Retired Dory GGUF is absent; no model download was performed.,
+Dory 4B x1,reason-20,FAIL,,4986,SKIPPED,,4986,Retired Dory GGUF is absent; no model download was performed.,
+Dory 4B x2,reason-04,FAIL,,104,SKIPPED,,104,Retired Dory GGUF is absent; no model download was performed.,
+Dory 4B x2,reason-05,PASS,2361,2361,SKIPPED,,2361,Retired Dory GGUF is absent; no model download was performed.,
+Dory 4B x2,reason-09,FAIL,,145,SKIPPED,,145,Retired Dory GGUF is absent; no model download was performed.,
+Dory 4B x2,reason-10,FAIL,,2049,SKIPPED,,2049,Retired Dory GGUF is absent; no model download was performed.,
+Dory 4B x2,reason-14,FAIL,,177,SKIPPED,,177,Retired Dory GGUF is absent; no model download was performed.,
+Dory 4B x2,reason-15,FAIL,,5951,SKIPPED,,5951,Retired Dory GGUF is absent; no model download was performed.,
+Dory 4B x2,reason-19,FAIL,,209,SKIPPED,,209,Retired Dory GGUF is absent; no model download was performed.,
+Dory 4B x2,reason-20,FAIL,,4986,SKIPPED,,4986,Retired Dory GGUF is absent; no model download was performed.,
+Dory 4B x4,reason-04,FAIL,,104,SKIPPED,,104,Retired Dory GGUF is absent; no model download was performed.,
+Dory 4B x4,reason-05,PASS,2361,2361,SKIPPED,,2361,Retired Dory GGUF is absent; no model download was performed.,
+Dory 4B x4,reason-09,PASS,145,145,SKIPPED,,145,Retired Dory GGUF is absent; no model download was performed.,
+Dory 4B x4,reason-10,PASS,2049,2049,SKIPPED,,2049,Retired Dory GGUF is absent; no model download was performed.,
+Dory 4B x4,reason-14,FAIL,,177,SKIPPED,,177,Retired Dory GGUF is absent; no model download was performed.,
+Dory 4B x4,reason-15,FAIL,,5951,SKIPPED,,5951,Retired Dory GGUF is absent; no model download was performed.,
+Dory 4B x4,reason-19,FAIL,,209,SKIPPED,,209,Retired Dory GGUF is absent; no model download was performed.,
+Dory 4B x4,reason-20,PASS,4986,4986,SKIPPED,,4986,Retired Dory GGUF is absent; no model download was performed.,
+VarLoop x1,reason-04,PASS,104,104,PASS,104,104,,raw/corrected-cases/profile-13.jsonl
+VarLoop x1,reason-05,FAIL,457,2361,PASS,2361,2361,,raw/corrected-cases/profile-13.jsonl
+VarLoop x1,reason-09,PASS,145,145,PASS,145,145,,raw/corrected-cases/profile-13.jsonl
+VarLoop x1,reason-10,FAIL,498,2049,PASS,2049,2049,,raw/corrected-cases/profile-13.jsonl
+VarLoop x1,reason-14,PASS,177,177,PASS,177,177,,raw/corrected-cases/profile-13.jsonl
+VarLoop x1,reason-15,FAIL,976,5951,PASS,5951,5951,,raw/corrected-cases/profile-13.jsonl
+VarLoop x1,reason-19,PASS,209,209,PASS,209,209,,raw/corrected-cases/profile-13.jsonl
+VarLoop x1,reason-20,FAIL,982,4986,PASS,4986,4986,,raw/corrected-cases/profile-13.jsonl
+VarLoop x2,reason-04,PASS,104,104,PASS,104,104,,raw/corrected-cases/profile-14.jsonl
+VarLoop x2,reason-05,FAIL,457,2361,PASS,2361,2361,,raw/corrected-cases/profile-14.jsonl
+VarLoop x2,reason-09,PASS,145,145,PASS,145,145,,raw/corrected-cases/profile-14.jsonl
+VarLoop x2,reason-10,FAIL,498,2049,PASS,2049,2049,,raw/corrected-cases/profile-14.jsonl
+VarLoop x2,reason-14,PASS,177,177,PASS,177,177,,raw/corrected-cases/profile-14.jsonl
+VarLoop x2,reason-15,FAIL,976,5951,PASS,5951,5951,,raw/corrected-cases/profile-14.jsonl
+VarLoop x2,reason-19,PASS,209,209,PASS,209,209,,raw/corrected-cases/profile-14.jsonl
+VarLoop x2,reason-20,FAIL,982,4986,PASS,4986,4986,,raw/corrected-cases/profile-14.jsonl
+VarLoop x3,reason-04,PASS,104,104,PASS,104,104,,raw/corrected-cases/profile-15.jsonl
+VarLoop x3,reason-05,FAIL,457,2361,PASS,2361,2361,,raw/corrected-cases/profile-15.jsonl
+VarLoop x3,reason-09,PASS,145,145,PASS,145,145,,raw/corrected-cases/profile-15.jsonl
+VarLoop x3,reason-10,PASS,2049,2049,PASS,2049,2049,,raw/corrected-cases/profile-15.jsonl
+VarLoop x3,reason-14,PASS,177,177,PASS,177,177,,raw/corrected-cases/profile-15.jsonl
+VarLoop x3,reason-15,FAIL,976,5951,PASS,5951,5951,,raw/corrected-cases/profile-15.jsonl
+VarLoop x3,reason-19,PASS,209,209,PASS,209,209,,raw/corrected-cases/profile-15.jsonl
+VarLoop x3,reason-20,FAIL,982,4986,PASS,4986,4986,,raw/corrected-cases/profile-15.jsonl
+VarLoop x4,reason-04,PASS,104,104,PASS,104,104,,raw/corrected-cases/profile-16.jsonl
+VarLoop x4,reason-05,PASS,2361,2361,PASS,2361,2361,,raw/corrected-cases/profile-16.jsonl
+VarLoop x4,reason-09,PASS,145,145,PASS,145,145,,raw/corrected-cases/profile-16.jsonl
+VarLoop x4,reason-10,PASS,2049,2049,PASS,2049,2049,,raw/corrected-cases/profile-16.jsonl
+VarLoop x4,reason-14,PASS,177,177,PASS,177,177,,raw/corrected-cases/profile-16.jsonl
+VarLoop x4,reason-15,PASS,5951,5951,PASS,5951,5951,,raw/corrected-cases/profile-16.jsonl
+VarLoop x4,reason-19,PASS,209,209,PASS,209,209,,raw/corrected-cases/profile-16.jsonl
+VarLoop x4,reason-20,FAIL,982,4986,PASS,4986,4986,,raw/corrected-cases/profile-16.jsonl
+VarLoop x5,reason-04,PASS,104,104,PASS,104,104,,raw/corrected-cases/profile-17.jsonl
+VarLoop x5,reason-05,PASS,2361,2361,PASS,2361,2361,,raw/corrected-cases/profile-17.jsonl
+VarLoop x5,reason-09,PASS,145,145,PASS,145,145,,raw/corrected-cases/profile-17.jsonl
+VarLoop x5,reason-10,PASS,2049,2049,PASS,2049,2049,,raw/corrected-cases/profile-17.jsonl
+VarLoop x5,reason-14,PASS,177,177,PASS,177,177,,raw/corrected-cases/profile-17.jsonl
+VarLoop x5,reason-15,PASS,5951,5951,PASS,5951,5951,,raw/corrected-cases/profile-17.jsonl
+VarLoop x5,reason-19,PASS,209,209,PASS,209,209,,raw/corrected-cases/profile-17.jsonl
+VarLoop x5,reason-20,FAIL,982,4986,PASS,4986,4986,,raw/corrected-cases/profile-17.jsonl

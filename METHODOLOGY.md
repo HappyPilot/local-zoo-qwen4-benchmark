@@ -1,5 +1,11 @@
 # Methodology
 
+## Release scope and December 9 correction
+
+The initial sections below describe the December 5–6 reference experiment. The [December 8 release](releases/20261208-p0-p2/README.md) completed all 17 configurations and defines the common-182 comparison. Its original fixture, answer keys, scorer, 3,400 final records and PDFs remain frozen.
+
+The separate [December 9 correction](releases/20261209-reddit-corrections/README.md) introduces dataset v2.1: eight prompt-only wording corrections, unchanged keys, a bounded rerun of the changed cases, a four-case sensitivity analysis of the old records, and explicit timing evidence. The new subset results must not be labeled a new 200-case leaderboard or silently combined with old scores.
+
 ## Experimental question
 
 Can Qwen4-35B-A3B Q4_K_M run on an NVIDIA RTX 5090 Laptop GPU with 24 GiB nominal VRAM, and where is it competitive with existing local models? The experiment evaluates the supplied runtime/model configurations, not the underlying model architectures in isolation.
@@ -36,7 +42,7 @@ Each case uses the same system prompt, deterministic fixture records, tool defin
 
 Every required-tool case receives all five synthetic tools: read_record, submit_code, run_check, record_result, and dispatch. The restricted Python AST evaluator interprets a bounded arithmetic expression over explicit test inputs; submitted code is not executed. Model-generated final answers and tool argument/result traces are retained. The logs retain only the character count of the separate thinking field, not its content.
 
-The harness stops the current model after two ERROR records; this explains incomplete Nemotron coverage. Vision eligibility follows the explicit model profile allowlist, not an independent test of unsupported modality claims.
+The initial harness stopped the current model after two ERROR records, leaving partial Nemotron coverage at that time. The December 8 release preserves the selected completed recovery attempts and has 200 terminal records for each of 17 configurations. The December 9 changed-case runner stops a configuration on its first infrastructure ERROR and records remaining IDs explicitly. Vision eligibility follows the explicit model profile allowlist, not an independent test of unsupported modality claims.
 
 ## Scoring
 
@@ -54,9 +60,12 @@ The `invalid_tool_calls` metric counts tool responses beginning with ERROR; it i
 
 - Median decode tok/s: per scored case, aggregate generated tokens divided by sum of Ollama-reported generation duration over its turns; median across scored cases with a valid rate.
 - Wall time: sum of case wall durations; includes waits, calls, loading and local overhead as observed, but not the separate TTFT probe or all pipeline idle periods.
-- TTFT: single streaming READY probe after each run; time to first nonempty thinking or answer chunk and first nonempty answer chunk. Not a distribution or a guaranteed cold-start measure.
+- **Scored-request TTFT: UNKNOWN for the historical benchmark.** Scored answers used non-streaming responses, so their first generated-token arrival was not observed. Prompt processing duration and total request wall time are different metrics and cannot recover TTFT.
+- Historical standalone READY probes, where present, were separate streaming checks. They do not measure the latency of the scored benchmark prompts, a repeated distribution, or a controlled cold start.
+- [Historical request timing extraction](releases/20261209-reddit-corrections/HISTORICAL_TIMING.md): actual recorded prompt counts, prompt durations and full client request wall times for 10,897 requests. Missing server total duration, cached-token counts and TTFT remain null. Dory input counts follow its compatibility adapter mapping, not an independently measured cache-miss count.
+- [Separate December 9 streaming experiment](releases/20261209-reddit-corrections/STREAMING_TTFT.md): one pinned Gemma 4 model, short/long prompts, three repetitions in each model/cache state, and client-observed first generated stream-fragment timestamps. Model-unloaded cold starts do not imply a cold OS/disk cache.
 - Telemetry: approximately one-second nvidia-smi and /proc/meminfo samples during each case. Peak GPU memory, temperature and power and minimum available RAM are system-wide sampled extrema, not model-only usage or energy.
-- Common text comparison: the same 185 non-vision cases for models that finished all of them. Nemotron is separately reported as partial.
+- Common text comparison: the initial completed-reference table used the same 185 non-vision cases. The final December 8 comparison uses 182 identical text IDs across all 17 configurations, excluding context-03, context-08 and context-18 because their Bolt/Lightning recoveries used expanded contexts. The December 9 four-case sensitivity calculation has denominator 178 and is derived from old records, not new inference.
 
 A shared token cap is not equal FLOPs or equal end-to-end time across different architectures and native thinking defaults. Several Gemma failures reached the generation cap. GPU contention, loading, quantization, native templates and sampler support may affect results. This experiment evaluates observed configurations, not causal architectural effects. No generalization or statistically independent superiority claim is made.
 

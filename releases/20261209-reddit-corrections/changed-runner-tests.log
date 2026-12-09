@@ -1,0 +1,17 @@
+Observed UTC: 2026-12-09T14:29:03.972119+00:00
+Command: python3 -m unittest discover -s tests -p test_changed_runner.py -v
+test_actual_frozen_grader_parity_and_exact_request_settings (test_changed_runner.ChangedRunnerTests.test_actual_frozen_grader_parity_and_exact_request_settings) ... ok
+test_existing_run_is_preserved (test_changed_runner.ChangedRunnerTests.test_existing_run_is_preserved) ... ok
+test_missing_cached_metric_is_unknown_instead_of_zero (test_changed_runner.ChangedRunnerTests.test_missing_cached_metric_is_unknown_instead_of_zero) ... ok
+test_payload_snapshot_survives_real_grader_tool_history_mutation (test_changed_runner.ChangedRunnerTests.test_payload_snapshot_survives_real_grader_tool_history_mutation) ... ok
+test_preflight_failure_is_infrastructure_not_model_failure (test_changed_runner.ChangedRunnerTests.test_preflight_failure_is_infrastructure_not_model_failure) ... ok
+test_request_exception_is_an_error_with_elapsed_capture_and_explicit_unattempted (test_changed_runner.ChangedRunnerTests.test_request_exception_is_an_error_with_elapsed_capture_and_explicit_unattempted) ... ok
+test_runtime_digest_and_missing_model_reject_without_chat_calls (test_changed_runner.ChangedRunnerTests.test_runtime_digest_and_missing_model_reject_without_chat_calls) ... ok
+test_wrong_fixture_grader_or_profiles_hash_reject_before_http (test_changed_runner.ChangedRunnerTests.test_wrong_fixture_grader_or_profiles_hash_reject_before_http) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.059s
+
+OK
+
+Exit code: 0

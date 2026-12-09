@@ -1,0 +1,134 @@
+{
+  "tool": "jev_gate",
+  "model": "jev-latest",
+  "provider": "typesafe",
+  "truncated": false,
+  "action": "escalate",
+  "reason_codes": [
+    "review_escalated",
+    "claims_contradicted",
+    "claims_unsupported",
+    "claim_confidence_low",
+    "claim_confidence_below_auto_accept"
+  ],
+  "review": {
+    "safe_to_apply": 0.33,
+    "scores": {
+      "correctness": {
+        "score": 1.51,
+        "confidence": 0.26
+      },
+      "spec_match": {
+        "score": 1.72,
+        "confidence": 0.58
+      },
+      "test_gap": {
+        "score": 0.51,
+        "confidence": 0.24
+      },
+      "blast_radius": {
+        "score": 0.78,
+        "confidence": 0.19
+      }
+    },
+    "weights": {
+      "correctness": 0.4,
+      "spec_match": 0.3,
+      "test_gap": 0.15,
+      "blast_radius": 0.15
+    },
+    "thresholds": {
+      "auto_accept": 0.8,
+      "review_at": 0.5,
+      "composite_floor": 0.7
+    },
+    "action": "escalate",
+    "composite": 0.7632500000000001
+  },
+  "verification": {
+    "action": "escalate",
+    "summary": {
+      "verified": 4,
+      "contradicted": 1,
+      "unsupported": 1,
+      "needs_review": 5,
+      "invalid_response": 0
+    },
+    "thresholds": {
+      "auto_accept": 0.8,
+      "review_at": 0.5
+    },
+    "results": [
+      {
+        "claim": "Dataset v2.1 changes exactly eight prompt strings, retains192othercases and all answer keys, and explicitly repeats the complete multiply/subtract pair in reason05/10/15/20.",
+        "verdict": "verified",
+        "confidence": 0.3,
+        "probabilities": {
+          "verified": 0.53,
+          "contradicted": 0.06,
+          "unsupported": 0.41
+        },
+        "action": "escalate"
+      },
+      {
+        "claim": "The completed corrected subset contains88 actual scored answers on11 pinned configurations:77PASS,11FAIL,zeroERROR; six missing-weight profiles account for48explicitSKIP slots. This is not a full200case rerun.",
+        "verdict": "verified",
+        "confidence": 0.35,
+        "probabilities": {
+          "verified": 0.57,
+          "contradicted": 0.35,
+          "unsupported": 0.08
+        },
+        "action": "escalate"
+      },
+      {
+        "claim": "The requested historical four-case exclusion is sensitivity only, givingVarLoop4and5 175/178andVarLoop3 174/178; these values are not new inference.",
+        "verdict": "unsupported",
+        "confidence": 0.61,
+        "probabilities": {
+          "verified": 0.01,
+          "contradicted": 0.25,
+          "unsupported": 0.74
+        },
+        "action": "review"
+      },
+      {
+        "claim": "Historical timing coverage is3400terminalcases,3220scoredcasesand10897modelrequests. Recordedpromptcounts,processingdurationandclientwalltimeare retained; historicalTTFT,server_total_durationandcached-token counts remainunknown/null.",
+        "verdict": "verified",
+        "confidence": 0.42,
+        "probabilities": {
+          "verified": 0.61,
+          "contradicted": 0.16,
+          "unsupported": 0.23
+        },
+        "action": "escalate"
+      },
+      {
+        "claim": "The separate streaming experiment contains18valid measurements ononepinnedGemma4 model,18shorttokensand4976longtokens,3repeatsperstate; client first-generated-fragment timing is distinct frompromptprocessingandfullrequestwalltime, andcoldmeansmodelunloadednotOScachecold.",
+        "verdict": "contradicted",
+        "confidence": 0.14,
+        "probabilities": {
+          "verified": 0.17,
+          "contradicted": 0.43,
+          "unsupported": 0.4
+        },
+        "action": "escalate"
+      },
+      {
+        "claim": "The original20trackedDecember8releasefiles plusroot originalfixture/scorer remainbyte-identical tobasecommit; nofull-suite/hybridv2.1 ranking was calculated.",
+        "verdict": "verified",
+        "confidence": 0.86,
+        "probabilities": {
+          "verified": 0.91,
+          "contradicted": 0.05,
+          "unsupported": 0.04
+        },
+        "action": "auto"
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 28126,
+    "output_tokens": 321
+  }
+}

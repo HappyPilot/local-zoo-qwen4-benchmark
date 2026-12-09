@@ -1,0 +1,467 @@
+{
+  "protocol_version": "localzoo-streaming-ttft-v1",
+  "planned_measurements": 18,
+  "recorded_measurements": 18,
+  "valid_measurements": 18,
+  "all_planned_trials_recorded_once": true,
+  "experiment_status": "COMPLETE",
+  "groups": [
+    {
+      "prompt_length": "short",
+      "state": "model_cold",
+      "recorded": 3,
+      "planned": 3,
+      "valid": 3,
+      "skipped": 0,
+      "errors_or_invalid": 0,
+      "first_generated_chunk_s": {
+        "n": 3,
+        "median": 4.649264874,
+        "min": 3.752729508,
+        "max": 19.564328148
+      },
+      "first_visible_content_s": {
+        "n": 3,
+        "median": 4.649264874,
+        "min": 3.752729508,
+        "max": 19.564328148
+      },
+      "first_thinking_chunk_s": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "client_request_wall_s": {
+        "n": 3,
+        "median": 4.675773867,
+        "min": 3.778299783,
+        "max": 19.592680993
+      },
+      "server_total_duration_s": {
+        "n": 3,
+        "median": 4.67525539,
+        "min": 3.777820731,
+        "max": 19.59242975
+      },
+      "server_load_duration_s": {
+        "n": 3,
+        "median": 4.497389767,
+        "min": 3.607579326,
+        "max": 19.299648354
+      },
+      "server_prompt_eval_count": {
+        "n": 3,
+        "median": 18,
+        "min": 18,
+        "max": 18
+      },
+      "server_prompt_eval_cached_count": {
+        "n": 3,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "server_prompt_eval_duration_s": {
+        "n": 3,
+        "median": 0.149634,
+        "min": 0.142981,
+        "max": 0.248055
+      },
+      "server_eval_count": {
+        "n": 3,
+        "median": 3,
+        "min": 3,
+        "max": 3
+      },
+      "server_eval_duration_s": {
+        "n": 3,
+        "median": 0.026607,
+        "min": 0.025668,
+        "max": 0.0377
+      }
+    },
+    {
+      "prompt_length": "short",
+      "state": "model_warm_fresh_prompt",
+      "recorded": 3,
+      "planned": 3,
+      "valid": 3,
+      "skipped": 0,
+      "errors_or_invalid": 0,
+      "first_generated_chunk_s": {
+        "n": 3,
+        "median": 0.152415935,
+        "min": 0.14501156,
+        "max": 0.23487266
+      },
+      "first_visible_content_s": {
+        "n": 3,
+        "median": 0.152415935,
+        "min": 0.14501156,
+        "max": 0.23487266
+      },
+      "first_thinking_chunk_s": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "client_request_wall_s": {
+        "n": 3,
+        "median": 0.179286208,
+        "min": 0.17049968,
+        "max": 0.271743546
+      },
+      "server_total_duration_s": {
+        "n": 3,
+        "median": 0.178787209,
+        "min": 0.170144112,
+        "max": 0.271361076
+      },
+      "server_load_duration_s": {
+        "n": 3,
+        "median": 0.001233483,
+        "min": 0.001000114,
+        "max": 0.002742374
+      },
+      "server_prompt_eval_count": {
+        "n": 3,
+        "median": 18,
+        "min": 18,
+        "max": 18
+      },
+      "server_prompt_eval_cached_count": {
+        "n": 3,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "server_prompt_eval_duration_s": {
+        "n": 3,
+        "median": 0.148938,
+        "min": 0.141228,
+        "max": 0.228432
+      },
+      "server_eval_count": {
+        "n": 3,
+        "median": 3,
+        "min": 3,
+        "max": 3
+      },
+      "server_eval_duration_s": {
+        "n": 3,
+        "median": 0.026525,
+        "min": 0.02572,
+        "max": 0.036618
+      }
+    },
+    {
+      "prompt_length": "short",
+      "state": "model_warm_repeated_prompt",
+      "recorded": 3,
+      "planned": 3,
+      "valid": 3,
+      "skipped": 0,
+      "errors_or_invalid": 0,
+      "first_generated_chunk_s": {
+        "n": 3,
+        "median": 0.02247174,
+        "min": 0.022363385,
+        "max": 0.024168435
+      },
+      "first_visible_content_s": {
+        "n": 3,
+        "median": 0.02247174,
+        "min": 0.022363385,
+        "max": 0.024168435
+      },
+      "first_thinking_chunk_s": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "client_request_wall_s": {
+        "n": 3,
+        "median": 0.039008703,
+        "min": 0.037608255,
+        "max": 0.041323272
+      },
+      "server_total_duration_s": {
+        "n": 3,
+        "median": 0.038570336,
+        "min": 0.037229091,
+        "max": 0.04114227
+      },
+      "server_load_duration_s": {
+        "n": 3,
+        "median": 0.000960038,
+        "min": 0.000875799,
+        "max": 0.001251887
+      },
+      "server_prompt_eval_count": {
+        "n": 3,
+        "median": 18,
+        "min": 18,
+        "max": 18
+      },
+      "server_prompt_eval_cached_count": {
+        "n": 3,
+        "median": 13,
+        "min": 13,
+        "max": 13
+      },
+      "server_prompt_eval_duration_s": {
+        "n": 3,
+        "median": 0.019098,
+        "min": 0.018792,
+        "max": 0.020751
+      },
+      "server_eval_count": {
+        "n": 3,
+        "median": 3,
+        "min": 3,
+        "max": 3
+      },
+      "server_eval_duration_s": {
+        "n": 3,
+        "median": 0.016172999,
+        "min": 0.015317,
+        "max": 0.017326
+      }
+    },
+    {
+      "prompt_length": "long",
+      "state": "model_cold",
+      "recorded": 3,
+      "planned": 3,
+      "valid": 3,
+      "skipped": 0,
+      "errors_or_invalid": 0,
+      "first_generated_chunk_s": {
+        "n": 3,
+        "median": 5.362249651,
+        "min": 5.189311638,
+        "max": 5.857812321
+      },
+      "first_visible_content_s": {
+        "n": 3,
+        "median": 5.362249651,
+        "min": 5.189311638,
+        "max": 5.857812321
+      },
+      "first_thinking_chunk_s": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "client_request_wall_s": {
+        "n": 3,
+        "median": 5.384477451,
+        "min": 5.21407311,
+        "max": 5.886359181
+      },
+      "server_total_duration_s": {
+        "n": 3,
+        "median": 5.383962561,
+        "min": 5.213622811,
+        "max": 5.885822711
+      },
+      "server_load_duration_s": {
+        "n": 3,
+        "median": 3.854493152,
+        "min": 3.650548897,
+        "max": 4.279778574
+      },
+      "server_prompt_eval_count": {
+        "n": 3,
+        "median": 4976,
+        "min": 4976,
+        "max": 4976
+      },
+      "server_prompt_eval_cached_count": {
+        "n": 3,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "server_prompt_eval_duration_s": {
+        "n": 3,
+        "median": 1.527658,
+        "min": 1.498591,
+        "max": 1.56994
+      },
+      "server_eval_count": {
+        "n": 3,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "server_eval_duration_s": {
+        "n": 3,
+        "median": 0.024746,
+        "min": 0.022033,
+        "max": 0.028678
+      }
+    },
+    {
+      "prompt_length": "long",
+      "state": "model_warm_fresh_prompt",
+      "recorded": 3,
+      "planned": 3,
+      "valid": 3,
+      "skipped": 0,
+      "errors_or_invalid": 0,
+      "first_generated_chunk_s": {
+        "n": 3,
+        "median": 1.535999817,
+        "min": 1.513899116,
+        "max": 1.543541009
+      },
+      "first_visible_content_s": {
+        "n": 3,
+        "median": 1.535999817,
+        "min": 1.513899116,
+        "max": 1.543541009
+      },
+      "first_thinking_chunk_s": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "client_request_wall_s": {
+        "n": 3,
+        "median": 1.55791065,
+        "min": 1.535394628,
+        "max": 1.565346694
+      },
+      "server_total_duration_s": {
+        "n": 3,
+        "median": 1.557622668,
+        "min": 1.535051722,
+        "max": 1.564804633
+      },
+      "server_load_duration_s": {
+        "n": 3,
+        "median": 0.000948196,
+        "min": 0.000932506,
+        "max": 0.001113578
+      },
+      "server_prompt_eval_count": {
+        "n": 3,
+        "median": 4976,
+        "min": 4976,
+        "max": 4976
+      },
+      "server_prompt_eval_cached_count": {
+        "n": 3,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "server_prompt_eval_duration_s": {
+        "n": 3,
+        "median": 1.52581,
+        "min": 1.503909,
+        "max": 1.532517
+      },
+      "server_eval_count": {
+        "n": 3,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "server_eval_duration_s": {
+        "n": 3,
+        "median": 0.021629,
+        "min": 0.021445,
+        "max": 0.022038
+      }
+    },
+    {
+      "prompt_length": "long",
+      "state": "model_warm_repeated_prompt",
+      "recorded": 3,
+      "planned": 3,
+      "valid": 3,
+      "skipped": 0,
+      "errors_or_invalid": 0,
+      "first_generated_chunk_s": {
+        "n": 3,
+        "median": 0.039169896,
+        "min": 0.039164696,
+        "max": 0.049591723
+      },
+      "first_visible_content_s": {
+        "n": 3,
+        "median": 0.039169896,
+        "min": 0.039164696,
+        "max": 0.049591723
+      },
+      "first_thinking_chunk_s": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "client_request_wall_s": {
+        "n": 3,
+        "median": 0.045637556,
+        "min": 0.045350385,
+        "max": 0.055772483
+      },
+      "server_total_duration_s": {
+        "n": 3,
+        "median": 0.04535834,
+        "min": 0.045115603,
+        "max": 0.055365457
+      },
+      "server_load_duration_s": {
+        "n": 3,
+        "median": 0.001344442,
+        "min": 0.000944138,
+        "max": 0.001401279
+      },
+      "server_prompt_eval_count": {
+        "n": 3,
+        "median": 4976,
+        "min": 4976,
+        "max": 4976
+      },
+      "server_prompt_eval_cached_count": {
+        "n": 3,
+        "median": 4975,
+        "min": 4975,
+        "max": 4975
+      },
+      "server_prompt_eval_duration_s": {
+        "n": 3,
+        "median": 0.029709,
+        "min": 0.029386,
+        "max": 0.038731
+      },
+      "server_eval_count": {
+        "n": 3,
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "server_eval_duration_s": {
+        "n": 3,
+        "median": 0.006193,
+        "min": 0.006051,
+        "max": 0.006366
+      }
+    }
+  ],
+  "limitations": [
+    "Client-observed first generated stream fragment; not an internal GPU token timestamp.",
+    "Model-cold does not mean OS page cache or disk-cold; OS cache was not flushed.",
+    "An isolated endpoint does not establish exclusive GPU use; see external reservation/telemetry evidence.",
+    "Missing cache token counts remain null; repeated prompt alone does not prove a cache hit.",
+    "A small repeated sample is descriptive, not a stable tail-latency estimate."
+  ]
+}

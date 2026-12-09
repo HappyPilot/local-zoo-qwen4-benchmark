@@ -1,0 +1,21 @@
+test_digest_drift_is_explicitly_skipped_before_inference (test_streaming_probe.ProtocolTests.test_digest_drift_is_explicitly_skipped_before_inference) ... ok
+test_full_protocol_records_preparations_and_same_payload_repetitions (test_streaming_probe.ProtocolTests.test_full_protocol_records_preparations_and_same_payload_repetitions) ... ok
+test_unexpected_model_blocks_without_unloading_or_measuring (test_streaming_probe.ProtocolTests.test_unexpected_model_blocks_without_unloading_or_measuring) ... ok
+test_missing_done_is_recorded_as_incomplete (test_streaming_probe.StreamTests.test_missing_done_is_recorded_as_incomplete) ... ok
+test_ndjson_is_observed_before_server_sends_done (test_streaming_probe.StreamTests.test_ndjson_is_observed_before_server_sends_done) ... ok
+test_no_output_does_not_invent_ttft_or_cache_count (test_streaming_probe.StreamTests.test_no_output_does_not_invent_ttft_or_cache_count) ... ok
+test_response_sanitization_removes_thinking_and_private_metadata (test_streaming_probe.StreamTests.test_response_sanitization_removes_thinking_and_private_metadata) ... ok
+test_thinking_then_visible_content_and_empty_metadata (test_streaming_probe.StreamTests.test_thinking_then_visible_content_and_empty_metadata) ... ok
+test_whitespace_is_output_and_first_time_is_not_overwritten (test_streaming_probe.StreamTests.test_whitespace_is_output_and_first_time_is_not_overwritten) ... ok
+test_existing_run_is_not_overwritten (test_streaming_probe.ValidationTests.test_existing_run_is_not_overwritten) ... ok
+test_payloads_are_reproducible_and_long_input_contains_256_records (test_streaming_probe.ValidationTests.test_payloads_are_reproducible_and_long_input_contains_256_records) ... ok
+test_plan_has_eighteen_unique_trials_and_alternates_prompt_order (test_streaming_probe.ValidationTests.test_plan_has_eighteen_unique_trials_and_alternates_prompt_order) ... ok
+test_requires_matching_context_digest_and_gpu_allocation (test_streaming_probe.ValidationTests.test_requires_matching_context_digest_and_gpu_allocation) ... ok
+test_summary_excludes_errors_and_preserves_unknown_cache_counts (test_streaming_probe.ValidationTests.test_summary_excludes_errors_and_preserves_unknown_cache_counts) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.538s
+
+OK
+
+EXIT 0
