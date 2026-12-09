@@ -1,0 +1,690 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-12-09T14:46:51.610060+00:00",
+  "source_commit": "d7c50257ae45adedbb44a9532a581909fcaa7c70",
+  "separate_release": "20261209-reddit-corrections",
+  "runtime_binary_sha256": "0b879e7ffffde8e814fd588c0699a3f0eca4bbc5d7dc86f8c80026c70e79997f",
+  "code_sha256": {
+    "prepare_models.py": "554a9f99d4ba3cf788f8d77085520785dd5b0bd7e5557052aeea7cedcde850d4",
+    "run_changed_cases.py": "d3b9a55924d591c3841bfac6d9c8d4af1333eac9fef94ab12019eec4e83973b2",
+    "streaming_probe.py": "c87813aec230f94e191eb1a342e99bf81bd9386a5c403d0bdd19afc8a3d97c92",
+    "admitted_experiment.py": "f18e831f7f60413571b34228eab5d0aa6579585b82d751f88a9cc1767bd21c40",
+    "eval_v2.py": "613155c8f7db323b892413535e5f74db718126703c9088b992c6f7b974289b59"
+  },
+  "runs": [
+    {
+      "run_id": "streaming-20261209",
+      "original_journal_sha256": "5f8b82c24e8386575b6461257d4fe48b16130f1ebff6871cd5c6d8e3860c3f4a",
+      "events": [
+        {
+          "utc": "2026-12-09T14:33:02.049900+00:00",
+          "event": "preflight",
+          "controller_pid": 1784328,
+          "gate_health": {
+            "active_gpu_requests": 0,
+            "coordination_version": 1,
+            "inkling_lease": false,
+            "maya_active": false,
+            "ok": true,
+            "training_active": false,
+            "training_preempt": false,
+            "waiting_gpu_requests": 0
+          },
+          "production_ps": {
+            "models": []
+          }
+        },
+        {
+          "utc": "2026-12-09T14:33:02.109319+00:00",
+          "event": "admitted",
+          "coordination_version": 1
+        },
+        {
+          "utc": "2026-12-09T14:33:02.139747+00:00",
+          "event": "environment",
+          "ollama_environment": {
+            "OLLAMA_FLASH_ATTENTION": "1",
+            "OLLAMA_GPU_OVERHEAD": "8589934592",
+            "OLLAMA_HOST": "127.0.0.1:11475",
+            "OLLAMA_KEEP_ALIVE": "15s",
+            "OLLAMA_KV_CACHE_TYPE": "q8_0",
+            "OLLAMA_LLM_LIBRARY": "cuda_v13",
+            "OLLAMA_MAX_LOADED_MODELS": "1",
+            "OLLAMA_MODELS": "/D/localzoo-model-tests/reddit-corrections-20261209/models",
+            "OLLAMA_NUM_PARALLEL": "1"
+          },
+          "gpu": "NVIDIA GeForce RTX 5090 Laptop GPU, 595.99.02, 24463 MiB, 3662 MiB, 0 %, 54, 15.78 W",
+          "cpu_platform": "Linux 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64",
+          "os_page_cache": "uncontrolled; not dropped",
+          "shared_gpu_background_services": "left running"
+        },
+        {
+          "utc": "2026-12-09T14:33:03.975701+00:00",
+          "event": "server_ready",
+          "server_pid": 1784462,
+          "version": {
+            "version": "0.40.21"
+          },
+          "base": "http://127.0.0.1:11475"
+        },
+        {
+          "utc": "2026-12-09T14:33:03.980967+00:00",
+          "event": "task_started",
+          "name": "streaming-gemma4"
+        },
+        {
+          "utc": "2026-12-09T14:34:26.061939+00:00",
+          "event": "task_finished",
+          "name": "streaming-gemma4",
+          "returncode": 0,
+          "isolated_ps": {
+            "models": [
+              {
+                "name": "gemma4:26b",
+                "model": "gemma4:26b",
+                "size": 17270738777,
+                "digest": "5571076f3d70050487b26b341705799e0ab29b808164f90d20d4cf84f699d251",
+                "details": {
+                  "parent_model": "",
+                  "format": "gguf",
+                  "family": "gemma4",
+                  "families": [
+                    "gemma4"
+                  ],
+                  "parameter_size": "25.8B",
+                  "quantization_level": "Q4_K_M"
+                },
+                "expires_at": "2026-12-09T06:39:25.827672483-08:00",
+                "size_vram": 17270738777,
+                "context_length": 8192,
+                "runner": "llamacpp"
+              }
+            ]
+          },
+          "gpu": "21723 MiB, 13 %, 60, 62.36 W"
+        },
+        {
+          "utc": "2026-12-09T14:34:26.067403+00:00",
+          "event": "tasks_finished",
+          "status": "COMMANDS_FINISHED",
+          "note": "Inspect each raw task artifact; exit code alone is not an experiment PASS"
+        },
+        {
+          "utc": "2026-12-09T14:34:26.089988+00:00",
+          "event": "cleanup_started",
+          "owned_pids": [
+            1784462,
+            1789787
+          ],
+          "owned_groups": [
+            1784462
+          ]
+        },
+        {
+          "utc": "2026-12-09T14:34:26.319420+00:00",
+          "event": "cleanup_finished",
+          "remaining_owned_pids": []
+        },
+        {
+          "utc": "2026-12-09T14:34:26.328854+00:00",
+          "event": "controller_exiting",
+          "returncode": 0,
+          "claimed": true,
+          "release": "Existing gate automatically reaps the process-bound lease after this PID exits"
+        }
+      ],
+      "publication_omissions": [
+        "task argv lists and local executable path omitted; model measurements and their payloads are published separately without this transformation"
+      ]
+    },
+    {
+      "run_id": "corrections-20261209",
+      "original_journal_sha256": "3327de827e8f69d729822a76c54b3991c7263d9e5af6450563142ad598131f11",
+      "events": [
+        {
+          "utc": "2026-12-09T14:35:06.277991+00:00",
+          "event": "preflight",
+          "controller_pid": 1792825,
+          "gate_health": {
+            "active_gpu_requests": 0,
+            "coordination_version": 1,
+            "inkling_lease": false,
+            "maya_active": false,
+            "ok": true,
+            "training_active": false,
+            "training_preempt": false,
+            "waiting_gpu_requests": 0
+          },
+          "production_ps": {
+            "models": []
+          }
+        },
+        {
+          "utc": "2026-12-09T14:35:06.283271+00:00",
+          "event": "experiment_aborted",
+          "kind": "OSError",
+          "detail": "[Errno 98] Address already in use",
+          "claimed": false
+        },
+        {
+          "utc": "2026-12-09T14:35:06.296559+00:00",
+          "event": "cleanup_started",
+          "owned_pids": [],
+          "owned_groups": []
+        },
+        {
+          "utc": "2026-12-09T14:35:06.317872+00:00",
+          "event": "cleanup_finished",
+          "remaining_owned_pids": []
+        },
+        {
+          "utc": "2026-12-09T14:35:06.324569+00:00",
+          "event": "controller_exiting",
+          "returncode": 1,
+          "claimed": false,
+          "release": "Existing gate automatically reaps the process-bound lease after this PID exits"
+        }
+      ],
+      "publication_omissions": [
+        "task argv lists and local executable path omitted; model measurements and their payloads are published separately without this transformation"
+      ]
+    },
+    {
+      "run_id": "corrections-20261209-r2",
+      "original_journal_sha256": "c3ffffcbd0fa4667a2f789ef12e5cc9a151b97a370b14bfd5b697da26b9fc61d",
+      "events": [
+        {
+          "utc": "2026-12-09T14:35:42.413304+00:00",
+          "event": "preflight",
+          "controller_pid": 1794894,
+          "gate_health": {
+            "active_gpu_requests": 0,
+            "coordination_version": 1,
+            "inkling_lease": false,
+            "maya_active": false,
+            "ok": true,
+            "training_active": false,
+            "training_preempt": false,
+            "waiting_gpu_requests": 0
+          },
+          "production_ps": {
+            "models": []
+          }
+        },
+        {
+          "utc": "2026-12-09T14:35:42.481243+00:00",
+          "event": "admitted",
+          "coordination_version": 1
+        },
+        {
+          "utc": "2026-12-09T14:35:42.512565+00:00",
+          "event": "environment",
+          "ollama_environment": {
+            "OLLAMA_FLASH_ATTENTION": "1",
+            "OLLAMA_GPU_OVERHEAD": "8589934592",
+            "OLLAMA_HOST": "127.0.0.1:11475",
+            "OLLAMA_KEEP_ALIVE": "15s",
+            "OLLAMA_KV_CACHE_TYPE": "q8_0",
+            "OLLAMA_LLM_LIBRARY": "cuda_v13",
+            "OLLAMA_MAX_LOADED_MODELS": "1",
+            "OLLAMA_MODELS": "/D/localzoo-model-tests/reddit-corrections-20261209/models",
+            "OLLAMA_NUM_PARALLEL": "1"
+          },
+          "gpu": "NVIDIA GeForce RTX 5090 Laptop GPU, 595.99.02, 24463 MiB, 3662 MiB, 0 %, 51, 16.02 W",
+          "cpu_platform": "Linux 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64",
+          "os_page_cache": "uncontrolled; not dropped",
+          "shared_gpu_background_services": "left running"
+        },
+        {
+          "utc": "2026-12-09T14:35:43.736654+00:00",
+          "event": "server_ready",
+          "server_pid": 1794990,
+          "version": {
+            "version": "0.40.21"
+          },
+          "base": "http://127.0.0.1:11475"
+        },
+        {
+          "utc": "2026-12-09T14:35:43.745801+00:00",
+          "event": "task_started",
+          "name": "profile-01"
+        },
+        {
+          "utc": "2026-12-09T14:36:15.144430+00:00",
+          "event": "task_finished",
+          "name": "profile-01",
+          "returncode": 0,
+          "isolated_ps": {
+            "models": [
+              {
+                "name": "qwen4:35b-a3b-q4_K_M",
+                "model": "qwen4:35b-a3b-q4_K_M",
+                "size": 33153813051,
+                "digest": "5675c05de1b7803300002198bf7410fd1a31bc97d79a3b742dccb2f70bea4bec",
+                "details": {
+                  "parent_model": "",
+                  "format": "gguf",
+                  "family": "qwen4exp",
+                  "families": [
+                    "qwen4exp"
+                  ],
+                  "parameter_size": "56.4B",
+                  "quantization_level": "Q4_K_M"
+                },
+                "expires_at": "2026-12-09T06:36:30.087478513-08:00",
+                "size_vram": 19023024618,
+                "context_length": 8192,
+                "runner": "llamacpp"
+              }
+            ]
+          },
+          "gpu": "23505 MiB, 55 %, 62, 82.56 W"
+        },
+        {
+          "utc": "2026-12-09T14:36:15.150027+00:00",
+          "event": "task_started",
+          "name": "profile-02"
+        },
+        {
+          "utc": "2026-12-09T14:37:36.999861+00:00",
+          "event": "task_finished",
+          "name": "profile-02",
+          "returncode": 0,
+          "isolated_ps": {
+            "models": [
+              {
+                "name": "gemma4:26b",
+                "model": "gemma4:26b",
+                "size": 17270738777,
+                "digest": "5571076f3d70050487b26b341705799e0ab29b808164f90d20d4cf84f699d251",
+                "details": {
+                  "parent_model": "",
+                  "format": "gguf",
+                  "family": "gemma4",
+                  "families": [
+                    "gemma4"
+                  ],
+                  "parameter_size": "25.8B",
+                  "quantization_level": "Q4_K_M"
+                },
+                "expires_at": "2026-12-09T06:37:51.709945808-08:00",
+                "size_vram": 17270738777,
+                "context_length": 8192,
+                "runner": "llamacpp"
+              }
+            ]
+          },
+          "gpu": "21721 MiB, 97 %, 65, 26.17 W"
+        },
+        {
+          "utc": "2026-12-09T14:37:37.015382+00:00",
+          "event": "task_started",
+          "name": "profile-03"
+        },
+        {
+          "utc": "2026-12-09T14:38:07.164120+00:00",
+          "event": "task_finished",
+          "name": "profile-03",
+          "returncode": 0,
+          "isolated_ps": {
+            "models": [
+              {
+                "name": "qwen3.8:27b",
+                "model": "qwen3.8:27b",
+                "size": 16725227599,
+                "digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+                "details": {
+                  "parent_model": "",
+                  "format": "gguf",
+                  "family": "qwen35",
+                  "families": [
+                    "qwen35"
+                  ],
+                  "parameter_size": "27.3B",
+                  "quantization_level": "Q4_K_M"
+                },
+                "expires_at": "2026-12-09T06:38:21.886169468-08:00",
+                "size_vram": 16725227599,
+                "context_length": 8192,
+                "runner": "llamacpp"
+              }
+            ]
+          },
+          "gpu": "21239 MiB, 0 %, 64, 25.77 W"
+        },
+        {
+          "utc": "2026-12-09T14:38:07.169460+00:00",
+          "event": "task_started",
+          "name": "profile-04"
+        },
+        {
+          "utc": "2026-12-09T14:38:29.029428+00:00",
+          "event": "task_finished",
+          "name": "profile-04",
+          "returncode": 0,
+          "isolated_ps": {
+            "models": [
+              {
+                "name": "gpt-oss:20b",
+                "model": "gpt-oss:20b",
+                "size": 12846670805,
+                "digest": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe",
+                "details": {
+                  "parent_model": "",
+                  "format": "gguf",
+                  "family": "gpt-oss",
+                  "families": [
+                    "gpt-oss"
+                  ],
+                  "parameter_size": "20.9B",
+                  "quantization_level": "MXFP4"
+                },
+                "expires_at": "2026-12-09T06:38:43.740603521-08:00",
+                "size_vram": 12846670805,
+                "context_length": 8192,
+                "runner": "llamacpp"
+              }
+            ]
+          },
+          "gpu": "16357 MiB, 98 %, 64, 25.49 W"
+        },
+        {
+          "utc": "2026-12-09T14:38:29.034826+00:00",
+          "event": "task_started",
+          "name": "profile-06"
+        },
+        {
+          "utc": "2026-12-09T14:38:56.922694+00:00",
+          "event": "task_finished",
+          "name": "profile-06",
+          "returncode": 0,
+          "isolated_ps": {
+            "models": [
+              {
+                "name": "devstral-small-2:24b",
+                "model": "devstral-small-2:24b",
+                "size": 14981582028,
+                "digest": "24277f07f62db8f9cb68e9dfc679ea1818a7fbac47a50eff0a701d3f645b63c8",
+                "details": {
+                  "parent_model": "",
+                  "format": "gguf",
+                  "family": "mistral3",
+                  "families": [
+                    "mistral3"
+                  ],
+                  "parameter_size": "24.0B",
+                  "quantization_level": "Q4_K_M"
+                },
+                "expires_at": "2026-12-09T06:39:11.674936747-08:00",
+                "size_vram": 14981582028,
+                "context_length": 8192,
+                "runner": "llamacpp"
+              }
+            ]
+          },
+          "gpu": "19069 MiB, 98 %, 64, 25.27 W"
+        },
+        {
+          "utc": "2026-12-09T14:38:56.932191+00:00",
+          "event": "task_started",
+          "name": "profile-08"
+        },
+        {
+          "utc": "2026-12-09T14:39:31.071762+00:00",
+          "event": "task_finished",
+          "name": "profile-08",
+          "returncode": 0,
+          "isolated_ps": {
+            "models": [
+              {
+                "name": "inkling-2-mini:26b-a5b",
+                "model": "inkling-2-mini:26b-a5b",
+                "size": 1133091224,
+                "digest": "7a228e6f7e559f9de447e4b5b7d0127b64b5747e18034d64e46e5908027cb8ba",
+                "details": {
+                  "parent_model": "",
+                  "format": "gguf",
+                  "family": "inkling2_loop",
+                  "families": [
+                    "inkling2_loop"
+                  ],
+                  "parameter_size": "26.1B",
+                  "quantization_level": "IQ4_NL"
+                },
+                "expires_at": "2026-12-09T06:39:45.831759236-08:00",
+                "size_vram": 1133091224,
+                "context_length": 8192,
+                "runner": "llamacpp"
+              }
+            ]
+          },
+          "gpu": "23173 MiB, 95 %, 64, 24.98 W"
+        },
+        {
+          "utc": "2026-12-09T14:39:31.077141+00:00",
+          "event": "task_started",
+          "name": "profile-13"
+        },
+        {
+          "utc": "2026-12-09T14:39:53.438269+00:00",
+          "event": "task_finished",
+          "name": "profile-13",
+          "returncode": 0,
+          "isolated_ps": {
+            "models": [
+              {
+                "name": "localzoo-eval-varloop-loop-1-text:latest",
+                "model": "localzoo-eval-varloop-loop-1-text:latest",
+                "size": 17375806094,
+                "digest": "404e58142d6372ca4337f1984e06f05327df6319ac15fdf4c90021c175472751",
+                "details": {
+                  "parent_model": "",
+                  "format": "gguf",
+                  "family": "inkling2_loop",
+                  "families": [
+                    "inkling2_loop"
+                  ],
+                  "parameter_size": "26.1B",
+                  "quantization_level": "IQ4_NL"
+                },
+                "expires_at": "2026-12-09T06:40:08.262699154-08:00",
+                "size_vram": 17375806094,
+                "context_length": 8192,
+                "runner": "llamacpp"
+              }
+            ]
+          },
+          "gpu": "20645 MiB, 94 %, 64, 76.24 W"
+        },
+        {
+          "utc": "2026-12-09T14:39:53.447953+00:00",
+          "event": "task_started",
+          "name": "profile-14"
+        },
+        {
+          "utc": "2026-12-09T14:40:20.329726+00:00",
+          "event": "task_finished",
+          "name": "profile-14",
+          "returncode": 0,
+          "isolated_ps": {
+            "models": [
+              {
+                "name": "localzoo-eval-varloop-loop-2-text:latest",
+                "model": "localzoo-eval-varloop-loop-2-text:latest",
+                "size": 17434589264,
+                "digest": "01949a6c174b31a6113ecad1ce137f30122a1fdb6aaa8587d6248cb3b77a5d7c",
+                "details": {
+                  "parent_model": "",
+                  "format": "gguf",
+                  "family": "inkling2_loop",
+                  "families": [
+                    "inkling2_loop"
+                  ],
+                  "parameter_size": "26.1B",
+                  "quantization_level": "IQ4_NL"
+                },
+                "expires_at": "2026-12-09T06:40:35.194092219-08:00",
+                "size_vram": 17434589264,
+                "context_length": 8192,
+                "runner": "llamacpp"
+              }
+            ]
+          },
+          "gpu": "20741 MiB, 98 %, 65, 25.69 W"
+        },
+        {
+          "utc": "2026-12-09T14:40:20.338625+00:00",
+          "event": "task_started",
+          "name": "profile-15"
+        },
+        {
+          "utc": "2026-12-09T14:40:51.736088+00:00",
+          "event": "task_finished",
+          "name": "profile-15",
+          "returncode": 0,
+          "isolated_ps": {
+            "models": [
+              {
+                "name": "localzoo-eval-varloop-loop-3-text:latest",
+                "model": "localzoo-eval-varloop-loop-3-text:latest",
+                "size": 17479237631,
+                "digest": "c704c4c463176b8a7f3cb0b6ee1765c3728849024785a8297df4efd50fac2509",
+                "details": {
+                  "parent_model": "",
+                  "format": "gguf",
+                  "family": "inkling2_loop",
+                  "families": [
+                    "inkling2_loop"
+                  ],
+                  "parameter_size": "26.1B",
+                  "quantization_level": "IQ4_NL"
+                },
+                "expires_at": "2026-12-09T06:41:06.685330379-08:00",
+                "size_vram": 17479237631,
+                "context_length": 8192,
+                "runner": "llamacpp"
+              }
+            ]
+          },
+          "gpu": "20817 MiB, 98 %, 67, 76.92 W"
+        },
+        {
+          "utc": "2026-12-09T14:40:51.741999+00:00",
+          "event": "task_started",
+          "name": "profile-16"
+        },
+        {
+          "utc": "2026-12-09T14:41:30.663149+00:00",
+          "event": "task_finished",
+          "name": "profile-16",
+          "returncode": 0,
+          "isolated_ps": {
+            "models": [
+              {
+                "name": "localzoo-eval-varloop-loop-4-text:latest",
+                "model": "localzoo-eval-varloop-loop-4-text:latest",
+                "size": 17514448812,
+                "digest": "b17a7a5d18043e43dc877e213d8edca7f5f887f842e62eb33f92885be34afbdb",
+                "details": {
+                  "parent_model": "",
+                  "format": "gguf",
+                  "family": "inkling2_loop",
+                  "families": [
+                    "inkling2_loop"
+                  ],
+                  "parameter_size": "26.1B",
+                  "quantization_level": "IQ4_NL"
+                },
+                "expires_at": "2026-12-09T06:41:45.548726007-08:00",
+                "size_vram": 17514448812,
+                "context_length": 8192,
+                "runner": "llamacpp"
+              }
+            ]
+          },
+          "gpu": "20891 MiB, 98 %, 67, 69.10 W"
+        },
+        {
+          "utc": "2026-12-09T14:41:30.669037+00:00",
+          "event": "task_started",
+          "name": "profile-17"
+        },
+        {
+          "utc": "2026-12-09T14:42:10.109385+00:00",
+          "event": "task_finished",
+          "name": "profile-17",
+          "returncode": 0,
+          "isolated_ps": {
+            "models": [
+              {
+                "name": "localzoo-eval-varloop-loop-5-text:latest",
+                "model": "localzoo-eval-varloop-loop-5-text:latest",
+                "size": 17549639023,
+                "digest": "5c5ce08ac94c421cf8d7c6c07d2bbb058545377df02f185b1914735b6b100d64",
+                "details": {
+                  "parent_model": "",
+                  "format": "gguf",
+                  "family": "inkling2_loop",
+                  "families": [
+                    "inkling2_loop"
+                  ],
+                  "parameter_size": "26.1B",
+                  "quantization_level": "IQ4_NL"
+                },
+                "expires_at": "2026-12-09T06:42:24.814038518-08:00",
+                "size_vram": 17549639023,
+                "context_length": 8192,
+                "runner": "llamacpp"
+              }
+            ]
+          },
+          "gpu": "20961 MiB, 99 %, 66, 26.13 W"
+        },
+        {
+          "utc": "2026-12-09T14:42:10.115354+00:00",
+          "event": "tasks_finished",
+          "status": "COMMANDS_FINISHED",
+          "note": "Inspect each raw task artifact; exit code alone is not an experiment PASS"
+        },
+        {
+          "utc": "2026-12-09T14:42:10.137808+00:00",
+          "event": "cleanup_started",
+          "owned_pids": [
+            1794990,
+            1843472
+          ],
+          "owned_groups": [
+            1794990
+          ]
+        },
+        {
+          "utc": "2026-12-09T14:42:10.364598+00:00",
+          "event": "cleanup_finished",
+          "remaining_owned_pids": []
+        },
+        {
+          "utc": "2026-12-09T14:42:10.369840+00:00",
+          "event": "controller_exiting",
+          "returncode": 0,
+          "claimed": true,
+          "release": "Existing gate automatically reaps the process-bound lease after this PID exits"
+        }
+      ],
+      "publication_omissions": [
+        "task argv lists and local executable path omitted; model measurements and their payloads are published separately without this transformation"
+      ]
+    }
+  ],
+  "limitations": [
+    "No new full-suite v2.1 rerun; only eight changed cases on 11 available configurations.",
+    "Original per-case hardware placement and cache were not fully recorded; matching model/runtime pins do not establish identical physical execution.",
+    "OS page cache was uncontrolled; no global cache flush.",
+    "Shared background GPU services remained running."
+  ],
+  "operational_abort": {
+    "run_id": "corrections-20261209",
+    "reason": "Port-bind preflight returned EADDRINUSE before admission; no inference or partial answer was produced.",
+    "resolution": "Confirmed no active listener, then started a separate retained attempt corrections-20261209-r2. Exact cause of transient bind conflict was not established."
+  },
+  "availability_file_sha256": "b0b6ba6d5922f188bf395e2e204268e5384d2c8f1ef6bcc358ec14bb7e857622"
+}

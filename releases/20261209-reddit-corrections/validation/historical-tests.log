@@ -1,0 +1,18 @@
+COMMAND: python3 -B -m unittest -v test_extract_historical_timings.py
+EXTRACTOR_SHA256: 69490a1ba15f6bedbdfb10a543e62d8d6bedbce13b920857fecfd0c348553b3a
+TEST_FILE_SHA256: 9ef26f2ef7c5a11cda493bf8d87350abbae85ae0fbe03389e7c3926222ad66e1
+EXIT_CODE: 0
+
+test_aggregate_or_tool_trace_mismatch_fails (test_extract_historical_timings.ExtractionTests.test_aggregate_or_tool_trace_mismatch_fails) ... ok
+test_explicit_optional_metrics_and_zero_are_retained (test_extract_historical_timings.ExtractionTests.test_explicit_optional_metrics_and_zero_are_retained) ... ok
+test_missing_metrics_remain_null_despite_rounded_throughput (test_extract_historical_timings.ExtractionTests.test_missing_metrics_remain_null_despite_rounded_throughput) ... ok
+test_not_applicable_has_no_fake_request_or_zero_timing (test_extract_historical_timings.ExtractionTests.test_not_applicable_has_no_fake_request_or_zero_timing) ... ok
+test_recovery_source_and_exact_model_are_authoritative (test_extract_historical_timings.ExtractionTests.test_recovery_source_and_exact_model_are_authoritative) ... ok
+test_requests_are_not_cases_or_tools_and_no_inferred_latency (test_extract_historical_timings.ExtractionTests.test_requests_are_not_cases_or_tools_and_no_inferred_latency) ... ok
+test_source_hash_mismatch_and_escape_fail (test_extract_historical_timings.ExtractionTests.test_source_hash_mismatch_and_escape_fail) ... ok
+test_wrong_final_or_duplicate_source_match_fails_closed (test_extract_historical_timings.ExtractionTests.test_wrong_final_or_duplicate_source_match_fails_closed) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.005s
+
+OK

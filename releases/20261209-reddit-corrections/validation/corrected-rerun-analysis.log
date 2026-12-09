@@ -1,0 +1,4 @@
+2026-12-09T14:42:40.765143+00:00
+{"status": "PASS", "validated_profiles": 17, "accounted_slots": 136, "outcome_counts": {"PASS": 77, "FAIL": 11, "ERROR": 0, "SKIPPED": 48, "NOT_RUN": 0}, "profile_run_status_counts": {"COMPLETED": 11, "SKIPPED": 6}, "full_suite_score_computed": false}
+
+EXIT 0

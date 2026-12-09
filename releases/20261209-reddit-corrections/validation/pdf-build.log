@@ -1,0 +1,79 @@
+2026-12-09T14:50:47.769700+00:00
+COMMAND: python3 /D/localzoo-model-tests/reddit-corrections-20261209/make_addendum.py --validate-only --require-no-not-run
+{
+  "status": "PASS",
+  "profiles": 17,
+  "corrected_planned_slots": 136,
+  "corrected_outcomes": {
+    "PASS": 77,
+    "FAIL": 11,
+    "ERROR": 0,
+    "SKIPPED": 48,
+    "NOT_RUN": 0
+  },
+  "historical_requests": 10897,
+  "streaming_valid_measurements": 18,
+  "input_sha256": {
+    "changes.json": "a5467cec49d949ad0cbfb21fb16afae61f4fd45e93c9624141609e132ea80229",
+    "sensitivity.json": "157c372886ec101defe3fe8772f681ec794df8a495ac7f42dd5a12b931a3b08c",
+    "corrected_rerun_summary.json": "9c11776e978e9bd2f6382154ce809231f92f1b32dccc431c8e805b9cacd01a4a",
+    "failure_diagnostics.json": "f57b5a06603571616e41f8e1a8d54cbdd9878e0bcd53ba8a21b889fe361d92f3",
+    "historical_timing_summary.json": "3f1820c6f3bfe411feff3017db05e1649fa441c351dc773b53e4ef2c09890707",
+    "historical_timing_provenance.json": "bc74af7e565f240b6fa45b9a309ac6f54b7c01479dcc68c3f961cb448a752d35",
+    "raw/streaming-20261209/summary.json": "efc9f2736c3836eac1aed67d6ffa4ad740221dff0b0cd04449dcfa20e9435d17",
+    "raw/streaming-20261209/metadata.json": "baded37fa1ec6e07955a0044d93dde1b56f3edbf9fc1ecdba026c6bb9e304568"
+  },
+  "source_sha256": {
+    "original_fixture": "b3c68aadce5fae3ad4e76aa746b64db1ce24b6349f224bdadc0ecb7ff7562bef",
+    "corrected_fixture": "da8e97165e62b02539b2dd7cb070189761dd9878e36db4966a8f016730698b60",
+    "corrected_subset": "c134a5190234a90e27ed33921a3b030f8675bedc84e2a3f1b10126184418b1c9",
+    "original_records": "f3cfc630e88c8008e1b4b87066fc0e1a8addbd9c5e666a1ec0b168f1a1b7e0c7",
+    "frozen_grader": "613155c8f7db323b892413535e5f74db718126703c9088b992c6f7b974289b59",
+    "profiles": "8bd72c9ca057604f230d6d05f5cb001f5600f15b056457e4cd15156e51fb7936"
+  }
+}
+
+EXIT 0
+
+COMMAND: python3 /D/localzoo-model-tests/reddit-corrections-20261209/make_addendum.py --self-test
+PASS: real-input baseline plus 6 rejection checks; no PDF or inference produced
+
+EXIT 0
+
+COMMAND: python3 /D/localzoo-model-tests/reddit-corrections-20261209/make_addendum.py --require-no-not-run
+{
+  "status": "PASS",
+  "pages": 6,
+  "output": "/D/localzoo-model-tests/reddit-corrections-20261209/Local_Zoo_Corrections_Addendum_EN.pdf",
+  "input_sha256": {
+    "changes.json": "a5467cec49d949ad0cbfb21fb16afae61f4fd45e93c9624141609e132ea80229",
+    "sensitivity.json": "157c372886ec101defe3fe8772f681ec794df8a495ac7f42dd5a12b931a3b08c",
+    "corrected_rerun_summary.json": "9c11776e978e9bd2f6382154ce809231f92f1b32dccc431c8e805b9cacd01a4a",
+    "failure_diagnostics.json": "f57b5a06603571616e41f8e1a8d54cbdd9878e0bcd53ba8a21b889fe361d92f3",
+    "historical_timing_summary.json": "3f1820c6f3bfe411feff3017db05e1649fa441c351dc773b53e4ef2c09890707",
+    "historical_timing_provenance.json": "bc74af7e565f240b6fa45b9a309ac6f54b7c01479dcc68c3f961cb448a752d35",
+    "raw/streaming-20261209/summary.json": "efc9f2736c3836eac1aed67d6ffa4ad740221dff0b0cd04449dcfa20e9435d17",
+    "raw/streaming-20261209/metadata.json": "baded37fa1ec6e07955a0044d93dde1b56f3edbf9fc1ecdba026c6bb9e304568"
+  }
+}
+
+EXIT 0
+
+FINAL_CORRECTED_PROSE_AND_PROMPT_TIMING_COLUMN 2026-12-09T14:53:38.619574+00:00
+{
+  "status": "PASS",
+  "pages": 6,
+  "output": "/D/localzoo-model-tests/reddit-corrections-20261209/Local_Zoo_Corrections_Addendum_EN_final.pdf",
+  "input_sha256": {
+    "changes.json": "a5467cec49d949ad0cbfb21fb16afae61f4fd45e93c9624141609e132ea80229",
+    "sensitivity.json": "157c372886ec101defe3fe8772f681ec794df8a495ac7f42dd5a12b931a3b08c",
+    "corrected_rerun_summary.json": "9c11776e978e9bd2f6382154ce809231f92f1b32dccc431c8e805b9cacd01a4a",
+    "failure_diagnostics.json": "f57b5a06603571616e41f8e1a8d54cbdd9878e0bcd53ba8a21b889fe361d92f3",
+    "historical_timing_summary.json": "3f1820c6f3bfe411feff3017db05e1649fa441c351dc773b53e4ef2c09890707",
+    "historical_timing_provenance.json": "bc74af7e565f240b6fa45b9a309ac6f54b7c01479dcc68c3f961cb448a752d35",
+    "raw/streaming-20261209/summary.json": "efc9f2736c3836eac1aed67d6ffa4ad740221dff0b0cd04449dcfa20e9435d17",
+    "raw/streaming-20261209/metadata.json": "baded37fa1ec6e07955a0044d93dde1b56f3edbf9fc1ecdba026c6bb9e304568"
+  }
+}
+
+EXIT 0

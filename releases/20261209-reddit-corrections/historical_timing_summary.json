@@ -1,0 +1,1673 @@
+{
+  "schema_version": 1,
+  "scope": "Only the final records selected in the frozen December 8 release; no new inference.",
+  "case_count": 3400,
+  "request_count": 10897,
+  "case_status_counts": {
+    "PASS": 2699,
+    "FAIL": 521,
+    "NOT_APPLICABLE": 180
+  },
+  "notes": [
+    "Requests are model calls, not cases or tool calls. Multi-turn cases contribute multiple requests.",
+    "Prompt and generation counts/durations are copied from recorded trace fields; no throughput inversion is used.",
+    "Dory adapter maps usage.prompt_tokens to prompt_eval_count and timings.prompt_ms to nanoseconds; these are provider-reported metrics, not independent tokenizer/cache measurements.",
+    "Client request wall_s was recorded to 4 decimal places; case wall_s to 3. Neither is server total_duration or TTFT.",
+    "Absent server total_duration and cached-token counts remain null. Missing metrics are not zero.",
+    "Historical task requests were non-streaming. Per-request TTFT is null; separate READY probes are excluded.",
+    "Superseded missing/error attempts, nested initial_context_attempt records, metadata, summary and probe rows are excluded.",
+    "Case wall time is preserved independently from the sum of model-request wall times; their boundaries differ.",
+    "Per-profile request medians weight model requests, not cases. They are workload diagnostics, not matched-prompt latency benchmarks."
+  ],
+  "profiles": [
+    {
+      "profile": "Qwen4 35B-A3B",
+      "terminal_case_count": 200,
+      "scored_case_count": 200,
+      "not_applicable_case_count": 0,
+      "cases_with_request_traces": 200,
+      "scored_cases_without_request_traces": 0,
+      "request_count": 763,
+      "request_metrics": {
+        "prompt_eval_count": {
+          "recorded": 763,
+          "missing": 0,
+          "median": 709,
+          "sum_recorded": 790125
+        },
+        "prompt_eval_duration_s": {
+          "recorded": 763,
+          "missing": 0,
+          "median": 0.10047,
+          "sum_recorded": 272.144054996
+        },
+        "eval_count": {
+          "recorded": 763,
+          "missing": 0,
+          "median": 100,
+          "sum_recorded": 105246
+        },
+        "eval_duration_s": {
+          "recorded": 763,
+          "missing": 0,
+          "median": 1.122328,
+          "sum_recorded": 1238.418113991
+        },
+        "client_request_wall_s": {
+          "recorded": 763,
+          "missing": 0,
+          "median": 1.2861,
+          "sum_recorded": 1822.8384
+        },
+        "load_duration_s": {
+          "recorded": 763,
+          "missing": 0,
+          "median": 0.001220115,
+          "sum_recorded": 185.477061075
+        },
+        "server_total_duration_s": {
+          "recorded": 0,
+          "missing": 763,
+          "median": null,
+          "sum_recorded": null
+        },
+        "cached_prompt_tokens": {
+          "recorded": 0,
+          "missing": 763,
+          "median": null,
+          "sum_recorded": null
+        },
+        "ttft_s": {
+          "recorded": 0,
+          "missing": 763,
+          "median": null,
+          "sum_recorded": null
+        }
+      },
+      "scored_case_metrics": {
+        "case_wall_s": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 6.21,
+          "sum_recorded": 1822.993
+        },
+        "model_request_count": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 4,
+          "sum_recorded": 763
+        },
+        "sum_client_request_wall_s": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 6.2095,
+          "sum_recorded": 1822.8384
+        },
+        "sum_prompt_eval_count": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 2920.5,
+          "sum_recorded": 790125
+        },
+        "sum_prompt_eval_duration_ns": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 742686500,
+          "sum_recorded": 272144054996
+        }
+      }
+    },
+    {
+      "profile": "Gemma 4 26B",
+      "terminal_case_count": 200,
+      "scored_case_count": 200,
+      "not_applicable_case_count": 0,
+      "cases_with_request_traces": 200,
+      "scored_cases_without_request_traces": 0,
+      "request_count": 650,
+      "request_metrics": {
+        "prompt_eval_count": {
+          "recorded": 650,
+          "missing": 0,
+          "median": 670,
+          "sum_recorded": 622419
+        },
+        "prompt_eval_duration_s": {
+          "recorded": 650,
+          "missing": 0,
+          "median": 0.1155345,
+          "sum_recorded": 141.068884988
+        },
+        "eval_count": {
+          "recorded": 650,
+          "missing": 0,
+          "median": 116.5,
+          "sum_recorded": 137558
+        },
+        "eval_duration_s": {
+          "recorded": 650,
+          "missing": 0,
+          "median": 1.2559735,
+          "sum_recorded": 1467.782441985
+        },
+        "client_request_wall_s": {
+          "recorded": 650,
+          "missing": 0,
+          "median": 1.49415,
+          "sum_recorded": 1790.4599
+        },
+        "load_duration_s": {
+          "recorded": 650,
+          "missing": 0,
+          "median": 0.001308249,
+          "sum_recorded": 116.076560102
+        },
+        "server_total_duration_s": {
+          "recorded": 0,
+          "missing": 650,
+          "median": null,
+          "sum_recorded": null
+        },
+        "cached_prompt_tokens": {
+          "recorded": 0,
+          "missing": 650,
+          "median": null,
+          "sum_recorded": null
+        },
+        "ttft_s": {
+          "recorded": 0,
+          "missing": 650,
+          "median": null,
+          "sum_recorded": null
+        }
+      },
+      "scored_case_metrics": {
+        "case_wall_s": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 5.8195,
+          "sum_recorded": 1790.629
+        },
+        "model_request_count": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 4,
+          "sum_recorded": 650
+        },
+        "sum_client_request_wall_s": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 5.81915,
+          "sum_recorded": 1790.4599
+        },
+        "sum_prompt_eval_count": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 2505.5,
+          "sum_recorded": 622419
+        },
+        "sum_prompt_eval_duration_ns": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 459402000,
+          "sum_recorded": 141068884988
+        }
+      }
+    },
+    {
+      "profile": "Qwen3.8 27B",
+      "terminal_case_count": 200,
+      "scored_case_count": 200,
+      "not_applicable_case_count": 0,
+      "cases_with_request_traces": 200,
+      "scored_cases_without_request_traces": 0,
+      "request_count": 793,
+      "request_metrics": {
+        "prompt_eval_count": {
+          "recorded": 793,
+          "missing": 0,
+          "median": 871,
+          "sum_recorded": 873758
+        },
+        "prompt_eval_duration_s": {
+          "recorded": 793,
+          "missing": 0,
+          "median": 0.1634,
+          "sum_recorded": 398.376757985
+        },
+        "eval_count": {
+          "recorded": 793,
+          "missing": 0,
+          "median": 56,
+          "sum_recorded": 72592
+        },
+        "eval_duration_s": {
+          "recorded": 793,
+          "missing": 0,
+          "median": 0.932032,
+          "sum_recorded": 1223.827371992
+        },
+        "client_request_wall_s": {
+          "recorded": 793,
+          "missing": 0,
+          "median": 1.3701,
+          "sum_recorded": 2037.0395
+        },
+        "load_duration_s": {
+          "recorded": 793,
+          "missing": 0,
+          "median": 0.001416084,
+          "sum_recorded": 214.502828659
+        },
+        "server_total_duration_s": {
+          "recorded": 0,
+          "missing": 793,
+          "median": null,
+          "sum_recorded": null
+        },
+        "cached_prompt_tokens": {
+          "recorded": 0,
+          "missing": 793,
+          "median": null,
+          "sum_recorded": null
+        },
+        "ttft_s": {
+          "recorded": 0,
+          "missing": 793,
+          "median": null,
+          "sum_recorded": null
+        }
+      },
+      "scored_case_metrics": {
+        "case_wall_s": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 6.282,
+          "sum_recorded": 2037.215
+        },
+        "model_request_count": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 4,
+          "sum_recorded": 793
+        },
+        "sum_client_request_wall_s": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 6.2811,
+          "sum_recorded": 2037.0395
+        },
+        "sum_prompt_eval_count": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 3006.5,
+          "sum_recorded": 873758
+        },
+        "sum_prompt_eval_duration_ns": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 1025867000,
+          "sum_recorded": 398376757985
+        }
+      }
+    },
+    {
+      "profile": "GPT-OSS 20B",
+      "terminal_case_count": 200,
+      "scored_case_count": 185,
+      "not_applicable_case_count": 15,
+      "cases_with_request_traces": 185,
+      "scored_cases_without_request_traces": 0,
+      "request_count": 684,
+      "request_metrics": {
+        "prompt_eval_count": {
+          "recorded": 684,
+          "missing": 0,
+          "median": 546,
+          "sum_recorded": 521507
+        },
+        "prompt_eval_duration_s": {
+          "recorded": 684,
+          "missing": 0,
+          "median": 0.0384935,
+          "sum_recorded": 53.990367991
+        },
+        "eval_count": {
+          "recorded": 684,
+          "missing": 0,
+          "median": 75.5,
+          "sum_recorded": 63308
+        },
+        "eval_duration_s": {
+          "recorded": 684,
+          "missing": 0,
+          "median": 0.861379,
+          "sum_recorded": 817.895124995
+        },
+        "client_request_wall_s": {
+          "recorded": 684,
+          "missing": 0,
+          "median": 0.9747,
+          "sum_recorded": 1170.182
+        },
+        "load_duration_s": {
+          "recorded": 684,
+          "missing": 0,
+          "median": 0.001724952,
+          "sum_recorded": 137.852336696
+        },
+        "server_total_duration_s": {
+          "recorded": 0,
+          "missing": 684,
+          "median": null,
+          "sum_recorded": null
+        },
+        "cached_prompt_tokens": {
+          "recorded": 0,
+          "missing": 684,
+          "median": null,
+          "sum_recorded": null
+        },
+        "ttft_s": {
+          "recorded": 0,
+          "missing": 684,
+          "median": null,
+          "sum_recorded": null
+        }
+      },
+      "scored_case_metrics": {
+        "case_wall_s": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 4.281,
+          "sum_recorded": 1170.377
+        },
+        "model_request_count": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 4,
+          "sum_recorded": 684
+        },
+        "sum_client_request_wall_s": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 4.2804,
+          "sum_recorded": 1170.182
+        },
+        "sum_prompt_eval_count": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 2108,
+          "sum_recorded": 521507
+        },
+        "sum_prompt_eval_duration_ns": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 162306000,
+          "sum_recorded": 53990367991
+        }
+      }
+    },
+    {
+      "profile": "Qwen3-Coder 30B",
+      "terminal_case_count": 200,
+      "scored_case_count": 185,
+      "not_applicable_case_count": 15,
+      "cases_with_request_traces": 185,
+      "scored_cases_without_request_traces": 0,
+      "request_count": 813,
+      "request_metrics": {
+        "prompt_eval_count": {
+          "recorded": 813,
+          "missing": 0,
+          "median": 744,
+          "sum_recorded": 804007
+        },
+        "prompt_eval_duration_s": {
+          "recorded": 813,
+          "missing": 0,
+          "median": 0.033341,
+          "sum_recorded": 104.289493992
+        },
+        "eval_count": {
+          "recorded": 813,
+          "missing": 0,
+          "median": 30,
+          "sum_recorded": 35173
+        },
+        "eval_duration_s": {
+          "recorded": 813,
+          "missing": 0,
+          "median": 0.23137,
+          "sum_recorded": 249.540199988
+        },
+        "client_request_wall_s": {
+          "recorded": 813,
+          "missing": 0,
+          "median": 0.2989,
+          "sum_recorded": 582.6513
+        },
+        "load_duration_s": {
+          "recorded": 813,
+          "missing": 0,
+          "median": 0.001327024,
+          "sum_recorded": 147.781999375
+        },
+        "server_total_duration_s": {
+          "recorded": 0,
+          "missing": 813,
+          "median": null,
+          "sum_recorded": null
+        },
+        "cached_prompt_tokens": {
+          "recorded": 0,
+          "missing": 813,
+          "median": null,
+          "sum_recorded": null
+        },
+        "ttft_s": {
+          "recorded": 0,
+          "missing": 813,
+          "median": null,
+          "sum_recorded": null
+        }
+      },
+      "scored_case_metrics": {
+        "case_wall_s": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 1.542,
+          "sum_recorded": 582.806
+        },
+        "model_request_count": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 5,
+          "sum_recorded": 813
+        },
+        "sum_client_request_wall_s": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 1.5417,
+          "sum_recorded": 582.6513
+        },
+        "sum_prompt_eval_count": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 3678,
+          "sum_recorded": 804007
+        },
+        "sum_prompt_eval_duration_ns": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 177805000,
+          "sum_recorded": 104289493992
+        }
+      }
+    },
+    {
+      "profile": "Devstral Small 2 24B",
+      "terminal_case_count": 200,
+      "scored_case_count": 185,
+      "not_applicable_case_count": 15,
+      "cases_with_request_traces": 185,
+      "scored_cases_without_request_traces": 0,
+      "request_count": 592,
+      "request_metrics": {
+        "prompt_eval_count": {
+          "recorded": 592,
+          "missing": 0,
+          "median": 410,
+          "sum_recorded": 432319
+        },
+        "prompt_eval_duration_s": {
+          "recorded": 592,
+          "missing": 0,
+          "median": 0.0514,
+          "sum_recorded": 210.784498988
+        },
+        "eval_count": {
+          "recorded": 592,
+          "missing": 0,
+          "median": 11,
+          "sum_recorded": 7376
+        },
+        "eval_duration_s": {
+          "recorded": 592,
+          "missing": 0,
+          "median": 0.389469,
+          "sum_recorded": 270.484954987
+        },
+        "client_request_wall_s": {
+          "recorded": 592,
+          "missing": 0,
+          "median": 0.4698,
+          "sum_recorded": 800.9322
+        },
+        "load_duration_s": {
+          "recorded": 592,
+          "missing": 0,
+          "median": 0.0014097395,
+          "sum_recorded": 156.444066544
+        },
+        "server_total_duration_s": {
+          "recorded": 0,
+          "missing": 592,
+          "median": null,
+          "sum_recorded": null
+        },
+        "cached_prompt_tokens": {
+          "recorded": 0,
+          "missing": 592,
+          "median": null,
+          "sum_recorded": null
+        },
+        "ttft_s": {
+          "recorded": 0,
+          "missing": 592,
+          "median": null,
+          "sum_recorded": null
+        }
+      },
+      "scored_case_metrics": {
+        "case_wall_s": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 1.991,
+          "sum_recorded": 801.087
+        },
+        "model_request_count": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 4,
+          "sum_recorded": 592
+        },
+        "sum_client_request_wall_s": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 1.9899,
+          "sum_recorded": 800.9322
+        },
+        "sum_prompt_eval_count": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 1543,
+          "sum_recorded": 432319
+        },
+        "sum_prompt_eval_duration_ns": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 205299000,
+          "sum_recorded": 210784498988
+        }
+      }
+    },
+    {
+      "profile": "Nemotron Lightning 30B",
+      "terminal_case_count": 200,
+      "scored_case_count": 185,
+      "not_applicable_case_count": 15,
+      "cases_with_request_traces": 185,
+      "scored_cases_without_request_traces": 0,
+      "request_count": 663,
+      "request_metrics": {
+        "prompt_eval_count": {
+          "recorded": 663,
+          "missing": 0,
+          "median": 745,
+          "sum_recorded": 678518
+        },
+        "prompt_eval_duration_s": {
+          "recorded": 663,
+          "missing": 0,
+          "median": 0.080532,
+          "sum_recorded": 121.46117698
+        },
+        "eval_count": {
+          "recorded": 663,
+          "missing": 0,
+          "median": 100,
+          "sum_recorded": 101895
+        },
+        "eval_duration_s": {
+          "recorded": 663,
+          "missing": 0,
+          "median": 0.81895,
+          "sum_recorded": 899.803231987
+        },
+        "client_request_wall_s": {
+          "recorded": 663,
+          "missing": 0,
+          "median": 0.9588,
+          "sum_recorded": 1403.7287
+        },
+        "load_duration_s": {
+          "recorded": 663,
+          "missing": 0,
+          "median": 0.001421755,
+          "sum_recorded": 239.473116167
+        },
+        "server_total_duration_s": {
+          "recorded": 0,
+          "missing": 663,
+          "median": null,
+          "sum_recorded": null
+        },
+        "cached_prompt_tokens": {
+          "recorded": 0,
+          "missing": 663,
+          "median": null,
+          "sum_recorded": null
+        },
+        "ttft_s": {
+          "recorded": 0,
+          "missing": 663,
+          "median": null,
+          "sum_recorded": null
+        }
+      },
+      "scored_case_metrics": {
+        "case_wall_s": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 4.848,
+          "sum_recorded": 1403.89
+        },
+        "model_request_count": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 4,
+          "sum_recorded": 663
+        },
+        "sum_client_request_wall_s": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 4.8472,
+          "sum_recorded": 1403.7287
+        },
+        "sum_prompt_eval_count": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 2833,
+          "sum_recorded": 678518
+        },
+        "sum_prompt_eval_duration_ns": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 340765000,
+          "sum_recorded": 121461176980
+        }
+      }
+    },
+    {
+      "profile": "Inkling 2 Mini",
+      "terminal_case_count": 200,
+      "scored_case_count": 200,
+      "not_applicable_case_count": 0,
+      "cases_with_request_traces": 200,
+      "scored_cases_without_request_traces": 0,
+      "request_count": 749,
+      "request_metrics": {
+        "prompt_eval_count": {
+          "recorded": 749,
+          "missing": 0,
+          "median": 718,
+          "sum_recorded": 729191
+        },
+        "prompt_eval_duration_s": {
+          "recorded": 749,
+          "missing": 0,
+          "median": 0.103276,
+          "sum_recorded": 229.099516992
+        },
+        "eval_count": {
+          "recorded": 749,
+          "missing": 0,
+          "median": 87,
+          "sum_recorded": 99951
+        },
+        "eval_duration_s": {
+          "recorded": 749,
+          "missing": 0,
+          "median": 0.768821,
+          "sum_recorded": 1030.729187982
+        },
+        "client_request_wall_s": {
+          "recorded": 749,
+          "missing": 0,
+          "median": 0.9682,
+          "sum_recorded": 1684.7464
+        },
+        "load_duration_s": {
+          "recorded": 749,
+          "missing": 0,
+          "median": 0.000832715,
+          "sum_recorded": 210.955253395
+        },
+        "server_total_duration_s": {
+          "recorded": 0,
+          "missing": 749,
+          "median": null,
+          "sum_recorded": null
+        },
+        "cached_prompt_tokens": {
+          "recorded": 0,
+          "missing": 749,
+          "median": null,
+          "sum_recorded": null
+        },
+        "ttft_s": {
+          "recorded": 0,
+          "missing": 749,
+          "median": null,
+          "sum_recorded": null
+        }
+      },
+      "scored_case_metrics": {
+        "case_wall_s": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 5.611,
+          "sum_recorded": 1684.924
+        },
+        "model_request_count": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 4,
+          "sum_recorded": 749
+        },
+        "sum_client_request_wall_s": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 5.61015,
+          "sum_recorded": 1684.7464
+        },
+        "sum_prompt_eval_count": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 3631.5,
+          "sum_recorded": 729191
+        },
+        "sum_prompt_eval_duration_ns": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 646685000,
+          "sum_recorded": 229099516992
+        }
+      }
+    },
+    {
+      "profile": "Nemotron Bolt 74B",
+      "terminal_case_count": 200,
+      "scored_case_count": 200,
+      "not_applicable_case_count": 0,
+      "cases_with_request_traces": 200,
+      "scored_cases_without_request_traces": 0,
+      "request_count": 615,
+      "request_metrics": {
+        "prompt_eval_count": {
+          "recorded": 615,
+          "missing": 0,
+          "median": 787,
+          "sum_recorded": 706903
+        },
+        "prompt_eval_duration_s": {
+          "recorded": 615,
+          "missing": 0,
+          "median": 0.961646,
+          "sum_recorded": 2409.686433988
+        },
+        "eval_count": {
+          "recorded": 615,
+          "missing": 0,
+          "median": 85,
+          "sum_recorded": 86398
+        },
+        "eval_duration_s": {
+          "recorded": 615,
+          "missing": 0,
+          "median": 6.683054,
+          "sum_recorded": 7570.006309986
+        },
+        "client_request_wall_s": {
+          "recorded": 615,
+          "missing": 0,
+          "median": 7.8491,
+          "sum_recorded": 10838.622
+        },
+        "load_duration_s": {
+          "recorded": 615,
+          "missing": 0,
+          "median": 0.001586648,
+          "sum_recorded": 419.455480084
+        },
+        "server_total_duration_s": {
+          "recorded": 0,
+          "missing": 615,
+          "median": null,
+          "sum_recorded": null
+        },
+        "cached_prompt_tokens": {
+          "recorded": 0,
+          "missing": 615,
+          "median": null,
+          "sum_recorded": null
+        },
+        "ttft_s": {
+          "recorded": 0,
+          "missing": 615,
+          "median": null,
+          "sum_recorded": null
+        }
+      },
+      "scored_case_metrics": {
+        "case_wall_s": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 32.7005,
+          "sum_recorded": 10838.837
+        },
+        "model_request_count": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 4,
+          "sum_recorded": 615
+        },
+        "sum_client_request_wall_s": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 32.70035,
+          "sum_recorded": 10838.622
+        },
+        "sum_prompt_eval_count": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 3184,
+          "sum_recorded": 706903
+        },
+        "sum_prompt_eval_duration_ns": {
+          "recorded": 200,
+          "missing": 0,
+          "median": 3951821000,
+          "sum_recorded": 2409686433988
+        }
+      }
+    },
+    {
+      "profile": "Dory 4B x1",
+      "terminal_case_count": 200,
+      "scored_case_count": 185,
+      "not_applicable_case_count": 15,
+      "cases_with_request_traces": 185,
+      "scored_cases_without_request_traces": 0,
+      "request_count": 552,
+      "request_metrics": {
+        "prompt_eval_count": {
+          "recorded": 552,
+          "missing": 0,
+          "median": 724,
+          "sum_recorded": 592258
+        },
+        "prompt_eval_duration_s": {
+          "recorded": 552,
+          "missing": 0,
+          "median": 0.613579,
+          "sum_recorded": 2370.407523
+        },
+        "eval_count": {
+          "recorded": 552,
+          "missing": 0,
+          "median": 326.5,
+          "sum_recorded": 242770
+        },
+        "eval_duration_s": {
+          "recorded": 552,
+          "missing": 0,
+          "median": 18.443956,
+          "sum_recorded": 13580.7511
+        },
+        "client_request_wall_s": {
+          "recorded": 552,
+          "missing": 0,
+          "median": 19.4339,
+          "sum_recorded": 15985.5894
+        },
+        "load_duration_s": {
+          "recorded": 0,
+          "missing": 552,
+          "median": null,
+          "sum_recorded": null
+        },
+        "server_total_duration_s": {
+          "recorded": 0,
+          "missing": 552,
+          "median": null,
+          "sum_recorded": null
+        },
+        "cached_prompt_tokens": {
+          "recorded": 0,
+          "missing": 552,
+          "median": null,
+          "sum_recorded": null
+        },
+        "ttft_s": {
+          "recorded": 0,
+          "missing": 552,
+          "median": null,
+          "sum_recorded": null
+        }
+      },
+      "scored_case_metrics": {
+        "case_wall_s": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 75.719,
+          "sum_recorded": 15985.762
+        },
+        "model_request_count": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 4,
+          "sum_recorded": 552
+        },
+        "sum_client_request_wall_s": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 75.7191,
+          "sum_recorded": 15985.5894
+        },
+        "sum_prompt_eval_count": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 2859,
+          "sum_recorded": 592258
+        },
+        "sum_prompt_eval_duration_ns": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 2279324000,
+          "sum_recorded": 2370407523000
+        }
+      }
+    },
+    {
+      "profile": "Dory 4B x2",
+      "terminal_case_count": 200,
+      "scored_case_count": 185,
+      "not_applicable_case_count": 15,
+      "cases_with_request_traces": 185,
+      "scored_cases_without_request_traces": 0,
+      "request_count": 548,
+      "request_metrics": {
+        "prompt_eval_count": {
+          "recorded": 548,
+          "missing": 0,
+          "median": 724,
+          "sum_recorded": 587035
+        },
+        "prompt_eval_duration_s": {
+          "recorded": 548,
+          "missing": 0,
+          "median": 0.9783315,
+          "sum_recorded": 3702.551466
+        },
+        "eval_count": {
+          "recorded": 548,
+          "missing": 0,
+          "median": 296.5,
+          "sum_recorded": 242720
+        },
+        "eval_duration_s": {
+          "recorded": 548,
+          "missing": 0,
+          "median": 24.576269,
+          "sum_recorded": 20219.387322
+        },
+        "client_request_wall_s": {
+          "recorded": 548,
+          "missing": 0,
+          "median": 26.97025,
+          "sum_recorded": 23968.6812
+        },
+        "load_duration_s": {
+          "recorded": 0,
+          "missing": 548,
+          "median": null,
+          "sum_recorded": null
+        },
+        "server_total_duration_s": {
+          "recorded": 0,
+          "missing": 548,
+          "median": null,
+          "sum_recorded": null
+        },
+        "cached_prompt_tokens": {
+          "recorded": 0,
+          "missing": 548,
+          "median": null,
+          "sum_recorded": null
+        },
+        "ttft_s": {
+          "recorded": 0,
+          "missing": 548,
+          "median": null,
+          "sum_recorded": null
+        }
+      },
+      "scored_case_metrics": {
+        "case_wall_s": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 108.108,
+          "sum_recorded": 23968.842
+        },
+        "model_request_count": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 4,
+          "sum_recorded": 548
+        },
+        "sum_client_request_wall_s": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 108.1076,
+          "sum_recorded": 23968.6812
+        },
+        "sum_prompt_eval_count": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 2858,
+          "sum_recorded": 587035
+        },
+        "sum_prompt_eval_duration_ns": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 3785502000,
+          "sum_recorded": 3702551466000
+        }
+      }
+    },
+    {
+      "profile": "Dory 4B x4",
+      "terminal_case_count": 200,
+      "scored_case_count": 185,
+      "not_applicable_case_count": 15,
+      "cases_with_request_traces": 185,
+      "scored_cases_without_request_traces": 0,
+      "request_count": 544,
+      "request_metrics": {
+        "prompt_eval_count": {
+          "recorded": 544,
+          "missing": 0,
+          "median": 724,
+          "sum_recorded": 583359
+        },
+        "prompt_eval_duration_s": {
+          "recorded": 544,
+          "missing": 0,
+          "median": 1.5717105,
+          "sum_recorded": 6259.036778
+        },
+        "eval_count": {
+          "recorded": 544,
+          "missing": 0,
+          "median": 288,
+          "sum_recorded": 229525
+        },
+        "eval_duration_s": {
+          "recorded": 544,
+          "missing": 0,
+          "median": 37.1524015,
+          "sum_recorded": 29561.231818
+        },
+        "client_request_wall_s": {
+          "recorded": 544,
+          "missing": 0,
+          "median": 39.84025,
+          "sum_recorded": 35886.391
+        },
+        "load_duration_s": {
+          "recorded": 0,
+          "missing": 544,
+          "median": null,
+          "sum_recorded": null
+        },
+        "server_total_duration_s": {
+          "recorded": 0,
+          "missing": 544,
+          "median": null,
+          "sum_recorded": null
+        },
+        "cached_prompt_tokens": {
+          "recorded": 0,
+          "missing": 544,
+          "median": null,
+          "sum_recorded": null
+        },
+        "ttft_s": {
+          "recorded": 0,
+          "missing": 544,
+          "median": null,
+          "sum_recorded": null
+        }
+      },
+      "scored_case_metrics": {
+        "case_wall_s": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 163.134,
+          "sum_recorded": 35886.562
+        },
+        "model_request_count": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 4,
+          "sum_recorded": 544
+        },
+        "sum_client_request_wall_s": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 163.1331,
+          "sum_recorded": 35886.391
+        },
+        "sum_prompt_eval_count": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 2859,
+          "sum_recorded": 583359
+        },
+        "sum_prompt_eval_duration_ns": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 5828435000,
+          "sum_recorded": 6259036778000
+        }
+      }
+    },
+    {
+      "profile": "VarLoop x1",
+      "terminal_case_count": 200,
+      "scored_case_count": 185,
+      "not_applicable_case_count": 15,
+      "cases_with_request_traces": 185,
+      "scored_cases_without_request_traces": 0,
+      "request_count": 583,
+      "request_metrics": {
+        "prompt_eval_count": {
+          "recorded": 583,
+          "missing": 0,
+          "median": 648,
+          "sum_recorded": 525258
+        },
+        "prompt_eval_duration_s": {
+          "recorded": 583,
+          "missing": 0,
+          "median": 0.069463,
+          "sum_recorded": 101.296977983
+        },
+        "eval_count": {
+          "recorded": 583,
+          "missing": 0,
+          "median": 172,
+          "sum_recorded": 147907
+        },
+        "eval_duration_s": {
+          "recorded": 583,
+          "missing": 0,
+          "median": 1.388509,
+          "sum_recorded": 1218.297164992
+        },
+        "client_request_wall_s": {
+          "recorded": 583,
+          "missing": 0,
+          "median": 1.5535,
+          "sum_recorded": 1809.367
+        },
+        "load_duration_s": {
+          "recorded": 583,
+          "missing": 0,
+          "median": 0.000907821,
+          "sum_recorded": 225.764483914
+        },
+        "server_total_duration_s": {
+          "recorded": 0,
+          "missing": 583,
+          "median": null,
+          "sum_recorded": null
+        },
+        "cached_prompt_tokens": {
+          "recorded": 0,
+          "missing": 583,
+          "median": null,
+          "sum_recorded": null
+        },
+        "ttft_s": {
+          "recorded": 0,
+          "missing": 583,
+          "median": null,
+          "sum_recorded": null
+        }
+      },
+      "scored_case_metrics": {
+        "case_wall_s": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 6.156,
+          "sum_recorded": 1809.521
+        },
+        "model_request_count": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 4,
+          "sum_recorded": 583
+        },
+        "sum_client_request_wall_s": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 6.1557,
+          "sum_recorded": 1809.367
+        },
+        "sum_prompt_eval_count": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 2478,
+          "sum_recorded": 525258
+        },
+        "sum_prompt_eval_duration_ns": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 271585000,
+          "sum_recorded": 101296977983
+        }
+      }
+    },
+    {
+      "profile": "VarLoop x2",
+      "terminal_case_count": 200,
+      "scored_case_count": 185,
+      "not_applicable_case_count": 15,
+      "cases_with_request_traces": 185,
+      "scored_cases_without_request_traces": 0,
+      "request_count": 582,
+      "request_metrics": {
+        "prompt_eval_count": {
+          "recorded": 582,
+          "missing": 0,
+          "median": 648,
+          "sum_recorded": 526084
+        },
+        "prompt_eval_duration_s": {
+          "recorded": 582,
+          "missing": 0,
+          "median": 0.1055255,
+          "sum_recorded": 155.138293994
+        },
+        "eval_count": {
+          "recorded": 582,
+          "missing": 0,
+          "median": 151,
+          "sum_recorded": 127678
+        },
+        "eval_duration_s": {
+          "recorded": 582,
+          "missing": 0,
+          "median": 1.6575215,
+          "sum_recorded": 1473.83335499
+        },
+        "client_request_wall_s": {
+          "recorded": 582,
+          "missing": 0,
+          "median": 1.79555,
+          "sum_recorded": 1840.8582
+        },
+        "load_duration_s": {
+          "recorded": 582,
+          "missing": 0,
+          "median": 0.0008732905,
+          "sum_recorded": 106.956897188
+        },
+        "server_total_duration_s": {
+          "recorded": 0,
+          "missing": 582,
+          "median": null,
+          "sum_recorded": null
+        },
+        "cached_prompt_tokens": {
+          "recorded": 0,
+          "missing": 582,
+          "median": null,
+          "sum_recorded": null
+        },
+        "ttft_s": {
+          "recorded": 0,
+          "missing": 582,
+          "median": null,
+          "sum_recorded": null
+        }
+      },
+      "scored_case_metrics": {
+        "case_wall_s": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 6.715,
+          "sum_recorded": 1841.015
+        },
+        "model_request_count": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 4,
+          "sum_recorded": 582
+        },
+        "sum_client_request_wall_s": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 6.7143,
+          "sum_recorded": 1840.8582
+        },
+        "sum_prompt_eval_count": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 2478,
+          "sum_recorded": 526084
+        },
+        "sum_prompt_eval_duration_ns": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 410919000,
+          "sum_recorded": 155138293994
+        }
+      }
+    },
+    {
+      "profile": "VarLoop x3",
+      "terminal_case_count": 200,
+      "scored_case_count": 185,
+      "not_applicable_case_count": 15,
+      "cases_with_request_traces": 185,
+      "scored_cases_without_request_traces": 0,
+      "request_count": 590,
+      "request_metrics": {
+        "prompt_eval_count": {
+          "recorded": 590,
+          "missing": 0,
+          "median": 648,
+          "sum_recorded": 526757
+        },
+        "prompt_eval_duration_s": {
+          "recorded": 590,
+          "missing": 0,
+          "median": 0.168224,
+          "sum_recorded": 234.732704991
+        },
+        "eval_count": {
+          "recorded": 590,
+          "missing": 0,
+          "median": 132.5,
+          "sum_recorded": 112842
+        },
+        "eval_duration_s": {
+          "recorded": 590,
+          "missing": 0,
+          "median": 2.3367565,
+          "sum_recorded": 2030.825351988
+        },
+        "client_request_wall_s": {
+          "recorded": 590,
+          "missing": 0,
+          "median": 2.6127,
+          "sum_recorded": 2674.1981
+        },
+        "load_duration_s": {
+          "recorded": 590,
+          "missing": 0,
+          "median": 0.000913551,
+          "sum_recorded": 212.654620742
+        },
+        "server_total_duration_s": {
+          "recorded": 0,
+          "missing": 590,
+          "median": null,
+          "sum_recorded": null
+        },
+        "cached_prompt_tokens": {
+          "recorded": 0,
+          "missing": 590,
+          "median": null,
+          "sum_recorded": null
+        },
+        "ttft_s": {
+          "recorded": 0,
+          "missing": 590,
+          "median": null,
+          "sum_recorded": null
+        }
+      },
+      "scored_case_metrics": {
+        "case_wall_s": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 10.155,
+          "sum_recorded": 2674.37
+        },
+        "model_request_count": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 4,
+          "sum_recorded": 590
+        },
+        "sum_client_request_wall_s": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 10.1539,
+          "sum_recorded": 2674.1981
+        },
+        "sum_prompt_eval_count": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 2478,
+          "sum_recorded": 526757
+        },
+        "sum_prompt_eval_duration_ns": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 650976000,
+          "sum_recorded": 234732704991
+        }
+      }
+    },
+    {
+      "profile": "VarLoop x4",
+      "terminal_case_count": 200,
+      "scored_case_count": 185,
+      "not_applicable_case_count": 15,
+      "cases_with_request_traces": 185,
+      "scored_cases_without_request_traces": 0,
+      "request_count": 586,
+      "request_metrics": {
+        "prompt_eval_count": {
+          "recorded": 586,
+          "missing": 0,
+          "median": 648,
+          "sum_recorded": 523606
+        },
+        "prompt_eval_duration_s": {
+          "recorded": 586,
+          "missing": 0,
+          "median": 0.1872585,
+          "sum_recorded": 269.693161997
+        },
+        "eval_count": {
+          "recorded": 586,
+          "missing": 0,
+          "median": 137,
+          "sum_recorded": 106737
+        },
+        "eval_duration_s": {
+          "recorded": 586,
+          "missing": 0,
+          "median": 2.385436,
+          "sum_recorded": 1985.89999598
+        },
+        "client_request_wall_s": {
+          "recorded": 586,
+          "missing": 0,
+          "median": 2.6651,
+          "sum_recorded": 2524.332
+        },
+        "load_duration_s": {
+          "recorded": 586,
+          "missing": 0,
+          "median": 0.000859783,
+          "sum_recorded": 132.351318594
+        },
+        "server_total_duration_s": {
+          "recorded": 0,
+          "missing": 586,
+          "median": null,
+          "sum_recorded": null
+        },
+        "cached_prompt_tokens": {
+          "recorded": 0,
+          "missing": 586,
+          "median": null,
+          "sum_recorded": null
+        },
+        "ttft_s": {
+          "recorded": 0,
+          "missing": 586,
+          "median": null,
+          "sum_recorded": null
+        }
+      },
+      "scored_case_metrics": {
+        "case_wall_s": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 10.699,
+          "sum_recorded": 2524.537
+        },
+        "model_request_count": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 4,
+          "sum_recorded": 586
+        },
+        "sum_client_request_wall_s": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 10.6982,
+          "sum_recorded": 2524.332
+        },
+        "sum_prompt_eval_count": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 2478,
+          "sum_recorded": 523606
+        },
+        "sum_prompt_eval_duration_ns": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 724049000,
+          "sum_recorded": 269693161997
+        }
+      }
+    },
+    {
+      "profile": "VarLoop x5",
+      "terminal_case_count": 200,
+      "scored_case_count": 185,
+      "not_applicable_case_count": 15,
+      "cases_with_request_traces": 185,
+      "scored_cases_without_request_traces": 0,
+      "request_count": 590,
+      "request_metrics": {
+        "prompt_eval_count": {
+          "recorded": 590,
+          "missing": 0,
+          "median": 648,
+          "sum_recorded": 527150
+        },
+        "prompt_eval_duration_s": {
+          "recorded": 590,
+          "missing": 0,
+          "median": 0.230564,
+          "sum_recorded": 341.484028989
+        },
+        "eval_count": {
+          "recorded": 590,
+          "missing": 0,
+          "median": 136.5,
+          "sum_recorded": 106310
+        },
+        "eval_duration_s": {
+          "recorded": 590,
+          "missing": 0,
+          "median": 3.0289855,
+          "sum_recorded": 2432.788854988
+        },
+        "client_request_wall_s": {
+          "recorded": 590,
+          "missing": 0,
+          "median": 3.3912,
+          "sum_recorded": 3196.3525
+        },
+        "load_duration_s": {
+          "recorded": 590,
+          "missing": 0,
+          "median": 0.000887779,
+          "sum_recorded": 199.406020571
+        },
+        "server_total_duration_s": {
+          "recorded": 0,
+          "missing": 590,
+          "median": null,
+          "sum_recorded": null
+        },
+        "cached_prompt_tokens": {
+          "recorded": 0,
+          "missing": 590,
+          "median": null,
+          "sum_recorded": null
+        },
+        "ttft_s": {
+          "recorded": 0,
+          "missing": 590,
+          "median": null,
+          "sum_recorded": null
+        }
+      },
+      "scored_case_metrics": {
+        "case_wall_s": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 12.978,
+          "sum_recorded": 3196.509
+        },
+        "model_request_count": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 4,
+          "sum_recorded": 590
+        },
+        "sum_client_request_wall_s": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 12.9775,
+          "sum_recorded": 3196.3525
+        },
+        "sum_prompt_eval_count": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 2478,
+          "sum_recorded": 527150
+        },
+        "sum_prompt_eval_duration_ns": {
+          "recorded": 185,
+          "missing": 0,
+          "median": 891219000,
+          "sum_recorded": 341484028989
+        }
+      }
+    }
+  ]
+}

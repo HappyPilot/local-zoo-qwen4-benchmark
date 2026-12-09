@@ -1,0 +1,180 @@
+{
+  "protocol_version": "localzoo-streaming-ttft-v1",
+  "created_at_utc": "2026-12-09T14:33:04.027864+00:00",
+  "model_requested": "gemma4:26b",
+  "expected_model_digest": "5571076f3d70050487b26b341705799e0ab29b808164f90d20d4cf84f699d251",
+  "options": {
+    "num_ctx": 8192,
+    "num_predict": 64,
+    "num_batch": 512,
+    "temperature": 0,
+    "seed": 42
+  },
+  "think": false,
+  "keep_alive": "5m",
+  "repeats": 3,
+  "plan": [
+    {
+      "trial_id": "r1-short-model_cold",
+      "repeat": 1,
+      "prompt_length": "short",
+      "state": "model_cold"
+    },
+    {
+      "trial_id": "r1-short-model_warm_fresh_prompt",
+      "repeat": 1,
+      "prompt_length": "short",
+      "state": "model_warm_fresh_prompt"
+    },
+    {
+      "trial_id": "r1-short-model_warm_repeated_prompt",
+      "repeat": 1,
+      "prompt_length": "short",
+      "state": "model_warm_repeated_prompt"
+    },
+    {
+      "trial_id": "r1-long-model_cold",
+      "repeat": 1,
+      "prompt_length": "long",
+      "state": "model_cold"
+    },
+    {
+      "trial_id": "r1-long-model_warm_fresh_prompt",
+      "repeat": 1,
+      "prompt_length": "long",
+      "state": "model_warm_fresh_prompt"
+    },
+    {
+      "trial_id": "r1-long-model_warm_repeated_prompt",
+      "repeat": 1,
+      "prompt_length": "long",
+      "state": "model_warm_repeated_prompt"
+    },
+    {
+      "trial_id": "r2-long-model_cold",
+      "repeat": 2,
+      "prompt_length": "long",
+      "state": "model_cold"
+    },
+    {
+      "trial_id": "r2-long-model_warm_fresh_prompt",
+      "repeat": 2,
+      "prompt_length": "long",
+      "state": "model_warm_fresh_prompt"
+    },
+    {
+      "trial_id": "r2-long-model_warm_repeated_prompt",
+      "repeat": 2,
+      "prompt_length": "long",
+      "state": "model_warm_repeated_prompt"
+    },
+    {
+      "trial_id": "r2-short-model_cold",
+      "repeat": 2,
+      "prompt_length": "short",
+      "state": "model_cold"
+    },
+    {
+      "trial_id": "r2-short-model_warm_fresh_prompt",
+      "repeat": 2,
+      "prompt_length": "short",
+      "state": "model_warm_fresh_prompt"
+    },
+    {
+      "trial_id": "r2-short-model_warm_repeated_prompt",
+      "repeat": 2,
+      "prompt_length": "short",
+      "state": "model_warm_repeated_prompt"
+    },
+    {
+      "trial_id": "r3-short-model_cold",
+      "repeat": 3,
+      "prompt_length": "short",
+      "state": "model_cold"
+    },
+    {
+      "trial_id": "r3-short-model_warm_fresh_prompt",
+      "repeat": 3,
+      "prompt_length": "short",
+      "state": "model_warm_fresh_prompt"
+    },
+    {
+      "trial_id": "r3-short-model_warm_repeated_prompt",
+      "repeat": 3,
+      "prompt_length": "short",
+      "state": "model_warm_repeated_prompt"
+    },
+    {
+      "trial_id": "r3-long-model_cold",
+      "repeat": 3,
+      "prompt_length": "long",
+      "state": "model_cold"
+    },
+    {
+      "trial_id": "r3-long-model_warm_fresh_prompt",
+      "repeat": 3,
+      "prompt_length": "long",
+      "state": "model_warm_fresh_prompt"
+    },
+    {
+      "trial_id": "r3-long-model_warm_repeated_prompt",
+      "repeat": 3,
+      "prompt_length": "long",
+      "state": "model_warm_repeated_prompt"
+    }
+  ],
+  "long_prompt_synthetic_records": 256,
+  "client_timing": "perf_counter_ns, immediately before HTTP request through final done event",
+  "cold_definition": "model unloaded; OS/disk cache uncontrolled",
+  "network": "fresh connection for every call; includes connect/send/receive",
+  "cache_metric_missing": null,
+  "endpoint_base": "http://127.0.0.1:11475",
+  "http_timeout_s": 420,
+  "ollama_version": "0.40.21",
+  "selected_model": {
+    "name": "gemma4:26b",
+    "model": "gemma4:26b",
+    "digest": "5571076f3d70050487b26b341705799e0ab29b808164f90d20d4cf84f699d251",
+    "size": 17987581215,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "gemma4",
+      "families": [
+        "gemma4"
+      ],
+      "parameter_size": "25.8B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 262144,
+      "embedding_length": 2816,
+      "runner": "ggml"
+    }
+  },
+  "model_details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "gemma4",
+    "families": [
+      "gemma4"
+    ],
+    "parameter_size": "25.8B",
+    "quantization_level": "Q4_K_M"
+  },
+  "capabilities": [
+    "completion",
+    "vision",
+    "tools",
+    "thinking"
+  ],
+  "thinking_metadata": {
+    "values": [
+      false,
+      true
+    ],
+    "default": true
+  },
+  "template_sha256": "b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315",
+  "parameters_sha256": "7cf6d183c523e25856d599df53d25cf76917d5b2fbc3f95ec70838bb75e4bff1",
+  "preflight_status": "PASS",
+  "preflight_error": null
+}

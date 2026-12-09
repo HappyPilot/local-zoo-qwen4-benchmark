@@ -1,0 +1,494 @@
+{
+  "observed_at": "2026-12-09T14:23:35.191403+00:00",
+  "production_store_modified": false,
+  "downloaded_models": 0,
+  "profiles": [
+    {
+      "profile": "Qwen4 35B-A3B",
+      "model_id": "qwen4:35b-a3b-q4_K_M",
+      "expected_digest": "5675c05de1b7803300002198bf7410fd1a31bc97d79a3b742dccb2f70bea4bec",
+      "status": "STAGED_AWAITING_RUNTIME_DIGEST_CHECK",
+      "reason": null,
+      "manifests": [
+        {
+          "relative_path": "manifests/registry.ollama.ai/library/qwen4/35b-a3b-q4_K_M",
+          "sha256": "5675c05de1b7803300002198bf7410fd1a31bc97d79a3b742dccb2f70bea4bec"
+        }
+      ],
+      "blobs": [
+        {
+          "digest": "sha256:8115ca07fd44ac710963c7365d61228472817ef81fc0676258218c05ec44eab3",
+          "size_bytes": 179,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:fa3362663e3f003bf4b5af85b263beab3f9ca2deb1375b4237445cba3e159b2e",
+          "size_bytes": 902822112,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:daea797ee6a0390bb39e5326cc8655400d2adaff038a9ef663991723546af1f5",
+          "size_bytes": 36078191648,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:a77197ae634a2711833136677536249134808a6e35137a028ffc384bb5ea7998",
+          "size_bytes": 11311,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:906ee87bde6cff7bf3c3b1550f55cbbec261e027187fbb9f511f908ffc418334",
+          "size_bytes": 114,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:2590105c1e3ff8b0af8a47323af2ad954b1d4d547ff93b56ec765f9967d397cd",
+          "size_bytes": 977,
+          "method": "read_only_use_of_existing_blob"
+        }
+      ]
+    },
+    {
+      "profile": "Gemma 4 26B",
+      "model_id": "gemma4:26b",
+      "expected_digest": "5571076f3d70050487b26b341705799e0ab29b808164f90d20d4cf84f699d251",
+      "status": "STAGED_AWAITING_RUNTIME_DIGEST_CHECK",
+      "reason": null,
+      "manifests": [
+        {
+          "relative_path": "manifests/registry.ollama.ai/library/gemma4/26b",
+          "sha256": "5571076f3d70050487b26b341705799e0ab29b808164f90d20d4cf84f699d251"
+        }
+      ],
+      "blobs": [
+        {
+          "digest": "sha256:90294508afbbc106b71a808a80e13bdf88c20ecbefcd6cf3380eafa484cef3e4",
+          "size_bytes": 474,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:7121486771cbfe218851513210c40b35dbdee93ab1ef43fe36283c883980f0df",
+          "size_bytes": 17987569344,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:7339fa418c9ad3e8e12e74ad0fd26a9cc4be8703f9c110728a992b193be85cb2",
+          "size_bytes": 11355,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:56380ca2ab89f1f68c283f4d50863c0bcab52ae3f1b9a88e4ab5617b176f71a3",
+          "size_bytes": 42,
+          "method": "read_only_use_of_existing_blob"
+        }
+      ]
+    },
+    {
+      "profile": "Qwen3.8 27B",
+      "model_id": "qwen3.8:27b",
+      "expected_digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+      "status": "STAGED_AWAITING_RUNTIME_DIGEST_CHECK",
+      "reason": null,
+      "manifests": [
+        {
+          "relative_path": "manifests/registry.ollama.ai/library/qwen3.8/27b",
+          "sha256": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813"
+        }
+      ],
+      "blobs": [
+        {
+          "digest": "sha256:492b2922d38e553cabc2d319345644ed482874fbf5e5c9e4495cbf8e17b0cf5f",
+          "size_bytes": 215,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:ac3714bfdddeca31351f2752bf1a63f266f4df87c0b68c895e44945ca704448e",
+          "size_bytes": 931146016,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:f5f1dd8920d417aac2718b0bda3403da274301efdd6760b4f0f4b864ff2ad57d",
+          "size_bytes": 16810714464,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:4c6a8e842ef0d8504549facfb03f1273a8d0022991519bc1888522cc1a5517d1",
+          "size_bytes": 11345,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:906ee87bde6cff7bf3c3b1550f55cbbec261e027187fbb9f511f908ffc418334",
+          "size_bytes": 114,
+          "method": "already_staged"
+        }
+      ]
+    },
+    {
+      "profile": "GPT-OSS 20B",
+      "model_id": "gpt-oss:20b",
+      "expected_digest": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe",
+      "status": "STAGED_AWAITING_RUNTIME_DIGEST_CHECK",
+      "reason": null,
+      "manifests": [
+        {
+          "relative_path": "manifests/registry.ollama.ai/library/gpt-oss/20b",
+          "sha256": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe"
+        }
+      ],
+      "blobs": [
+        {
+          "digest": "sha256:e103573196b6deeff79ec124b4131b4fad700cee60b584a8f9d689ffed115038",
+          "size_bytes": 139,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:8ecb5d4ad6172c63f9cbf1a07a04e525985a8a11a6e516da02b674c4010de716",
+          "size_bytes": 13793422816,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:fa6710a93d78da62641e192361344be7a8c0a1c3737f139cf89f20ce1626b99c",
+          "size_bytes": 7240,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:f60356777647e927149cbd4c0ec1314a90caba9400ad205ddc4ce47ed001c2d6",
+          "size_bytes": 11353,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:d8ba2f9a17b3bbdeb5690efaa409b3fcb0b56296a777c7a69c78aa33bbddf182",
+          "size_bytes": 18,
+          "method": "read_only_use_of_existing_blob"
+        }
+      ]
+    },
+    {
+      "profile": "Qwen3-Coder 30B",
+      "model_id": "qwen3-coder:30b",
+      "expected_digest": "06c1097efce0431c2045fe7b2e5108366e43bee1b4603a7aded8f21689e90bca",
+      "status": "SKIPPED",
+      "reason": "Retired model-weight blobs are absent; no model download was performed.",
+      "manifests": [],
+      "blobs": [
+        {
+          "digest": "sha256:d18a5cc71b84bc4af394a31116bd3932b42241de70c77d2b76d69a314ec8aa12",
+          "size_bytes": 11338,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:69aa441ea44ff5e1e7b56cac4f471e71e8a5e2e3963c29684a9234d5d5e5f7aa",
+          "size_bytes": 148,
+          "method": "archived_small_blob"
+        }
+      ],
+      "missing_blobs": [
+        "sha256:24a94682582c6045f4950846fc7711479dcecb478b86759f0306a2ef8484d318",
+        "sha256:1194192cf2a187eb02722edcc3f77b11d21f537048ce04b67ccf8ba78863006a"
+      ]
+    },
+    {
+      "profile": "Devstral Small 2 24B",
+      "model_id": "devstral-small-2:24b",
+      "expected_digest": "24277f07f62db8f9cb68e9dfc679ea1818a7fbac47a50eff0a701d3f645b63c8",
+      "status": "STAGED_AWAITING_RUNTIME_DIGEST_CHECK",
+      "reason": null,
+      "manifests": [
+        {
+          "relative_path": "manifests/registry.ollama.ai/library/devstral-small-2/24b",
+          "sha256": "24277f07f62db8f9cb68e9dfc679ea1818a7fbac47a50eff0a701d3f645b63c8"
+        }
+      ],
+      "blobs": [
+        {
+          "digest": "sha256:cc6f162f94fe1e564f0c639e31fd4f16db2a89a99b0559b0348573d7884b24ec",
+          "size_bytes": 420,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:c580819bed79c92d01a42227bd6d8fd66b9ec60d5329f5eb73f812f156af7807",
+          "size_bytes": 15177370240,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:580f051b6624bd17f29bb37554ec19feb4ab18cda4f948739016b6a5f300b026",
+          "size_bytes": 3418,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:e0daf17ff83eace4813f9e8554b262f6cc33ad880ff8df41a156ff9ef5522ddb",
+          "size_bytes": 21,
+          "method": "read_only_use_of_existing_blob"
+        }
+      ]
+    },
+    {
+      "profile": "Nemotron Lightning 30B",
+      "model_id": "hf.co/ggml-org/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF:Q4_0",
+      "expected_digest": "59bff6dc2a7be2d448908d4b1a786dfe5671d3104c6aed5d8330dc0b037ac2c0",
+      "status": "SKIPPED",
+      "reason": "Retired model-weight blobs are absent; no model download was performed.",
+      "manifests": [],
+      "blobs": [
+        {
+          "digest": "sha256:8544567dde1397cfaea6bb340a8872523fd5fc508afe6b98a57503ae28e41f51",
+          "size_bytes": 579,
+          "method": "archived_small_blob"
+        },
+        {
+          "digest": "sha256:c1d545bca1bb662ecc024f0531c62591f9ebcc424c606a65822b299bf15c1643",
+          "size_bytes": 197,
+          "method": "archived_small_blob"
+        },
+        {
+          "digest": "sha256:5fcd38a2a742528dc7498c42f524201cb8c77da4b96a86596234214b85a24a04",
+          "size_bytes": 67,
+          "method": "archived_small_blob"
+        }
+      ],
+      "missing_blobs": [
+        "sha256:61f87e75974e4b535dcdf9aad056541a9514f1dfa4538b463b081d19b7a00e3c"
+      ]
+    },
+    {
+      "profile": "Inkling 2 Mini",
+      "model_id": "inkling-2-mini:26b-a5b",
+      "expected_digest": "7a228e6f7e559f9de447e4b5b7d0127b64b5747e18034d64e46e5908027cb8ba",
+      "status": "STAGED_AWAITING_RUNTIME_DIGEST_CHECK",
+      "reason": null,
+      "manifests": [
+        {
+          "relative_path": "manifests/registry.ollama.ai/library/inkling-2-mini/26b-a5b",
+          "sha256": "e9588d0cdc428b51f6fba3b8b61deca9b8675edb87ae27c65200831f884a2564"
+        },
+        {
+          "relative_path": "manifests-v2/ollama.com/library/inkling-2-mini/26b-a5b",
+          "sha256": "6a6349e358df3dd6857d7ddd89fef599fb167e334aa74c7dec7bac00011f002f"
+        }
+      ],
+      "blobs": [
+        {
+          "digest": "sha256:647391597726717cc2c9694c756933853b5f4809e4ecac32f444fca33e26eb7b",
+          "size_bytes": 251,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:cbdf3fa9dc50a4124977980f37da4f1fa764b0cfe800d275cd43d26ce2a81af4",
+          "size_bytes": 17627940768,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:e914997fe07fb2066bfdce855ec7275c15bc2b624e5423149f1027839593d9cb",
+          "size_bytes": 641805984,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "size_bytes": 11358,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:dba3d73cd7cb342460e0c12f3d46f29eb4641ad13b87526b8f262a5fa2cd157b",
+          "size_bytes": 749371936,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:47896326d0c67fa5e2e53210d88b9e183132c8c261d08fad899df3ef340deb40",
+          "size_bytes": 24,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:6a6349e358df3dd6857d7ddd89fef599fb167e334aa74c7dec7bac00011f002f",
+          "size_bytes": 470,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:7a228e6f7e559f9de447e4b5b7d0127b64b5747e18034d64e46e5908027cb8ba",
+          "size_bytes": 1219,
+          "method": "read_only_use_of_existing_blob"
+        }
+      ]
+    },
+    {
+      "profile": "Nemotron Bolt 74B",
+      "model_id": "localzoo-eval-bolt-nodraft-ngl24:latest",
+      "expected_digest": "956f04e4aa0827ffab488711d4a17b3f7e3218687e2f666456247e7ee083cfd9",
+      "status": "SKIPPED",
+      "reason": "Retired model-weight blobs are absent; no model download was performed.",
+      "manifests": [],
+      "blobs": [
+        {
+          "digest": "sha256:696ad355a598dc229b93de8a4338c2c54013effebe011e07160fbf04fce4a27d",
+          "size_bytes": 213,
+          "method": "archived_small_blob"
+        },
+        {
+          "digest": "sha256:bf6afc09321cbabba412015fa925ab9480d04859607f233b278334544937ea34",
+          "size_bytes": 2620,
+          "method": "archived_small_blob"
+        },
+        {
+          "digest": "sha256:dfeb10ec11b3fd79877be7d24b055f55ae03f1f9056cae227505613739cbe6da",
+          "size_bytes": 96,
+          "method": "archived_small_blob"
+        }
+      ],
+      "missing_blobs": [
+        "sha256:91d63363e782c8a3d5f4be42816eba8e0d42dd2530bd07a7d0d2dc440599af75",
+        "sha256:0ee891eadc7bf0cae6289b249c74eb1ef420534351f6ef8b64d49f0ca6a926b0"
+      ]
+    },
+    {
+      "profile": "Dory 4B x1",
+      "model_id": "localzoo-eval-dory-pinned-cpu-loop-1:latest",
+      "expected_digest": "sha256:96080be49ffd67b916018b7bdef8c484762576fb52780e10ab98ac4978a660e0",
+      "status": "SKIPPED",
+      "reason": "Retired Dory GGUF is absent; no model download was performed.",
+      "manifests": [],
+      "blobs": []
+    },
+    {
+      "profile": "Dory 4B x2",
+      "model_id": "localzoo-eval-dory-pinned-cpu-loop-2:latest",
+      "expected_digest": "sha256:96080be49ffd67b916018b7bdef8c484762576fb52780e10ab98ac4978a660e0",
+      "status": "SKIPPED",
+      "reason": "Retired Dory GGUF is absent; no model download was performed.",
+      "manifests": [],
+      "blobs": []
+    },
+    {
+      "profile": "Dory 4B x4",
+      "model_id": "localzoo-eval-dory-pinned-cpu-loop-4:latest",
+      "expected_digest": "sha256:96080be49ffd67b916018b7bdef8c484762576fb52780e10ab98ac4978a660e0",
+      "status": "SKIPPED",
+      "reason": "Retired Dory GGUF is absent; no model download was performed.",
+      "manifests": [],
+      "blobs": []
+    },
+    {
+      "profile": "VarLoop x1",
+      "model_id": "localzoo-eval-varloop-loop-1-text:latest",
+      "expected_digest": "404e58142d6372ca4337f1984e06f05327df6319ac15fdf4c90021c175472751",
+      "status": "STAGED_AWAITING_RUNTIME_DIGEST_CHECK",
+      "reason": null,
+      "manifests": [
+        {
+          "relative_path": "manifests-v2/ollama.com/library/localzoo-eval-varloop-loop-1-text/latest",
+          "sha256": "404e58142d6372ca4337f1984e06f05327df6319ac15fdf4c90021c175472751"
+        }
+      ],
+      "blobs": [
+        {
+          "digest": "sha256:b87bf57e57f69df9df00d322252076ccab74c22083cf073204bae53bd898d279",
+          "size_bytes": 132,
+          "method": "read_only_use_of_existing_blob"
+        },
+        {
+          "digest": "sha256:922cdf19b3e24102869339537998ada5208987d6e3fec4504c4aad73448614ea",
+          "size_bytes": 17627940800,
+          "method": "reconstructed_exact_blob_from_preserved_varloop_base"
+        }
+      ]
+    },
+    {
+      "profile": "VarLoop x2",
+      "model_id": "localzoo-eval-varloop-loop-2-text:latest",
+      "expected_digest": "01949a6c174b31a6113ecad1ce137f30122a1fdb6aaa8587d6248cb3b77a5d7c",
+      "status": "STAGED_AWAITING_RUNTIME_DIGEST_CHECK",
+      "reason": null,
+      "manifests": [
+        {
+          "relative_path": "manifests-v2/ollama.com/library/localzoo-eval-varloop-loop-2-text/latest",
+          "sha256": "01949a6c174b31a6113ecad1ce137f30122a1fdb6aaa8587d6248cb3b77a5d7c"
+        }
+      ],
+      "blobs": [
+        {
+          "digest": "sha256:b87bf57e57f69df9df00d322252076ccab74c22083cf073204bae53bd898d279",
+          "size_bytes": 132,
+          "method": "already_staged"
+        },
+        {
+          "digest": "sha256:23ab0fde8e70e29e9e7d6c126b2c13238a805c28610d36c9635afff5d2d62a8d",
+          "size_bytes": 17627940800,
+          "method": "reconstructed_exact_blob_from_preserved_varloop_base"
+        }
+      ]
+    },
+    {
+      "profile": "VarLoop x3",
+      "model_id": "localzoo-eval-varloop-loop-3-text:latest",
+      "expected_digest": "c704c4c463176b8a7f3cb0b6ee1765c3728849024785a8297df4efd50fac2509",
+      "status": "STAGED_AWAITING_RUNTIME_DIGEST_CHECK",
+      "reason": null,
+      "manifests": [
+        {
+          "relative_path": "manifests-v2/ollama.com/library/localzoo-eval-varloop-loop-3-text/latest",
+          "sha256": "c704c4c463176b8a7f3cb0b6ee1765c3728849024785a8297df4efd50fac2509"
+        }
+      ],
+      "blobs": [
+        {
+          "digest": "sha256:b87bf57e57f69df9df00d322252076ccab74c22083cf073204bae53bd898d279",
+          "size_bytes": 132,
+          "method": "already_staged"
+        },
+        {
+          "digest": "sha256:e9f70a167e54794bebce2d456b2118730b74fa7c35e23cb1abd4378f66b17bb2",
+          "size_bytes": 17627940800,
+          "method": "reconstructed_exact_blob_from_preserved_varloop_base"
+        }
+      ]
+    },
+    {
+      "profile": "VarLoop x4",
+      "model_id": "localzoo-eval-varloop-loop-4-text:latest",
+      "expected_digest": "b17a7a5d18043e43dc877e213d8edca7f5f887f842e62eb33f92885be34afbdb",
+      "status": "STAGED_AWAITING_RUNTIME_DIGEST_CHECK",
+      "reason": null,
+      "manifests": [
+        {
+          "relative_path": "manifests-v2/ollama.com/library/localzoo-eval-varloop-loop-4-text/latest",
+          "sha256": "b17a7a5d18043e43dc877e213d8edca7f5f887f842e62eb33f92885be34afbdb"
+        }
+      ],
+      "blobs": [
+        {
+          "digest": "sha256:b87bf57e57f69df9df00d322252076ccab74c22083cf073204bae53bd898d279",
+          "size_bytes": 132,
+          "method": "already_staged"
+        },
+        {
+          "digest": "sha256:29eb4dd511b351f7e31af9e16bd5dff79bee70e3bdb374443f1254d9a4ae8335",
+          "size_bytes": 17627940800,
+          "method": "read_only_use_of_existing_blob"
+        }
+      ]
+    },
+    {
+      "profile": "VarLoop x5",
+      "model_id": "localzoo-eval-varloop-loop-5-text:latest",
+      "expected_digest": "5c5ce08ac94c421cf8d7c6c07d2bbb058545377df02f185b1914735b6b100d64",
+      "status": "STAGED_AWAITING_RUNTIME_DIGEST_CHECK",
+      "reason": null,
+      "manifests": [
+        {
+          "relative_path": "manifests-v2/ollama.com/library/localzoo-eval-varloop-loop-5-text/latest",
+          "sha256": "5c5ce08ac94c421cf8d7c6c07d2bbb058545377df02f185b1914735b6b100d64"
+        }
+      ],
+      "blobs": [
+        {
+          "digest": "sha256:b87bf57e57f69df9df00d322252076ccab74c22083cf073204bae53bd898d279",
+          "size_bytes": 132,
+          "method": "already_staged"
+        },
+        {
+          "digest": "sha256:ee853f51a14b4e0b063b2e71613a18d5b9f5a1d43ddc0589081a1439965129ff",
+          "size_bytes": 17627940800,
+          "method": "reconstructed_exact_blob_from_preserved_varloop_base"
+        }
+      ]
+    }
+  ]
+}

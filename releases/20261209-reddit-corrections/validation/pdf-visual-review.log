@@ -1,0 +1,3 @@
+2026-12-09T14:53:58.326018+00:00
+PDF_SHA256 29d24c7e0872d55ad01147c3c81aa3647eadc961bc6a83e5cd8998af7e333699
+PASS: Six A4 pages rendered and visually inspected. Page5 was corrected before publication to state identical measured prompts across states and to show prompt processing separately from first-fragment and full-request times. Final page5 re-rendered and inspected; all tables/text fit within margins. Other five pages unchanged by final prose/table fix.

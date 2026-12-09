@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "selection_policy": "Exact source + model_id + case_id + status + final; category/tool trace/count/wall reconciliation; no reselection or regrading.",
+  "input_sha256": {
+    "case_records.jsonl": "f3cfc630e88c8008e1b4b87066fc0e1a8addbd9c5e666a1ec0b168f1a1b7e0c7",
+    "profiles.json": "8bd72c9ca057604f230d6d05f5cb001f5600f15b056457e4cd15156e51fb7936",
+    "source-manifest.json": "b09e7843fd11b343c9bb6d32b037df86cedf1ebeb5f919accc75461a0b758186"
+  },
+  "sources": {
+    "baseline/qwen4-v0.40.21-full.jsonl": {
+      "sha256": "b22f56187dcee3123a0ceaca875253275b6c0b6371cbea71863a63d003be5a3c",
+      "bytes": 390463
+    },
+    "baseline/reference-v0.40.21-full.jsonl": {
+      "sha256": "188bf41acad6eb6021b2aae97ea41866f415121c51b6ba8931c17eee84563cdd",
+      "bytes": 1970867
+    },
+    "inkling-2-mini-full.jsonl": {
+      "sha256": "ce51f0accd1f4c1eceb1b22fda69e57b1b783977f340735202a3fd6ecad3e5e1",
+      "bytes": 365524
+    },
+    "localzoo-eval-bolt-nodraft-ngl24-full.jsonl": {
+      "sha256": "60123250428afc6566304a8c3d9d0fdb2f4a11674deee0230d656fb1fb3192ce",
+      "bytes": 262770
+    },
+    "localzoo-eval-dory-pinned-cpu-loop-1-full.jsonl": {
+      "sha256": "f33a66436c75e339167281b3caaaba0fe4f1dfdb608a0ff618b74573f5a6dd17",
+      "bytes": 289787
+    },
+    "localzoo-eval-dory-pinned-cpu-loop-2-full.jsonl": {
+      "sha256": "dff271e77f87945030dfd67e0d4570774f22abbecc43d7074da7570cbcdfdf65",
+      "bytes": 191556
+    },
+    "localzoo-eval-dory-pinned-cpu-loop-4-full.jsonl": {
+      "sha256": "c72289187a33483eec012a03d855556d7179ecc8a6d90a969425e2a4a616720f",
+      "bytes": 253695
+    },
+    "localzoo-eval-varloop-loop-1-text-full.jsonl": {
+      "sha256": "f42a724c520f55501fd21fbb42c48cd7a8e6c789e40774007d6522a59b4fcd29",
+      "bytes": 304146
+    },
+    "localzoo-eval-varloop-loop-2-text-full.jsonl": {
+      "sha256": "9ec2c5df88b5290e82b6a04f2faccd147392b74b4e9f5d43cd528ef3e0fe9114",
+      "bytes": 295705
+    },
+    "localzoo-eval-varloop-loop-3-text-full.jsonl": {
+      "sha256": "d92e2c7fffdc8a672f966ce0af9844a69f5f7fe448ba4c78f61adcdf79205c29",
+      "bytes": 295677
+    },
+    "localzoo-eval-varloop-loop-4-text-full.jsonl": {
+      "sha256": "d0eabcdb7fc70225b63ae5b6b945d75c9c1fd7f2868fd8f23b38bbc78f3f1468",
+      "bytes": 292276
+    },
+    "localzoo-eval-varloop-loop-5-text-full.jsonl": {
+      "sha256": "196ef3be359de197f1541c5769f6c449371a25793f40bb52045da777eac6d57c",
+      "bytes": 294648
+    },
+    "repair-results/resume-v3-bolt.jsonl": {
+      "sha256": "2745107e7b706767ab87fa347d505524a6c3edca9579ea6145fe813e7661e2bc",
+      "bytes": 54818
+    },
+    "repair-results/resume-v3-dory2.jsonl": {
+      "sha256": "e3bd28f6374a7230c5b7767193bc86b050fd22accd1120b518bf98fbef41671a",
+      "bytes": 114862
+    },
+    "repair-results/resume-v3-dory4.jsonl": {
+      "sha256": "866dc9fec9a325237e647ba4c7ee8aa0013b38b4f3b15d62f0f82965fe4d928b",
+      "bytes": 39502
+    },
+    "repair-results/resume-v5-lightning.jsonl": {
+      "sha256": "0ca63e655b7f3cb96e6798799b64294c239de4ab688091aef7c2ea6f6cc79152",
+      "bytes": 48224
+    }
+  }
+}

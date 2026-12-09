@@ -1,0 +1,281 @@
+{
+  "analysis_type": "sensitivity_only_no_new_inference",
+  "dataset_version": "v2 original",
+  "source_records_sha256": "f3cfc630e88c8008e1b4b87066fc0e1a8addbd9c5e666a1ec0b168f1a1b7e0c7",
+  "original_common_excluded_context_ids": [
+    "context-03",
+    "context-08",
+    "context-18"
+  ],
+  "additional_excluded_ids": [
+    "reason-05",
+    "reason-10",
+    "reason-15",
+    "reason-20"
+  ],
+  "additional_stage_wording_cases_are_not_excluded": [
+    "reason-04",
+    "reason-09",
+    "reason-14",
+    "reason-19"
+  ],
+  "denominator": 178,
+  "interpretation": "Recalculation of unchanged original records after removing four disputed tasks. These are not corrected-dataset rerun results, not a new leaderboard, and not evidence that any model now answers the revised prompts correctly.",
+  "profiles": [
+    {
+      "profile": "VarLoop x4",
+      "original_common182_pass": 178,
+      "original_common182_scored": 182,
+      "excluded_four_pass": 3,
+      "sensitivity_common178_pass": 175,
+      "sensitivity_common178_scored": 178,
+      "sensitivity_common178_pct": 98.315,
+      "excluded_statuses": {
+        "reason-05": "PASS",
+        "reason-10": "PASS",
+        "reason-15": "PASS",
+        "reason-20": "FAIL"
+      }
+    },
+    {
+      "profile": "VarLoop x5",
+      "original_common182_pass": 178,
+      "original_common182_scored": 182,
+      "excluded_four_pass": 3,
+      "sensitivity_common178_pass": 175,
+      "sensitivity_common178_scored": 178,
+      "sensitivity_common178_pct": 98.315,
+      "excluded_statuses": {
+        "reason-05": "PASS",
+        "reason-10": "PASS",
+        "reason-15": "PASS",
+        "reason-20": "FAIL"
+      }
+    },
+    {
+      "profile": "VarLoop x3",
+      "original_common182_pass": 175,
+      "original_common182_scored": 182,
+      "excluded_four_pass": 1,
+      "sensitivity_common178_pass": 174,
+      "sensitivity_common178_scored": 178,
+      "sensitivity_common178_pct": 97.753,
+      "excluded_statuses": {
+        "reason-05": "FAIL",
+        "reason-10": "PASS",
+        "reason-15": "FAIL",
+        "reason-20": "FAIL"
+      }
+    },
+    {
+      "profile": "Gemma 4 26B",
+      "original_common182_pass": 171,
+      "original_common182_scored": 182,
+      "excluded_four_pass": 0,
+      "sensitivity_common178_pass": 171,
+      "sensitivity_common178_scored": 178,
+      "sensitivity_common178_pct": 96.067,
+      "excluded_statuses": {
+        "reason-05": "FAIL",
+        "reason-10": "FAIL",
+        "reason-15": "FAIL",
+        "reason-20": "FAIL"
+      }
+    },
+    {
+      "profile": "Nemotron Bolt 74B",
+      "original_common182_pass": 169,
+      "original_common182_scored": 182,
+      "excluded_four_pass": 0,
+      "sensitivity_common178_pass": 169,
+      "sensitivity_common178_scored": 178,
+      "sensitivity_common178_pct": 94.944,
+      "excluded_statuses": {
+        "reason-05": "FAIL",
+        "reason-10": "FAIL",
+        "reason-15": "FAIL",
+        "reason-20": "FAIL"
+      }
+    },
+    {
+      "profile": "VarLoop x2",
+      "original_common182_pass": 166,
+      "original_common182_scored": 182,
+      "excluded_four_pass": 0,
+      "sensitivity_common178_pass": 166,
+      "sensitivity_common178_scored": 178,
+      "sensitivity_common178_pct": 93.258,
+      "excluded_statuses": {
+        "reason-05": "FAIL",
+        "reason-10": "FAIL",
+        "reason-15": "FAIL",
+        "reason-20": "FAIL"
+      }
+    },
+    {
+      "profile": "GPT-OSS 20B",
+      "original_common182_pass": 164,
+      "original_common182_scored": 182,
+      "excluded_four_pass": 0,
+      "sensitivity_common178_pass": 164,
+      "sensitivity_common178_scored": 178,
+      "sensitivity_common178_pct": 92.135,
+      "excluded_statuses": {
+        "reason-05": "FAIL",
+        "reason-10": "FAIL",
+        "reason-15": "FAIL",
+        "reason-20": "FAIL"
+      }
+    },
+    {
+      "profile": "Inkling 2 Mini",
+      "original_common182_pass": 163,
+      "original_common182_scored": 182,
+      "excluded_four_pass": 0,
+      "sensitivity_common178_pass": 163,
+      "sensitivity_common178_scored": 178,
+      "sensitivity_common178_pct": 91.573,
+      "excluded_statuses": {
+        "reason-05": "FAIL",
+        "reason-10": "FAIL",
+        "reason-15": "FAIL",
+        "reason-20": "FAIL"
+      }
+    },
+    {
+      "profile": "VarLoop x1",
+      "original_common182_pass": 163,
+      "original_common182_scored": 182,
+      "excluded_four_pass": 0,
+      "sensitivity_common178_pass": 163,
+      "sensitivity_common178_scored": 178,
+      "sensitivity_common178_pct": 91.573,
+      "excluded_statuses": {
+        "reason-05": "FAIL",
+        "reason-10": "FAIL",
+        "reason-15": "FAIL",
+        "reason-20": "FAIL"
+      }
+    },
+    {
+      "profile": "Qwen3.8 27B",
+      "original_common182_pass": 156,
+      "original_common182_scored": 182,
+      "excluded_four_pass": 4,
+      "sensitivity_common178_pass": 152,
+      "sensitivity_common178_scored": 178,
+      "sensitivity_common178_pct": 85.393,
+      "excluded_statuses": {
+        "reason-05": "PASS",
+        "reason-10": "PASS",
+        "reason-15": "PASS",
+        "reason-20": "PASS"
+      }
+    },
+    {
+      "profile": "Devstral Small 2 24B",
+      "original_common182_pass": 148,
+      "original_common182_scored": 182,
+      "excluded_four_pass": 0,
+      "sensitivity_common178_pass": 148,
+      "sensitivity_common178_scored": 178,
+      "sensitivity_common178_pct": 83.146,
+      "excluded_statuses": {
+        "reason-05": "FAIL",
+        "reason-10": "FAIL",
+        "reason-15": "FAIL",
+        "reason-20": "FAIL"
+      }
+    },
+    {
+      "profile": "Qwen4 35B-A3B",
+      "original_common182_pass": 149,
+      "original_common182_scored": 182,
+      "excluded_four_pass": 4,
+      "sensitivity_common178_pass": 145,
+      "sensitivity_common178_scored": 178,
+      "sensitivity_common178_pct": 81.461,
+      "excluded_statuses": {
+        "reason-05": "PASS",
+        "reason-10": "PASS",
+        "reason-15": "PASS",
+        "reason-20": "PASS"
+      }
+    },
+    {
+      "profile": "Dory 4B x1",
+      "original_common182_pass": 138,
+      "original_common182_scored": 182,
+      "excluded_four_pass": 0,
+      "sensitivity_common178_pass": 138,
+      "sensitivity_common178_scored": 178,
+      "sensitivity_common178_pct": 77.528,
+      "excluded_statuses": {
+        "reason-05": "FAIL",
+        "reason-10": "FAIL",
+        "reason-15": "FAIL",
+        "reason-20": "FAIL"
+      }
+    },
+    {
+      "profile": "Nemotron Lightning 30B",
+      "original_common182_pass": 138,
+      "original_common182_scored": 182,
+      "excluded_four_pass": 0,
+      "sensitivity_common178_pass": 138,
+      "sensitivity_common178_scored": 178,
+      "sensitivity_common178_pct": 77.528,
+      "excluded_statuses": {
+        "reason-05": "FAIL",
+        "reason-10": "FAIL",
+        "reason-15": "FAIL",
+        "reason-20": "FAIL"
+      }
+    },
+    {
+      "profile": "Dory 4B x4",
+      "original_common182_pass": 138,
+      "original_common182_scored": 182,
+      "excluded_four_pass": 3,
+      "sensitivity_common178_pass": 135,
+      "sensitivity_common178_scored": 178,
+      "sensitivity_common178_pct": 75.843,
+      "excluded_statuses": {
+        "reason-05": "PASS",
+        "reason-10": "PASS",
+        "reason-15": "FAIL",
+        "reason-20": "PASS"
+      }
+    },
+    {
+      "profile": "Dory 4B x2",
+      "original_common182_pass": 135,
+      "original_common182_scored": 182,
+      "excluded_four_pass": 1,
+      "sensitivity_common178_pass": 134,
+      "sensitivity_common178_scored": 178,
+      "sensitivity_common178_pct": 75.281,
+      "excluded_statuses": {
+        "reason-05": "PASS",
+        "reason-10": "FAIL",
+        "reason-15": "FAIL",
+        "reason-20": "FAIL"
+      }
+    },
+    {
+      "profile": "Qwen3-Coder 30B",
+      "original_common182_pass": 60,
+      "original_common182_scored": 182,
+      "excluded_four_pass": 0,
+      "sensitivity_common178_pass": 60,
+      "sensitivity_common178_scored": 178,
+      "sensitivity_common178_pct": 33.708,
+      "excluded_statuses": {
+        "reason-05": "FAIL",
+        "reason-10": "FAIL",
+        "reason-15": "FAIL",
+        "reason-20": "FAIL"
+      }
+    }
+  ]
+}

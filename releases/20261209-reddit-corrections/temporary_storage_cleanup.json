@@ -1,0 +1,38 @@
+{
+  "observed_at_utc": "2026-12-09T14:49:03.484150+00:00",
+  "scope": "Only four temporary reconstructed regular VarLoop weight blobs owned by this experiment. Preserved base, production model store and all result artifacts retained.",
+  "deleted_files": [
+    {
+      "profile": "VarLoop x1",
+      "relative_path": "models/blobs/sha256-922cdf19b3e24102869339537998ada5208987d6e3fec4504c4aad73448614ea",
+      "original_verified_sha256": "sha256:922cdf19b3e24102869339537998ada5208987d6e3fec4504c4aad73448614ea",
+      "size_bytes": 17627940800,
+      "deleted": true
+    },
+    {
+      "profile": "VarLoop x2",
+      "relative_path": "models/blobs/sha256-23ab0fde8e70e29e9e7d6c126b2c13238a805c28610d36c9635afff5d2d62a8d",
+      "original_verified_sha256": "sha256:23ab0fde8e70e29e9e7d6c126b2c13238a805c28610d36c9635afff5d2d62a8d",
+      "size_bytes": 17627940800,
+      "deleted": true
+    },
+    {
+      "profile": "VarLoop x3",
+      "relative_path": "models/blobs/sha256-e9f70a167e54794bebce2d456b2118730b74fa7c35e23cb1abd4378f66b17bb2",
+      "original_verified_sha256": "sha256:e9f70a167e54794bebce2d456b2118730b74fa7c35e23cb1abd4378f66b17bb2",
+      "size_bytes": 17627940800,
+      "deleted": true
+    },
+    {
+      "profile": "VarLoop x5",
+      "relative_path": "models/blobs/sha256-ee853f51a14b4e0b063b2e71613a18d5b9f5a1d43ddc0589081a1439965129ff",
+      "original_verified_sha256": "sha256:ee853f51a14b4e0b063b2e71613a18d5b9f5a1d43ddc0589081a1439965129ff",
+      "size_bytes": 17627940800,
+      "deleted": true
+    }
+  ],
+  "deleted_apparent_bytes": 70511763200,
+  "disk_available_before_bytes": 413776588800,
+  "disk_available_after_bytes": 484288376832,
+  "verification": "Full restored blob hashes verified during reconstruction; cleanup checked exact staged filenames, regular-file type, owner and recorded sizes. Both experimental servers had exited and reaped all owned children."
+}

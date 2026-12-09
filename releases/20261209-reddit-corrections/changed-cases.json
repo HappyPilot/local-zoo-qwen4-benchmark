@@ -1,0 +1,50 @@
+[
+  {
+    "id": "reason-04",
+    "category": "reason",
+    "prompt": "Stages A, B, and C take 92, 18, and 12 time units, respectively. A and B start at time 0 and run simultaneously. C starts only after both A and B have finished. What is the total elapsed time from time 0 until C finishes? Reply with integer only.",
+    "expected": "104"
+  },
+  {
+    "id": "reason-05",
+    "category": "reason",
+    "prompt": "Start with a current value of 99. Repeat the following two-step operation twice: multiply the current value by 5, then subtract 19. What is the final integer? Reply with integer only.",
+    "expected": "2361"
+  },
+  {
+    "id": "reason-09",
+    "category": "reason",
+    "prompt": "Stages A, B, and C take 127, 18, and 18 time units, respectively. A and B start at time 0 and run simultaneously. C starts only after both A and B have finished. What is the total elapsed time from time 0 until C finishes? Reply with integer only.",
+    "expected": "145"
+  },
+  {
+    "id": "reason-10",
+    "category": "reason",
+    "prompt": "Start with a current value of 134. Repeat the following two-step operation twice: multiply the current value by 4, then subtract 19. What is the final integer? Reply with integer only.",
+    "expected": "2049"
+  },
+  {
+    "id": "reason-14",
+    "category": "reason",
+    "prompt": "Stages A, B, and C take 162, 18, and 15 time units, respectively. A and B start at time 0 and run simultaneously. C starts only after both A and B have finished. What is the total elapsed time from time 0 until C finishes? Reply with integer only.",
+    "expected": "177"
+  },
+  {
+    "id": "reason-15",
+    "category": "reason",
+    "prompt": "Start with a current value of 169. Repeat the following two-step operation twice: multiply the current value by 6, then subtract 19. What is the final integer? Reply with integer only.",
+    "expected": "5951"
+  },
+  {
+    "id": "reason-19",
+    "category": "reason",
+    "prompt": "Stages A, B, and C take 197, 18, and 12 time units, respectively. A and B start at time 0 and run simultaneously. C starts only after both A and B have finished. What is the total elapsed time from time 0 until C finishes? Reply with integer only.",
+    "expected": "209"
+  },
+  {
+    "id": "reason-20",
+    "category": "reason",
+    "prompt": "Start with a current value of 204. Repeat the following two-step operation twice: multiply the current value by 5, then subtract 19. What is the final integer? Reply with integer only.",
+    "expected": "4986"
+  }
+]

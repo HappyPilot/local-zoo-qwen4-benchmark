@@ -1,0 +1,18 @@
+profile,original_common182_pass,original_common182_scored,excluded_four_pass,sensitivity_common178_pass,sensitivity_common178_scored,sensitivity_common178_pct
+VarLoop x4,178,182,3,175,178,98.315
+VarLoop x5,178,182,3,175,178,98.315
+VarLoop x3,175,182,1,174,178,97.753
+Gemma 4 26B,171,182,0,171,178,96.067
+Nemotron Bolt 74B,169,182,0,169,178,94.944
+VarLoop x2,166,182,0,166,178,93.258
+GPT-OSS 20B,164,182,0,164,178,92.135
+Inkling 2 Mini,163,182,0,163,178,91.573
+VarLoop x1,163,182,0,163,178,91.573
+Qwen3.8 27B,156,182,4,152,178,85.393
+Devstral Small 2 24B,148,182,0,148,178,83.146
+Qwen4 35B-A3B,149,182,4,145,178,81.461
+Dory 4B x1,138,182,0,138,178,77.528
+Nemotron Lightning 30B,138,182,0,138,178,77.528
+Dory 4B x4,138,182,3,135,178,75.843
+Dory 4B x2,135,182,1,134,178,75.281
+Qwen3-Coder 30B,60,182,0,60,178,33.708
